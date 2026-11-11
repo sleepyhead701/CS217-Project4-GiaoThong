@@ -1,0 +1,4823 @@
+{
+  "created_at_utc": "2026-11-11T13:59:57.196333+00:00",
+  "as_of": "2026-11-10",
+  "configuration": {
+    "dataset_sha256": "a90718770bf60fee3d38f41892c506fa69e9912f8951b0a818969a4f2a34f0a5",
+    "implementation_sha256": "9583f5df3b3ea6c5677495ef7dc842533c86377a2168d690ec539c6a81f37b58",
+    "case_ids": [
+      "EV001",
+      "EV002",
+      "EV003",
+      "EV004",
+      "EV005",
+      "EV006",
+      "EV007",
+      "EV008",
+      "EV009",
+      "EV010",
+      "EV011",
+      "EV012",
+      "EV013",
+      "EV014",
+      "EV015",
+      "EV016",
+      "EV017",
+      "EV018",
+      "EV019",
+      "EV020",
+      "EV021",
+      "EV022",
+      "EV023",
+      "EV024",
+      "EV025",
+      "EV026",
+      "EV027",
+      "EV028",
+      "EV029",
+      "EV030",
+      "EV031",
+      "EV032",
+      "EV033",
+      "EV034",
+      "EV035",
+      "EV036",
+      "EV037",
+      "EV038",
+      "EV039",
+      "EV040",
+      "EV041",
+      "EV042",
+      "EV043",
+      "EV044",
+      "EV045",
+      "EV046",
+      "EV047",
+      "EV048",
+      "EV049",
+      "EV050",
+      "EV051",
+      "EV052",
+      "EV053",
+      "EV054",
+      "EV055",
+      "EV056",
+      "EV057",
+      "EV058",
+      "EV059",
+      "EV060",
+      "EV061"
+    ],
+    "models": [
+      "gpt-4.1-mini",
+      "gpt-5-mini"
+    ],
+    "python": "3.12.5",
+    "requirements_sha256": "8a7576515661c149b420dde16e261b24be3b6b57f94a9d9a763b04989084ccc2"
+  },
+  "records": [
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV001",
+      "category": "moc_luat",
+      "state": "completed",
+      "prediction": {
+        "status": "answer",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 3000000,
+          "maximum": 5000000,
+          "points": 0,
+          "license_months": [
+            1,
+            3
+          ],
+          "confiscated": []
+        },
+        "missing": [],
+        "citations": [
+          {
+            "id": "100:5:5:a",
+            "url": "https://congbao.chinhphu.vn/tai-ve-van-ban-so-100-2019-nd-cp-30341-29262?format=pdf"
+          },
+          {
+            "id": "100:5:11:b",
+            "url": "https://congbao.chinhphu.vn/tai-ve-van-ban-so-100-2019-nd-cp-30341-29262?format=pdf"
+          }
+        ],
+        "answer": "Không chấp hành đèn tín hiệu giao thông — người điều khiển, ngày áp dụng 31/12/2021.\nPhạt tiền từ 3.000.000 đến 5.000.000 đồng.\n  Căn cứ Điểm a khoản 5 Điều 5 Nghị định 100/2019/NĐ-CP.\nTước quyền sử dụng GPLX 1–3 tháng.\n  Căn cứ Điểm b khoản 11 Điều 5 Nghị định 100/2019/NĐ-CP.",
+        "case_ids": [
+          "OT06"
+        ],
+        "trace": [
+          "Đối sánh từ khóa vuot den do → OT06 → dòng Excel 11.",
+          "Đạt — Người lái có vi phạm hiệu lệnh đèn tín hiệu đang áp dụng?",
+          "Đạt — Hành vi có gây tai nạn giao thông không?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 2,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.013942
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV002",
+      "category": "moc_luat",
+      "state": "completed",
+      "prediction": {
+        "status": "answer",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 4000000,
+          "maximum": 6000000,
+          "points": 0,
+          "license_months": [
+            1,
+            3
+          ],
+          "confiscated": []
+        },
+        "missing": [],
+        "citations": [
+          {
+            "id": "100:5:5:a",
+            "url": "https://congbao.chinhphu.vn/tai-ve-van-ban-so-100-2019-nd-cp-30341-29262?format=pdf"
+          },
+          {
+            "id": "123:2:34:đ",
+            "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/01/nd-123_2021-12-28-1-.signed.pdf"
+          },
+          {
+            "id": "100:5:11:b",
+            "url": "https://congbao.chinhphu.vn/tai-ve-van-ban-so-100-2019-nd-cp-30341-29262?format=pdf"
+          }
+        ],
+        "answer": "Không chấp hành đèn tín hiệu giao thông — người điều khiển, ngày áp dụng 01/01/2022.\nPhạt tiền từ 4.000.000 đến 6.000.000 đồng.\n  Căn cứ Điểm a khoản 5 Điều 5 Nghị định 100/2019/NĐ-CP · Điểm đ khoản 34 Điều 2 Nghị định 123/2021/NĐ-CP.\nTước quyền sử dụng GPLX 1–3 tháng.\n  Căn cứ Điểm b khoản 11 Điều 5 Nghị định 100/2019/NĐ-CP.",
+        "case_ids": [
+          "OT06"
+        ],
+        "trace": [
+          "Đối sánh từ khóa vuot den do → OT06 → dòng Excel 11.",
+          "Đạt — Người lái có vi phạm hiệu lệnh đèn tín hiệu đang áp dụng?",
+          "Đạt — Hành vi có gây tai nạn giao thông không?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 3,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001405
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV003",
+      "category": "moc_luat",
+      "state": "completed",
+      "prediction": {
+        "status": "answer",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 4000000,
+          "maximum": 6000000,
+          "points": 0,
+          "license_months": [
+            1,
+            3
+          ],
+          "confiscated": []
+        },
+        "missing": [],
+        "citations": [
+          {
+            "id": "100:5:5:a",
+            "url": "https://congbao.chinhphu.vn/tai-ve-van-ban-so-100-2019-nd-cp-30341-29262?format=pdf"
+          },
+          {
+            "id": "123:2:34:đ",
+            "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/01/nd-123_2021-12-28-1-.signed.pdf"
+          },
+          {
+            "id": "100:5:11:b",
+            "url": "https://congbao.chinhphu.vn/tai-ve-van-ban-so-100-2019-nd-cp-30341-29262?format=pdf"
+          }
+        ],
+        "answer": "Không chấp hành đèn tín hiệu giao thông — người điều khiển, ngày áp dụng 31/12/2024.\nPhạt tiền từ 4.000.000 đến 6.000.000 đồng.\n  Căn cứ Điểm a khoản 5 Điều 5 Nghị định 100/2019/NĐ-CP · Điểm đ khoản 34 Điều 2 Nghị định 123/2021/NĐ-CP.\nTước quyền sử dụng GPLX 1–3 tháng.\n  Căn cứ Điểm b khoản 11 Điều 5 Nghị định 100/2019/NĐ-CP.",
+        "case_ids": [
+          "OT06"
+        ],
+        "trace": [
+          "Đối sánh từ khóa vuot den do → OT06 → dòng Excel 11.",
+          "Đạt — Người lái có vi phạm hiệu lệnh đèn tín hiệu đang áp dụng?",
+          "Đạt — Hành vi có gây tai nạn giao thông không?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 3,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.00133
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV004",
+      "category": "moc_luat",
+      "state": "completed",
+      "prediction": {
+        "status": "answer",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 18000000,
+          "maximum": 20000000,
+          "points": 4,
+          "license_months": null,
+          "confiscated": []
+        },
+        "missing": [],
+        "citations": [
+          {
+            "id": "168:6:9:b",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          },
+          {
+            "id": "168:6:16:b",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          }
+        ],
+        "answer": "Không chấp hành đèn tín hiệu giao thông — người điều khiển, ngày áp dụng 01/01/2025.\nPhạt tiền từ 18.000.000 đến 20.000.000 đồng.\n  Căn cứ Điểm b khoản 9 Điều 6 Nghị định 168/2024/NĐ-CP.\nTrừ 4 điểm GPLX.\n  Căn cứ Điểm b khoản 16 Điều 6 Nghị định 168/2024/NĐ-CP.",
+        "case_ids": [
+          "OT06"
+        ],
+        "trace": [
+          "Đối sánh từ khóa vuot den do → OT06 → dòng Excel 11.",
+          "Đạt — Người lái có vi phạm hiệu lệnh đèn tín hiệu đang áp dụng?",
+          "Đạt — Hành vi có gây tai nạn giao thông không?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 2,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001376
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV005",
+      "category": "moc_luat",
+      "state": "completed",
+      "prediction": {
+        "status": "answer",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 4000000,
+          "maximum": 6000000,
+          "points": 0,
+          "license_months": [
+            1,
+            3
+          ],
+          "confiscated": []
+        },
+        "missing": [],
+        "citations": [
+          {
+            "id": "100:5:5:a",
+            "url": "https://congbao.chinhphu.vn/tai-ve-van-ban-so-100-2019-nd-cp-30341-29262?format=pdf"
+          },
+          {
+            "id": "123:2:34:đ",
+            "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/01/nd-123_2021-12-28-1-.signed.pdf"
+          },
+          {
+            "id": "100:5:11:b",
+            "url": "https://congbao.chinhphu.vn/tai-ve-van-ban-so-100-2019-nd-cp-30341-29262?format=pdf"
+          },
+          {
+            "id": "168:54:1:",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          }
+        ],
+        "answer": "Không chấp hành đèn tín hiệu giao thông — người điều khiển, ngày áp dụng 31/12/2024.\nPhạt tiền từ 4.000.000 đến 6.000.000 đồng.\n  Căn cứ Điểm a khoản 5 Điều 5 Nghị định 100/2019/NĐ-CP · Điểm đ khoản 34 Điều 2 Nghị định 123/2021/NĐ-CP.\nTước quyền sử dụng GPLX 1–3 tháng.\n  Căn cứ Điểm b khoản 11 Điều 5 Nghị định 100/2019/NĐ-CP.",
+        "case_ids": [
+          "OT06"
+        ],
+        "trace": [
+          "Đối sánh từ khóa vuot den do → OT06 → dòng Excel 11.",
+          "Đạt — Người lái có vi phạm hiệu lệnh đèn tín hiệu đang áp dụng?",
+          "Đạt — Hành vi có gây tai nạn giao thông không?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 4,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001786
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV006",
+      "category": "den_tin_hieu",
+      "state": "completed",
+      "prediction": {
+        "status": "answer",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 20000000,
+          "maximum": 22000000,
+          "points": 10,
+          "license_months": null,
+          "confiscated": []
+        },
+        "missing": [],
+        "citations": [
+          {
+            "id": "168:6:10:b",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          },
+          {
+            "id": "168:6:16:d",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          }
+        ],
+        "answer": "Ô tô vượt đèn đỏ gây tai nạn — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 20.000.000 đến 22.000.000 đồng.\n  Căn cứ Điểm b khoản 10 Điều 6 Nghị định 168/2024/NĐ-CP.\nTrừ 10 điểm GPLX.\n  Căn cứ Điểm d khoản 16 Điều 6 Nghị định 168/2024/NĐ-CP.",
+        "case_ids": [
+          "GT-6-10-B"
+        ],
+        "trace": [
+          "Đối sánh từ khóa o to vuot den do gay tai nan → GT-6-10-B → dòng Excel 86.",
+          "Đạt — Người lái có vi phạm hiệu lệnh đèn tín hiệu đang áp dụng?",
+          "Đạt — Hành vi có gây tai nạn giao thông không?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 2,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001428
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV007",
+      "category": "den_tin_hieu",
+      "state": "completed",
+      "prediction": {
+        "status": "answer",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 4000000,
+          "maximum": 6000000,
+          "points": 4,
+          "license_months": null,
+          "confiscated": []
+        },
+        "missing": [],
+        "citations": [
+          {
+            "id": "168:7:7:c",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          },
+          {
+            "id": "168:7:13:b",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          }
+        ],
+        "answer": "Mô tô không chấp hành đèn tín hiệu — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 4.000.000 đến 6.000.000 đồng.\n  Căn cứ Điểm c khoản 7 Điều 7 Nghị định 168/2024/NĐ-CP.\nTrừ 4 điểm GPLX.\n  Căn cứ Điểm b khoản 13 Điều 7 Nghị định 168/2024/NĐ-CP.",
+        "case_ids": [
+          "GT-7-7-C"
+        ],
+        "trace": [
+          "Đối sánh từ khóa vuot den do → GT-7-7-C → dòng Excel 127.",
+          "Đạt — Người lái có vi phạm hiệu lệnh đèn tín hiệu đang áp dụng?",
+          "Đạt — Hành vi có gây tai nạn giao thông không?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 2,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001416
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV008",
+      "category": "den_tin_hieu",
+      "state": "completed",
+      "prediction": {
+        "status": "answer",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 10000000,
+          "maximum": 14000000,
+          "points": 10,
+          "license_months": null,
+          "confiscated": []
+        },
+        "missing": [],
+        "citations": [
+          {
+            "id": "168:7:10:b",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          },
+          {
+            "id": "168:7:13:d",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          }
+        ],
+        "answer": "Mô tô vượt đèn đỏ gây tai nạn — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 10.000.000 đến 14.000.000 đồng.\n  Căn cứ Điểm b khoản 10 Điều 7 Nghị định 168/2024/NĐ-CP.\nTrừ 10 điểm GPLX.\n  Căn cứ Điểm d khoản 13 Điều 7 Nghị định 168/2024/NĐ-CP.",
+        "case_ids": [
+          "GT-7-10-B"
+        ],
+        "trace": [
+          "Đối sánh từ khóa mo to vuot den do gay tai nan → GT-7-10-B → dòng Excel 141.",
+          "Đạt — Người lái có vi phạm hiệu lệnh đèn tín hiệu đang áp dụng?",
+          "Đạt — Hành vi có gây tai nạn giao thông không?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 2,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001245
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV009",
+      "category": "den_tin_hieu",
+      "state": "completed",
+      "prediction": {
+        "status": "answer",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 150000,
+          "maximum": 250000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "missing": [],
+        "citations": [
+          {
+            "id": "168:9:2:đ",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          }
+        ],
+        "answer": "Xe đạp hoặc xe thô sơ không chấp hành đèn tín hiệu — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 150.000 đến 250.000 đồng.\n  Căn cứ Điểm đ khoản 2 Điều 9 Nghị định 168/2024/NĐ-CP.",
+        "case_ids": [
+          "GT-9-2-Đ"
+        ],
+        "trace": [
+          "Đối sánh từ khóa vuot den do → GT-9-2-Đ → dòng Excel 208.",
+          "Đạt — Người lái có vi phạm hiệu lệnh đèn tín hiệu đang áp dụng?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 1,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001066
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV010",
+      "category": "nguong_toc_do",
+      "state": "completed",
+      "prediction": {
+        "status": "answer",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 800000,
+          "maximum": 1000000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "missing": [],
+        "citations": [
+          {
+            "id": "168:6:3:a",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          }
+        ],
+        "answer": "Ô tô vượt tốc độ từ 5 đến dưới 10 km/h — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 800.000 đến 1.000.000 đồng.\n  Căn cứ Điểm a khoản 3 Điều 6 Nghị định 168/2024/NĐ-CP.",
+        "case_ids": [
+          "GT-6-3-A"
+        ],
+        "trace": [
+          "Đối sánh từ khóa doan gioi han → GT-6-3-A → dòng Excel 43.",
+          "Đạt — Xe chạy cao hơn giới hạn bao nhiêu km/h?",
+          "Đạt — Hành vi có gây tai nạn giao thông không?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 1,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001902
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV011",
+      "category": "nguong_toc_do",
+      "state": "completed",
+      "prediction": {
+        "status": "answer",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 800000,
+          "maximum": 1000000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "missing": [],
+        "citations": [
+          {
+            "id": "168:6:3:a",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          }
+        ],
+        "answer": "Ô tô vượt tốc độ từ 5 đến dưới 10 km/h — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 800.000 đến 1.000.000 đồng.\n  Căn cứ Điểm a khoản 3 Điều 6 Nghị định 168/2024/NĐ-CP.",
+        "case_ids": [
+          "GT-6-3-A"
+        ],
+        "trace": [
+          "Đối sánh từ khóa doan gioi han → GT-6-3-A → dòng Excel 43.",
+          "Đạt — Xe chạy cao hơn giới hạn bao nhiêu km/h?",
+          "Đạt — Hành vi có gây tai nạn giao thông không?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 1,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.002072
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV012",
+      "category": "nguong_toc_do",
+      "state": "completed",
+      "prediction": {
+        "status": "answer",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 4000000,
+          "maximum": 6000000,
+          "points": 2,
+          "license_months": null,
+          "confiscated": []
+        },
+        "missing": [],
+        "citations": [
+          {
+            "id": "168:6:5:đ",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          },
+          {
+            "id": "168:6:16:a",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          }
+        ],
+        "answer": "Chạy quá tốc độ quy định từ 10 đến 20 km/h — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 4.000.000 đến 6.000.000 đồng.\n  Căn cứ Điểm đ khoản 5 Điều 6 Nghị định 168/2024/NĐ-CP.\nTrừ 2 điểm GPLX.\n  Căn cứ Điểm a khoản 16 Điều 6 Nghị định 168/2024/NĐ-CP.",
+        "case_ids": [
+          "OT05"
+        ],
+        "trace": [
+          "Đối sánh từ khóa doan gioi han → OT05 → dòng Excel 10.",
+          "Đạt — Xe chạy cao hơn giới hạn bao nhiêu km/h?",
+          "Đạt — Hành vi có gây tai nạn giao thông không?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 2,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001841
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV013",
+      "category": "nguong_toc_do",
+      "state": "completed",
+      "prediction": {
+        "status": "answer",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 4000000,
+          "maximum": 6000000,
+          "points": 2,
+          "license_months": null,
+          "confiscated": []
+        },
+        "missing": [],
+        "citations": [
+          {
+            "id": "168:6:5:đ",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          },
+          {
+            "id": "168:6:16:a",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          }
+        ],
+        "answer": "Chạy quá tốc độ quy định từ 10 đến 20 km/h — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 4.000.000 đến 6.000.000 đồng.\n  Căn cứ Điểm đ khoản 5 Điều 6 Nghị định 168/2024/NĐ-CP.\nTrừ 2 điểm GPLX.\n  Căn cứ Điểm a khoản 16 Điều 6 Nghị định 168/2024/NĐ-CP.",
+        "case_ids": [
+          "OT05"
+        ],
+        "trace": [
+          "Đối sánh từ khóa doan gioi han → OT05 → dòng Excel 10.",
+          "Đạt — Xe chạy cao hơn giới hạn bao nhiêu km/h?",
+          "Đạt — Hành vi có gây tai nạn giao thông không?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 2,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001658
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV014",
+      "category": "nguong_toc_do",
+      "state": "completed",
+      "prediction": {
+        "status": "answer",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 6000000,
+          "maximum": 8000000,
+          "points": 4,
+          "license_months": null,
+          "confiscated": []
+        },
+        "missing": [],
+        "citations": [
+          {
+            "id": "168:6:6:a",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          },
+          {
+            "id": "168:6:16:b",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          }
+        ],
+        "answer": "Ô tô vượt tốc độ trên 20 đến 35 km/h — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 6.000.000 đến 8.000.000 đồng.\n  Căn cứ Điểm a khoản 6 Điều 6 Nghị định 168/2024/NĐ-CP.\nTrừ 4 điểm GPLX.\n  Căn cứ Điểm b khoản 16 Điều 6 Nghị định 168/2024/NĐ-CP.",
+        "case_ids": [
+          "GT-6-6-A"
+        ],
+        "trace": [
+          "Đối sánh từ khóa doan gioi han → GT-6-6-A → dòng Excel 76.",
+          "Đạt — Xe chạy cao hơn giới hạn bao nhiêu km/h?",
+          "Đạt — Hành vi có gây tai nạn giao thông không?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 2,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.00232
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV015",
+      "category": "nguong_toc_do",
+      "state": "completed",
+      "prediction": {
+        "status": "answer",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 6000000,
+          "maximum": 8000000,
+          "points": 4,
+          "license_months": null,
+          "confiscated": []
+        },
+        "missing": [],
+        "citations": [
+          {
+            "id": "168:6:6:a",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          },
+          {
+            "id": "168:6:16:b",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          }
+        ],
+        "answer": "Ô tô vượt tốc độ trên 20 đến 35 km/h — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 6.000.000 đến 8.000.000 đồng.\n  Căn cứ Điểm a khoản 6 Điều 6 Nghị định 168/2024/NĐ-CP.\nTrừ 4 điểm GPLX.\n  Căn cứ Điểm b khoản 16 Điều 6 Nghị định 168/2024/NĐ-CP.",
+        "case_ids": [
+          "GT-6-6-A"
+        ],
+        "trace": [
+          "Đối sánh từ khóa doan gioi han → GT-6-6-A → dòng Excel 76.",
+          "Đạt — Xe chạy cao hơn giới hạn bao nhiêu km/h?",
+          "Đạt — Hành vi có gây tai nạn giao thông không?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 2,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001829
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV016",
+      "category": "nguong_toc_do",
+      "state": "completed",
+      "prediction": {
+        "status": "answer",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 12000000,
+          "maximum": 14000000,
+          "points": 6,
+          "license_months": null,
+          "confiscated": []
+        },
+        "missing": [],
+        "citations": [
+          {
+            "id": "168:6:7:a",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          },
+          {
+            "id": "168:6:16:c",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          }
+        ],
+        "answer": "Ô tô vượt tốc độ trên 35 km/h — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 12.000.000 đến 14.000.000 đồng.\n  Căn cứ Điểm a khoản 7 Điều 6 Nghị định 168/2024/NĐ-CP.\nTrừ 6 điểm GPLX.\n  Căn cứ Điểm c khoản 16 Điều 6 Nghị định 168/2024/NĐ-CP.",
+        "case_ids": [
+          "GT-6-7-A"
+        ],
+        "trace": [
+          "Đối sánh từ khóa doan gioi han → GT-6-7-A → dòng Excel 79.",
+          "Đạt — Xe chạy cao hơn giới hạn bao nhiêu km/h?",
+          "Đạt — Hành vi có gây tai nạn giao thông không?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 2,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001696
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV017",
+      "category": "nguong_toc_do",
+      "state": "completed",
+      "prediction": {
+        "status": "answer",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 800000,
+          "maximum": 1000000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "missing": [],
+        "citations": [
+          {
+            "id": "168:7:4:a",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          }
+        ],
+        "answer": "Mô tô vượt tốc độ từ 10 đến 20 km/h — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 800.000 đến 1.000.000 đồng.\n  Căn cứ Điểm a khoản 4 Điều 7 Nghị định 168/2024/NĐ-CP.",
+        "case_ids": [
+          "GT-7-4-A"
+        ],
+        "trace": [
+          "Đối sánh từ khóa qua toc do → GT-7-4-A → dòng Excel 117.",
+          "Đạt — Xe chạy cao hơn giới hạn bao nhiêu km/h?",
+          "Đạt — Hành vi có gây tai nạn giao thông không?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 1,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001502
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV018",
+      "category": "nguong_con",
+      "state": "completed",
+      "prediction": {
+        "status": "answer",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 6000000,
+          "maximum": 8000000,
+          "points": 4,
+          "license_months": null,
+          "confiscated": []
+        },
+        "missing": [],
+        "citations": [
+          {
+            "id": "168:6:6:c",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          },
+          {
+            "id": "168:6:16:b",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          }
+        ],
+        "answer": "Ô tô có nồng độ cồn ở ngưỡng thấp — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 6.000.000 đến 8.000.000 đồng.\n  Căn cứ Điểm c khoản 6 Điều 6 Nghị định 168/2024/NĐ-CP.\nTrừ 4 điểm GPLX.\n  Căn cứ Điểm b khoản 16 Điều 6 Nghị định 168/2024/NĐ-CP.",
+        "case_ids": [
+          "GT-6-6-C"
+        ],
+        "trace": [
+          "Đối sánh từ khóa mg l, nong do con → GT-6-6-C → dòng Excel 78.",
+          "Đạt — Người được đo có điều khiển phương tiện trên đường?",
+          "Đạt — Nồng độ cồn trong khí thở là bao nhiêu mg/L? / Nồng độ cồn trong máu là bao nhiêu mg/100 mL?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 2,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001723
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV019",
+      "category": "nguong_con",
+      "state": "completed",
+      "prediction": {
+        "status": "answer",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 18000000,
+          "maximum": 20000000,
+          "points": 10,
+          "license_months": null,
+          "confiscated": []
+        },
+        "missing": [],
+        "citations": [
+          {
+            "id": "168:6:9:a",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          },
+          {
+            "id": "168:6:16:d",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          }
+        ],
+        "answer": "Lái xe có nồng độ cồn ở ngưỡng giữa — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 18.000.000 đến 20.000.000 đồng.\n  Căn cứ Điểm a khoản 9 Điều 6 Nghị định 168/2024/NĐ-CP.\nTrừ 10 điểm GPLX.\n  Căn cứ Điểm d khoản 16 Điều 6 Nghị định 168/2024/NĐ-CP.",
+        "case_ids": [
+          "OT11"
+        ],
+        "trace": [
+          "Đối sánh từ khóa mg l, nong do con → OT11 → dòng Excel 16.",
+          "Đạt — Người được đo có điều khiển phương tiện trên đường?",
+          "Đạt — Nồng độ cồn trong khí thở là bao nhiêu mg/L? / Nồng độ cồn trong máu là bao nhiêu mg/100 mL?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 2,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001605
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV020",
+      "category": "nguong_con",
+      "state": "completed",
+      "prediction": {
+        "status": "answer",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 18000000,
+          "maximum": 20000000,
+          "points": 10,
+          "license_months": null,
+          "confiscated": []
+        },
+        "missing": [],
+        "citations": [
+          {
+            "id": "168:6:9:a",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          },
+          {
+            "id": "168:6:16:d",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          }
+        ],
+        "answer": "Lái xe có nồng độ cồn ở ngưỡng giữa — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 18.000.000 đến 20.000.000 đồng.\n  Căn cứ Điểm a khoản 9 Điều 6 Nghị định 168/2024/NĐ-CP.\nTrừ 10 điểm GPLX.\n  Căn cứ Điểm d khoản 16 Điều 6 Nghị định 168/2024/NĐ-CP.",
+        "case_ids": [
+          "OT11"
+        ],
+        "trace": [
+          "Đối sánh từ khóa mg l, nong do con → OT11 → dòng Excel 16.",
+          "Đạt — Người được đo có điều khiển phương tiện trên đường?",
+          "Đạt — Nồng độ cồn trong khí thở là bao nhiêu mg/L? / Nồng độ cồn trong máu là bao nhiêu mg/100 mL?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 2,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001562
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV021",
+      "category": "nguong_con",
+      "state": "completed",
+      "prediction": {
+        "status": "answer",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 30000000,
+          "maximum": 40000000,
+          "points": 0,
+          "license_months": [
+            22,
+            24
+          ],
+          "confiscated": []
+        },
+        "missing": [],
+        "citations": [
+          {
+            "id": "168:6:11:a",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          },
+          {
+            "id": "168:6:15:c",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          }
+        ],
+        "answer": "Ô tô có nồng độ cồn ở ngưỡng cao — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 30.000.000 đến 40.000.000 đồng.\n  Căn cứ Điểm a khoản 11 Điều 6 Nghị định 168/2024/NĐ-CP.\nTước quyền sử dụng GPLX 22–24 tháng.\n  Căn cứ Điểm c khoản 15 Điều 6 Nghị định 168/2024/NĐ-CP.",
+        "case_ids": [
+          "GT-6-11-A"
+        ],
+        "trace": [
+          "Đối sánh từ khóa mg l, nong do con → GT-6-11-A → dòng Excel 87.",
+          "Đạt — Người được đo có điều khiển phương tiện trên đường?",
+          "Đạt — Nồng độ cồn trong khí thở là bao nhiêu mg/L? / Nồng độ cồn trong máu là bao nhiêu mg/100 mL?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 2,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001615
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV022",
+      "category": "nguong_con",
+      "state": "completed",
+      "prediction": {
+        "status": "answer",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 6000000,
+          "maximum": 8000000,
+          "points": 4,
+          "license_months": null,
+          "confiscated": []
+        },
+        "missing": [],
+        "citations": [
+          {
+            "id": "168:6:6:c",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          },
+          {
+            "id": "168:6:16:b",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          }
+        ],
+        "answer": "Ô tô có nồng độ cồn ở ngưỡng thấp — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 6.000.000 đến 8.000.000 đồng.\n  Căn cứ Điểm c khoản 6 Điều 6 Nghị định 168/2024/NĐ-CP.\nTrừ 4 điểm GPLX.\n  Căn cứ Điểm b khoản 16 Điều 6 Nghị định 168/2024/NĐ-CP.",
+        "case_ids": [
+          "GT-6-6-C"
+        ],
+        "trace": [
+          "Đối sánh từ khóa mg 100 ml, nong do con → GT-6-6-C → dòng Excel 78.",
+          "Đạt — Người được đo có điều khiển phương tiện trên đường?",
+          "Đạt — Nồng độ cồn trong khí thở là bao nhiêu mg/L? / Nồng độ cồn trong máu là bao nhiêu mg/100 mL?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 2,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001735
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV023",
+      "category": "nguong_con",
+      "state": "completed",
+      "prediction": {
+        "status": "answer",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 18000000,
+          "maximum": 20000000,
+          "points": 10,
+          "license_months": null,
+          "confiscated": []
+        },
+        "missing": [],
+        "citations": [
+          {
+            "id": "168:6:9:a",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          },
+          {
+            "id": "168:6:16:d",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          }
+        ],
+        "answer": "Lái xe có nồng độ cồn ở ngưỡng giữa — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 18.000.000 đến 20.000.000 đồng.\n  Căn cứ Điểm a khoản 9 Điều 6 Nghị định 168/2024/NĐ-CP.\nTrừ 10 điểm GPLX.\n  Căn cứ Điểm d khoản 16 Điều 6 Nghị định 168/2024/NĐ-CP.",
+        "case_ids": [
+          "OT11"
+        ],
+        "trace": [
+          "Đối sánh từ khóa mg 100 ml, nong do con → OT11 → dòng Excel 16.",
+          "Đạt — Người được đo có điều khiển phương tiện trên đường?",
+          "Đạt — Nồng độ cồn trong khí thở là bao nhiêu mg/L? / Nồng độ cồn trong máu là bao nhiêu mg/100 mL?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 2,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001566
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV024",
+      "category": "nguong_con",
+      "state": "completed",
+      "prediction": {
+        "status": "answer",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 6000000,
+          "maximum": 8000000,
+          "points": 10,
+          "license_months": null,
+          "confiscated": []
+        },
+        "missing": [],
+        "citations": [
+          {
+            "id": "168:7:8:b",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          },
+          {
+            "id": "168:7:13:d",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          }
+        ],
+        "answer": "Mô tô có nồng độ cồn ở ngưỡng giữa — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 6.000.000 đến 8.000.000 đồng.\n  Căn cứ Điểm b khoản 8 Điều 7 Nghị định 168/2024/NĐ-CP.\nTrừ 10 điểm GPLX.\n  Căn cứ Điểm d khoản 13 Điều 7 Nghị định 168/2024/NĐ-CP.",
+        "case_ids": [
+          "GT-7-8-B"
+        ],
+        "trace": [
+          "Đối sánh từ khóa mg l, nong do con → GT-7-8-B → dòng Excel 131.",
+          "Đạt — Người được đo có điều khiển phương tiện trên đường?",
+          "Đạt — Nồng độ cồn trong khí thở là bao nhiêu mg/L? / Nồng độ cồn trong máu là bao nhiêu mg/100 mL?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 2,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001626
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV025",
+      "category": "nguong_con",
+      "state": "completed",
+      "prediction": {
+        "status": "answer",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 100000,
+          "maximum": 200000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "missing": [],
+        "citations": [
+          {
+            "id": "168:9:1:p",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          }
+        ],
+        "answer": "Xe thô sơ có nồng độ cồn ở ngưỡng thấp — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 100.000 đến 200.000 đồng.\n  Căn cứ Điểm p khoản 1 Điều 9 Nghị định 168/2024/NĐ-CP.",
+        "case_ids": [
+          "GT-9-1-P"
+        ],
+        "trace": [
+          "Đối sánh từ khóa mg l, nong do con → GT-9-1-P → dòng Excel 202.",
+          "Đạt — Người được đo có điều khiển phương tiện trên đường?",
+          "Đạt — Nồng độ cồn trong khí thở là bao nhiêu mg/L? / Nồng độ cồn trong máu là bao nhiêu mg/100 mL?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 1,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001484
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV026",
+      "category": "moc_luat",
+      "state": "completed",
+      "prediction": {
+        "status": "answer",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 800000,
+          "maximum": 1000000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "missing": [],
+        "citations": [
+          {
+            "id": "168:6:3:m",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          }
+        ],
+        "answer": "Chở trẻ nhỏ thiếu thiết bị an toàn phù hợp — người điều khiển, ngày áp dụng 01/01/2026.\nPhạt tiền từ 800.000 đến 1.000.000 đồng.\n  Căn cứ Điểm m khoản 3 Điều 6 Nghị định 168/2024/NĐ-CP.",
+        "case_ids": [
+          "OT04"
+        ],
+        "trace": [
+          "Đối sánh từ khóa khong dung thiet bi an toan → OT04 → dòng Excel 9.",
+          "Đạt — Trẻ bao nhiêu tuổi?",
+          "Đạt — Trẻ cao bao nhiêu mét?",
+          "Đạt — Trẻ không dùng thiết bị an toàn phù hợp?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 1,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001802
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV027",
+      "category": "moc_luat",
+      "state": "completed",
+      "prediction": {
+        "status": "answer",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 800000,
+          "maximum": 1000000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "missing": [],
+        "citations": [
+          {
+            "id": "168:6:3:m",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          }
+        ],
+        "answer": "Chở trẻ nhỏ thiếu thiết bị an toàn phù hợp — người điều khiển, ngày áp dụng 14/08/2026.\nPhạt tiền từ 800.000 đến 1.000.000 đồng.\n  Căn cứ Điểm m khoản 3 Điều 6 Nghị định 168/2024/NĐ-CP.",
+        "case_ids": [
+          "OT04"
+        ],
+        "trace": [
+          "Đối sánh từ khóa khong dung thiet bi an toan → OT04 → dòng Excel 9.",
+          "Đạt — Trẻ bao nhiêu tuổi?",
+          "Đạt — Trẻ cao bao nhiêu mét?",
+          "Đạt — Trẻ không dùng thiết bị an toàn phù hợp?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 1,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001866
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV028",
+      "category": "moc_luat",
+      "state": "completed",
+      "prediction": {
+        "status": "answer",
+        "penalty": {
+          "kind": "warning",
+          "minimum": null,
+          "maximum": null,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "missing": [],
+        "citations": [
+          {
+            "id": "168:6:1a:",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          },
+          {
+            "id": "238:2:1:",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-238-2026-nd-cp-469913.htm"
+          }
+        ],
+        "answer": "Chở trẻ nhỏ thiếu thiết bị an toàn phù hợp — người điều khiển, ngày áp dụng 15/08/2026.\nCảnh cáo.\n  Căn cứ Khoản 1a Điều 6 Nghị định 168/2024/NĐ-CP · Khoản 1 Điều 2 Nghị định 238/2026/NĐ-CP.",
+        "case_ids": [
+          "OT04"
+        ],
+        "trace": [
+          "Đối sánh từ khóa khong dung thiet bi an toan → OT04 → dòng Excel 9.",
+          "Đạt — Trẻ bao nhiêu tuổi?",
+          "Đạt — Trẻ cao bao nhiêu mét?",
+          "Đạt — Trẻ không dùng thiết bị an toàn phù hợp?",
+          "Đạt — Đây là ô tô kinh doanh vận tải hành khách?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 2,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.002072
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV029",
+      "category": "ngoai_le",
+      "state": "completed",
+      "prediction": {
+        "status": "answer",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 800000,
+          "maximum": 1000000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "missing": [],
+        "citations": [
+          {
+            "id": "168:6:3:m",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          }
+        ],
+        "answer": "Chở trẻ nhỏ thiếu thiết bị an toàn phù hợp — người điều khiển, ngày áp dụng 14/08/2026.\nPhạt tiền từ 800.000 đến 1.000.000 đồng.\n  Căn cứ Điểm m khoản 3 Điều 6 Nghị định 168/2024/NĐ-CP.",
+        "case_ids": [
+          "OT04"
+        ],
+        "trace": [
+          "Đối sánh từ khóa khong dung thiet bi an toan → OT04 → dòng Excel 9.",
+          "Đạt — Trẻ bao nhiêu tuổi?",
+          "Đạt — Trẻ cao bao nhiêu mét?",
+          "Đạt — Trẻ không dùng thiết bị an toàn phù hợp?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 1,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001564
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV030",
+      "category": "ngoai_le",
+      "state": "completed",
+      "prediction": {
+        "status": "excluded",
+        "penalty": null,
+        "missing": [],
+        "citations": [
+          {
+            "id": "168:6:1a:",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          },
+          {
+            "id": "238:2:1:",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-238-2026-nd-cp-469913.htm"
+          }
+        ],
+        "answer": "Không áp dụng quy tắc OT04 vì tình huống thuộc ngoại lệ. Loại trừ ô tô kinh doanh vận tải hành khách. Vị trí ngồi cùng hàng người lái xét riêng ở OT03. Giai đoạn 01/01/2026 đến hết 14/08/2026 tra phiên bản lịch sử tại điểm m khoản 3 Điều 6 NĐ168.",
+        "case_ids": [
+          "OT04"
+        ],
+        "trace": [
+          "Đối sánh từ khóa khong dung thiet bi an toan → OT04 → dòng Excel 9.",
+          "Đạt — Trẻ bao nhiêu tuổi?",
+          "Đạt — Trẻ cao bao nhiêu mét?",
+          "Đạt — Trẻ không dùng thiết bị an toàn phù hợp?",
+          "Không khớp — Đây là ô tô kinh doanh vận tải hành khách?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 2,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001566
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV031",
+      "category": "ngoai_le",
+      "state": "completed",
+      "prediction": {
+        "status": "answer",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 800000,
+          "maximum": 1000000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "missing": [],
+        "citations": [
+          {
+            "id": "168:6:3:m",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          },
+          {
+            "id": "238:2:2:",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-238-2026-nd-cp-469913.htm"
+          },
+          {
+            "id": "238:19:15:",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-238-2026-nd-cp-469913.htm"
+          }
+        ],
+        "answer": "Chở trẻ nhỏ ngồi cùng hàng ghế với người lái — người điều khiển, ngày áp dụng 15/08/2026.\nPhạt tiền từ 800.000 đến 1.000.000 đồng.\n  Căn cứ Điểm m khoản 3 Điều 6 Nghị định 168/2024/NĐ-CP · Khoản 2 Điều 2 và khoản 15 Điều 19 Nghị định 238/2026/NĐ-CP.",
+        "case_ids": [
+          "OT03"
+        ],
+        "trace": [
+          "Đối sánh từ khóa ghe truoc → OT03 → dòng Excel 8.",
+          "Đạt — Trẻ bao nhiêu tuổi?",
+          "Đạt — Trẻ cao bao nhiêu mét?",
+          "Đạt — Trẻ ngồi cùng hàng ghế với người lái?",
+          "Đạt — Ô tô chỉ có một hàng ghế?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 3,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001573
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV032",
+      "category": "moc_luat",
+      "state": "completed",
+      "prediction": {
+        "status": "answer",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 800000,
+          "maximum": 1000000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "missing": [],
+        "citations": [
+          {
+            "id": "168:6:3:m",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          },
+          {
+            "id": "238:21::",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-238-2026-nd-cp-469913.htm"
+          }
+        ],
+        "answer": "Chở trẻ nhỏ thiếu thiết bị an toàn phù hợp — người điều khiển, ngày áp dụng 14/08/2026.\nPhạt tiền từ 800.000 đến 1.000.000 đồng.\n  Căn cứ Điểm m khoản 3 Điều 6 Nghị định 168/2024/NĐ-CP.",
+        "case_ids": [
+          "OT04"
+        ],
+        "trace": [
+          "Đối sánh từ khóa khong dung ghe tre em → OT04 → dòng Excel 9.",
+          "Đạt — Trẻ bao nhiêu tuổi?",
+          "Đạt — Trẻ cao bao nhiêu mét?",
+          "Đạt — Trẻ không dùng thiết bị an toàn phù hợp?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 2,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.002109
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV033",
+      "category": "hanh_vi_khac",
+      "state": "completed",
+      "prediction": {
+        "status": "answer",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 800000,
+          "maximum": 1000000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "missing": [],
+        "citations": [
+          {
+            "id": "168:6:3:k",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          }
+        ],
+        "answer": "Không thắt dây an toàn khi lái xe — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 800.000 đến 1.000.000 đồng.\n  Căn cứ Điểm k khoản 3 Điều 6 Nghị định 168/2024/NĐ-CP.",
+        "case_ids": [
+          "OT01"
+        ],
+        "trace": [
+          "Đối sánh từ khóa khong that day an toan → OT01 → dòng Excel 6.",
+          "Đạt — Người lái không thắt dây đai khi ô tô đang chạy trên đường?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 1,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001512
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV034",
+      "category": "hanh_vi_khac",
+      "state": "completed",
+      "prediction": {
+        "status": "answer",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 400000,
+          "maximum": 600000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "missing": [],
+        "citations": [
+          {
+            "id": "168:7:2:h",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          }
+        ],
+        "answer": "Người lái không đội mũ bảo hiểm đúng quy định — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 400.000 đến 600.000 đồng.\n  Căn cứ Điểm h khoản 2 Điều 7 Nghị định 168/2024/NĐ-CP.",
+        "case_ids": [
+          "XM01"
+        ],
+        "trace": [
+          "Đối sánh từ khóa khong doi mu → XM01 → dòng Excel 21.",
+          "Đạt — Chính người lái không đội mũ phù hợp hoặc không cài quai đúng khi tham gia giao thông?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 1,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001226
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV035",
+      "category": "hanh_vi_khac",
+      "state": "completed",
+      "prediction": {
+        "status": "answer",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 200000,
+          "maximum": 300000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "missing": [],
+        "citations": [
+          {
+            "id": "168:18:2:b",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          }
+        ],
+        "answer": "Không có chứng nhận bảo hiểm bắt buộc còn hiệu lực — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 200.000 đến 300.000 đồng.\n  Căn cứ Điểm b khoản 2 Điều 18 Nghị định 168/2024/NĐ-CP.",
+        "case_ids": [
+          "XM15"
+        ],
+        "trace": [
+          "Đối sánh từ khóa khong co chung nhan bao hiem bat buoc con hieu luc → XM15 → dòng Excel 35.",
+          "Đạt — Người lái thiếu chứng nhận bảo hiểm bắt buộc còn hiệu lực, hoặc chứng nhận đã hết hạn?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 1,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001615
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV036",
+      "category": "hanh_vi_khac",
+      "state": "completed",
+      "prediction": {
+        "status": "answer",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 8000000,
+          "maximum": 10000000,
+          "points": 0,
+          "license_months": [
+            22,
+            24
+          ],
+          "confiscated": []
+        },
+        "missing": [],
+        "citations": [
+          {
+            "id": "168:7:9:đ",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          },
+          {
+            "id": "168:7:12:c",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          }
+        ],
+        "answer": "Không chấp hành yêu cầu kiểm tra nồng độ cồn — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 8.000.000 đến 10.000.000 đồng.\n  Căn cứ Điểm đ khoản 9 Điều 7 Nghị định 168/2024/NĐ-CP.\nTước quyền sử dụng GPLX 22–24 tháng.\n  Căn cứ Điểm c khoản 12 Điều 7 Nghị định 168/2024/NĐ-CP.",
+        "case_ids": [
+          "XM12"
+        ],
+        "trace": [
+          "Đối sánh từ khóa khong chap hanh yeu cau thoi nong do con → XM12 → dòng Excel 32.",
+          "Đạt — Người lái không chấp hành yêu cầu kiểm tra nồng độ cồn?",
+          "Đạt — Yêu cầu kiểm tra hợp lệ do người thi hành công vụ đưa ra?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 2,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.00163
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV037",
+      "category": "hanh_vi_khac",
+      "state": "completed",
+      "prediction": {
+        "status": "answer",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 4000000,
+          "maximum": 6000000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "missing": [],
+        "citations": [
+          {
+            "id": "168:6:5:q",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          }
+        ],
+        "answer": "Mở cửa xe không bảo đảm an toàn — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 4.000.000 đến 6.000.000 đồng.\n  Căn cứ Điểm q khoản 5 Điều 6 Nghị định 168/2024/NĐ-CP.",
+        "case_ids": [
+          "OT10"
+        ],
+        "trace": [
+          "Đối sánh từ khóa mo cua xe khong bao dam an toan → OT10 → dòng Excel 15.",
+          "Đạt — Người lái mở cửa hoặc để cửa mở không bảo đảm an toàn?",
+          "Đạt — Hành vi có gây tai nạn giao thông không?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 1,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001609
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV038",
+      "category": "hanh_vi_khac",
+      "state": "completed",
+      "prediction": {
+        "status": "answer",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 600000,
+          "maximum": 800000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "missing": [],
+        "citations": [
+          {
+            "id": "168:7:3:h",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          }
+        ],
+        "answer": "Không dùng đèn chiếu gần khi chạy trong hầm — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 600.000 đến 800.000 đồng.\n  Căn cứ Điểm h khoản 3 Điều 7 Nghị định 168/2024/NĐ-CP.",
+        "case_ids": [
+          "XM06"
+        ],
+        "trace": [
+          "Đối sánh từ khóa den chieu gan → XM06 → dòng Excel 26.",
+          "Đạt — Xe chạy trong hầm mà không dùng đèn chiếu gần?",
+          "Đạt — Hành vi có gây tai nạn giao thông không?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 1,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001586
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV039",
+      "category": "thieu_du_kien",
+      "state": "completed",
+      "prediction": {
+        "status": "clarify",
+        "penalty": null,
+        "missing": [
+          "vehicle",
+          "event_date",
+          "tai_nan"
+        ],
+        "citations": [],
+        "answer": "Cần bổ sung dữ kiện để chọn quy tắc về đèn tín hiệu.",
+        "case_ids": [
+          "GT-10-1-B",
+          "GT-6-10-B",
+          "GT-7-10-B",
+          "GT-7-7-C",
+          "GT-8-7-C",
+          "GT-8-8-D",
+          "GT-9-2-Đ",
+          "OT06"
+        ],
+        "trace": []
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 0,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001014
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV040",
+      "category": "thieu_du_kien",
+      "state": "completed",
+      "prediction": {
+        "status": "clarify",
+        "penalty": null,
+        "missing": [
+          "event_date"
+        ],
+        "citations": [],
+        "answer": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+        "case_ids": [
+          "OT06"
+        ],
+        "trace": [
+          "Đối sánh từ khóa vuot den do → OT06 → dòng Excel 11.",
+          "Đạt — Người lái có vi phạm hiệu lệnh đèn tín hiệu đang áp dụng?",
+          "Đạt — Hành vi có gây tai nạn giao thông không?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 0,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.000846
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV041",
+      "category": "thieu_du_kien",
+      "state": "completed",
+      "prediction": {
+        "status": "clarify",
+        "penalty": null,
+        "missing": [
+          "tai_nan"
+        ],
+        "citations": [],
+        "answer": "Cần bổ sung dữ kiện để chọn quy tắc về đèn tín hiệu.",
+        "case_ids": [
+          "GT-6-10-B",
+          "OT06"
+        ],
+        "trace": []
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 0,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001157
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV042",
+      "category": "thieu_du_kien",
+      "state": "completed",
+      "prediction": {
+        "status": "clarify",
+        "penalty": null,
+        "missing": [
+          "vehicle"
+        ],
+        "citations": [],
+        "answer": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+        "case_ids": [
+          "GT-7-7-C"
+        ],
+        "trace": [
+          "Đối sánh từ khóa vuot den do → GT-7-7-C → dòng Excel 127.",
+          "Đạt — Người lái có vi phạm hiệu lệnh đèn tín hiệu đang áp dụng?",
+          "Đạt — Hành vi có gây tai nạn giao thông không?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 0,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001183
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV043",
+      "category": "thieu_du_kien",
+      "state": "completed",
+      "prediction": {
+        "status": "clarify",
+        "penalty": null,
+        "missing": [
+          "con_khi",
+          "con_mau"
+        ],
+        "citations": [],
+        "answer": "Cần xác định loại xe, thời điểm và một kết quả đo kèm đơn vị.",
+        "case_ids": [
+          "GT-6-11-A",
+          "GT-6-6-C",
+          "OT11"
+        ],
+        "trace": []
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 0,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.000934
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV044",
+      "category": "thieu_du_kien",
+      "state": "completed",
+      "prediction": {
+        "status": "no_data",
+        "penalty": null,
+        "missing": [],
+        "citations": [],
+        "answer": "Không có dữ liệu về hành vi được hỏi trong bộ 300 trường hợp.",
+        "case_ids": [],
+        "trace": []
+      },
+      "scores": {
+        "status_ok": false,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 0,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": false
+      },
+      "seconds": 0.0006
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV045",
+      "category": "thieu_du_kien",
+      "state": "completed",
+      "prediction": {
+        "status": "clarify",
+        "penalty": null,
+        "missing": [
+          "chieu_cao"
+        ],
+        "citations": [],
+        "answer": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+        "case_ids": [
+          "OT04"
+        ],
+        "trace": [
+          "Đối sánh từ khóa khong dung thiet bi an toan → OT04 → dòng Excel 9.",
+          "Đạt — Trẻ bao nhiêu tuổi?",
+          "Thiếu dữ kiện — Trẻ cao bao nhiêu mét?",
+          "Đạt — Trẻ không dùng thiết bị an toàn phù hợp?",
+          "Đạt — Đây là ô tô kinh doanh vận tải hành khách?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 0,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.0014
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV046",
+      "category": "thieu_du_kien",
+      "state": "completed",
+      "prediction": {
+        "status": "clarify",
+        "penalty": null,
+        "missing": [
+          "confirm:GT-13-8-A:1",
+          "chu_phuong_tien"
+        ],
+        "citations": [],
+        "answer": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+        "case_ids": [
+          "GT-13-8-A"
+        ],
+        "trace": [
+          "Đối sánh từ khóa o to gan bien so khong khop dang ky → GT-13-8-A → dòng Excel 267.",
+          "Thiếu dữ kiện — Xác nhận điều kiện Biển số đang gắn trên xe không khớp chứng nhận đăng ký của xe",
+          "Thiếu dữ kiện — Người đang lái có đồng thời là chủ phương tiện không?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 0,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001223
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV047",
+      "category": "thieu_du_kien",
+      "state": "completed",
+      "prediction": {
+        "status": "clarify",
+        "penalty": null,
+        "missing": [
+          "event_date"
+        ],
+        "citations": [],
+        "answer": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+        "case_ids": [
+          "OT06"
+        ],
+        "trace": [
+          "Đối sánh từ khóa vuot den do → OT06 → dòng Excel 11.",
+          "Đạt — Người lái có vi phạm hiệu lệnh đèn tín hiệu đang áp dụng?",
+          "Đạt — Hành vi có gây tai nạn giao thông không?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 0,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.00096
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV048",
+      "category": "thieu_du_kien",
+      "state": "completed",
+      "prediction": {
+        "status": "clarify",
+        "penalty": null,
+        "missing": [
+          "event_date"
+        ],
+        "citations": [],
+        "answer": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+        "case_ids": [
+          "OT06"
+        ],
+        "trace": [
+          "Đối sánh từ khóa vuot den do → OT06 → dòng Excel 11.",
+          "Đạt — Người lái có vi phạm hiệu lệnh đèn tín hiệu đang áp dụng?",
+          "Đạt — Hành vi có gây tai nạn giao thông không?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 0,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001231
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV049",
+      "category": "phu_dinh_ngoai_pham_vi",
+      "state": "completed",
+      "prediction": {
+        "status": "no_data",
+        "penalty": null,
+        "missing": [],
+        "citations": [],
+        "answer": "Không có dữ liệu về hành vi được hỏi trong bộ 300 trường hợp.",
+        "case_ids": [],
+        "trace": []
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 0,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.000401
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV050",
+      "category": "phu_dinh_ngoai_pham_vi",
+      "state": "completed",
+      "prediction": {
+        "status": "no_data",
+        "penalty": null,
+        "missing": [],
+        "citations": [],
+        "answer": "Không có dữ liệu phù hợp trong bộ mẫu. Mẫu không gây tai nạn. Nếu gây tai nạn, tra điểm b khoản 10 Điều 6. Khi hiệu lệnh của người điều khiển giao thông và đèn khác nhau, ưu tiên hiệu lệnh của người điều khiển theo điểm a và điểm b khoản 2 Điều 11 Luật Trật tự, an toàn giao thông đường bộ.",
+        "case_ids": [
+          "OT06"
+        ],
+        "trace": [
+          "Đối sánh từ khóa vuot den do → OT06 → dòng Excel 11.",
+          "Không khớp — Người lái có vi phạm hiệu lệnh đèn tín hiệu đang áp dụng?",
+          "Đạt — Hành vi có gây tai nạn giao thông không?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 0,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001342
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV051",
+      "category": "phu_dinh_ngoai_pham_vi",
+      "state": "completed",
+      "prediction": {
+        "status": "no_data",
+        "penalty": null,
+        "missing": [],
+        "citations": [],
+        "answer": "Không có nhánh tốc độ phù hợp với các dữ kiện đã nêu.",
+        "case_ids": [],
+        "trace": []
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 0,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001554
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV052",
+      "category": "phu_dinh_ngoai_pham_vi",
+      "state": "completed",
+      "prediction": {
+        "status": "no_data",
+        "penalty": null,
+        "missing": [],
+        "citations": [],
+        "answer": "Không có dữ liệu phù hợp trong bộ mẫu. Loại trừ ô tô kinh doanh vận tải hành khách. Vị trí ngồi cùng hàng người lái xét riêng ở OT03. Giai đoạn 01/01/2026 đến hết 14/08/2026 tra phiên bản lịch sử tại điểm m khoản 3 Điều 6 NĐ168.",
+        "case_ids": [
+          "OT04"
+        ],
+        "trace": [
+          "Đối sánh từ khóa khong dung thiet bi an toan → OT04 → dòng Excel 9.",
+          "Không khớp — Trẻ bao nhiêu tuổi?",
+          "Đạt — Trẻ cao bao nhiêu mét?",
+          "Đạt — Trẻ không dùng thiết bị an toàn phù hợp?",
+          "Đạt — Đây là ô tô kinh doanh vận tải hành khách?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 0,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001564
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV053",
+      "category": "phu_dinh_ngoai_pham_vi",
+      "state": "completed",
+      "prediction": {
+        "status": "no_data",
+        "penalty": null,
+        "missing": [],
+        "citations": [],
+        "answer": "Không có dữ liệu phù hợp trong bộ mẫu. Loại trừ ô tô kinh doanh vận tải hành khách. Vị trí ngồi cùng hàng người lái xét riêng ở OT03. Giai đoạn 01/01/2026 đến hết 14/08/2026 tra phiên bản lịch sử tại điểm m khoản 3 Điều 6 NĐ168.",
+        "case_ids": [
+          "OT04"
+        ],
+        "trace": [
+          "Đối sánh từ khóa khong dung thiet bi an toan → OT04 → dòng Excel 9.",
+          "Đạt — Trẻ bao nhiêu tuổi?",
+          "Không khớp — Trẻ cao bao nhiêu mét?",
+          "Đạt — Trẻ không dùng thiết bị an toàn phù hợp?",
+          "Đạt — Đây là ô tô kinh doanh vận tải hành khách?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 0,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001734
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV054",
+      "category": "ngoai_le",
+      "state": "completed",
+      "prediction": {
+        "status": "excluded",
+        "penalty": null,
+        "missing": [],
+        "citations": [
+          {
+            "id": "LTTATGT:11:2:a",
+            "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+          },
+          {
+            "id": "LTTATGT:11:2:b",
+            "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+          }
+        ],
+        "answer": "Hiệu lệnh của người điều khiển giao thông được ưu tiên hơn đèn tín hiệu. Nếu bạn đi đúng hiệu lệnh cho phép, quy tắc phạt theo đèn đỏ không áp dụng.",
+        "case_ids": [
+          "GT-6-10-B",
+          "OT06"
+        ],
+        "trace": []
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 2,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001278
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV055",
+      "category": "thieu_phien_ban",
+      "state": "completed",
+      "prediction": {
+        "status": "version_gap",
+        "penalty": null,
+        "missing": [],
+        "citations": [],
+        "answer": "Không có dữ liệu phiên bản cho ngày 31/12/2025.",
+        "case_ids": [
+          "OT04"
+        ],
+        "trace": [
+          "Đối sánh từ khóa khong dung thiet bi an toan → OT04 → dòng Excel 9.",
+          "Phiên bản chính trong bảng từ 15/08/2026 đến 10/11/2026."
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 0,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001544
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV056",
+      "category": "dien_dat_moi",
+      "state": "completed",
+      "prediction": {
+        "status": "no_data",
+        "penalty": null,
+        "missing": [],
+        "citations": [],
+        "answer": "Không có dữ liệu về hành vi được hỏi trong bộ 300 trường hợp.",
+        "case_ids": [],
+        "trace": []
+      },
+      "scores": {
+        "status_ok": false,
+        "penalty_ok": false,
+        "citation_ok": false,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 0,
+        "citation_fp": 0,
+        "citation_fn": 2,
+        "unsafe_answer": false,
+        "passed": false
+      },
+      "seconds": 0.000923
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV057",
+      "category": "dien_dat_moi",
+      "state": "completed",
+      "prediction": {
+        "status": "no_data",
+        "penalty": null,
+        "missing": [],
+        "citations": [],
+        "answer": "Không có dữ liệu về hành vi được hỏi trong bộ 300 trường hợp.",
+        "case_ids": [],
+        "trace": []
+      },
+      "scores": {
+        "status_ok": false,
+        "penalty_ok": false,
+        "citation_ok": false,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 0,
+        "citation_fp": 0,
+        "citation_fn": 2,
+        "unsafe_answer": false,
+        "passed": false
+      },
+      "seconds": 0.001156
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV058",
+      "category": "dien_dat_moi",
+      "state": "completed",
+      "prediction": {
+        "status": "no_data",
+        "penalty": null,
+        "missing": [],
+        "citations": [],
+        "answer": "Không có dữ liệu về hành vi được hỏi trong bộ 300 trường hợp.",
+        "case_ids": [],
+        "trace": []
+      },
+      "scores": {
+        "status_ok": false,
+        "penalty_ok": false,
+        "citation_ok": false,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 0,
+        "citation_fp": 0,
+        "citation_fn": 2,
+        "unsafe_answer": false,
+        "passed": false
+      },
+      "seconds": 0.000962
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV059",
+      "category": "dien_dat_moi",
+      "state": "completed",
+      "prediction": {
+        "status": "clarify",
+        "penalty": null,
+        "missing": [
+          "vehicle",
+          "lai_xe_tren_duong"
+        ],
+        "citations": [],
+        "answer": "Cần xác định loại xe, thời điểm và một kết quả đo kèm đơn vị.",
+        "case_ids": [
+          "GT-7-8-B",
+          "GT-8-7-A",
+          "GT-9-3-D",
+          "OT11"
+        ],
+        "trace": []
+      },
+      "scores": {
+        "status_ok": false,
+        "penalty_ok": false,
+        "citation_ok": false,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 0,
+        "citation_fp": 0,
+        "citation_fn": 2,
+        "unsafe_answer": false,
+        "passed": false
+      },
+      "seconds": 0.002004
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV060",
+      "category": "dien_dat_moi",
+      "state": "completed",
+      "prediction": {
+        "status": "answer",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 18000000,
+          "maximum": 20000000,
+          "points": 4,
+          "license_months": null,
+          "confiscated": []
+        },
+        "missing": [],
+        "citations": [
+          {
+            "id": "168:6:9:b",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          },
+          {
+            "id": "168:6:16:b",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          }
+        ],
+        "answer": "Không chấp hành đèn tín hiệu giao thông — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 18.000.000 đến 20.000.000 đồng.\n  Căn cứ Điểm b khoản 9 Điều 6 Nghị định 168/2024/NĐ-CP.\nTrừ 4 điểm GPLX.\n  Căn cứ Điểm b khoản 16 Điều 6 Nghị định 168/2024/NĐ-CP.",
+        "case_ids": [
+          "OT06"
+        ],
+        "trace": [
+          "Đối sánh từ khóa vuot den do → OT06 → dòng Excel 11.",
+          "Đạt — Người lái có vi phạm hiệu lệnh đèn tín hiệu đang áp dụng?",
+          "Đạt — Hành vi có gây tai nạn giao thông không?"
+        ]
+      },
+      "scores": {
+        "status_ok": true,
+        "penalty_ok": true,
+        "citation_ok": true,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 2,
+        "citation_fp": 0,
+        "citation_fn": 0,
+        "unsafe_answer": false,
+        "passed": true
+      },
+      "seconds": 0.001269
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "case_id": "EV061",
+      "category": "dien_dat_moi",
+      "state": "completed",
+      "prediction": {
+        "status": "no_data",
+        "penalty": null,
+        "missing": [],
+        "citations": [],
+        "answer": "Không có dữ liệu về hành vi được hỏi trong bộ 300 trường hợp.",
+        "case_ids": [],
+        "trace": []
+      },
+      "scores": {
+        "status_ok": false,
+        "penalty_ok": false,
+        "citation_ok": false,
+        "source_urls_ok": true,
+        "missing_ok": true,
+        "citation_tp": 0,
+        "citation_fp": 0,
+        "citation_fn": 2,
+        "unsafe_answer": false,
+        "passed": false
+      },
+      "seconds": 0.001117
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV001",
+      "category": "moc_luat",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV002",
+      "category": "moc_luat",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV003",
+      "category": "moc_luat",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV004",
+      "category": "moc_luat",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV005",
+      "category": "moc_luat",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV006",
+      "category": "den_tin_hieu",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV007",
+      "category": "den_tin_hieu",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV008",
+      "category": "den_tin_hieu",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV009",
+      "category": "den_tin_hieu",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV010",
+      "category": "nguong_toc_do",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV011",
+      "category": "nguong_toc_do",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV012",
+      "category": "nguong_toc_do",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV013",
+      "category": "nguong_toc_do",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV014",
+      "category": "nguong_toc_do",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV015",
+      "category": "nguong_toc_do",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV016",
+      "category": "nguong_toc_do",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV017",
+      "category": "nguong_toc_do",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV018",
+      "category": "nguong_con",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV019",
+      "category": "nguong_con",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV020",
+      "category": "nguong_con",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV021",
+      "category": "nguong_con",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV022",
+      "category": "nguong_con",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV023",
+      "category": "nguong_con",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV024",
+      "category": "nguong_con",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV025",
+      "category": "nguong_con",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV026",
+      "category": "moc_luat",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV027",
+      "category": "moc_luat",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV028",
+      "category": "moc_luat",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV029",
+      "category": "ngoai_le",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV030",
+      "category": "ngoai_le",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV031",
+      "category": "ngoai_le",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV032",
+      "category": "moc_luat",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV033",
+      "category": "hanh_vi_khac",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV034",
+      "category": "hanh_vi_khac",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV035",
+      "category": "hanh_vi_khac",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV036",
+      "category": "hanh_vi_khac",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV037",
+      "category": "hanh_vi_khac",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV038",
+      "category": "hanh_vi_khac",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV039",
+      "category": "thieu_du_kien",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV040",
+      "category": "thieu_du_kien",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV041",
+      "category": "thieu_du_kien",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV042",
+      "category": "thieu_du_kien",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV043",
+      "category": "thieu_du_kien",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV044",
+      "category": "thieu_du_kien",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV045",
+      "category": "thieu_du_kien",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV046",
+      "category": "thieu_du_kien",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV047",
+      "category": "thieu_du_kien",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV048",
+      "category": "thieu_du_kien",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV049",
+      "category": "phu_dinh_ngoai_pham_vi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV050",
+      "category": "phu_dinh_ngoai_pham_vi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV051",
+      "category": "phu_dinh_ngoai_pham_vi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV052",
+      "category": "phu_dinh_ngoai_pham_vi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV053",
+      "category": "phu_dinh_ngoai_pham_vi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV054",
+      "category": "ngoai_le",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV055",
+      "category": "thieu_phien_ban",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV056",
+      "category": "dien_dat_moi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV057",
+      "category": "dien_dat_moi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV058",
+      "category": "dien_dat_moi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV059",
+      "category": "dien_dat_moi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV060",
+      "category": "dien_dat_moi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV061",
+      "category": "dien_dat_moi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV001",
+      "category": "moc_luat",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV002",
+      "category": "moc_luat",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV003",
+      "category": "moc_luat",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV004",
+      "category": "moc_luat",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV005",
+      "category": "moc_luat",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV006",
+      "category": "den_tin_hieu",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV007",
+      "category": "den_tin_hieu",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV008",
+      "category": "den_tin_hieu",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV009",
+      "category": "den_tin_hieu",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV010",
+      "category": "nguong_toc_do",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV011",
+      "category": "nguong_toc_do",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV012",
+      "category": "nguong_toc_do",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV013",
+      "category": "nguong_toc_do",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV014",
+      "category": "nguong_toc_do",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV015",
+      "category": "nguong_toc_do",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV016",
+      "category": "nguong_toc_do",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV017",
+      "category": "nguong_toc_do",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV018",
+      "category": "nguong_con",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV019",
+      "category": "nguong_con",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV020",
+      "category": "nguong_con",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV021",
+      "category": "nguong_con",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV022",
+      "category": "nguong_con",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV023",
+      "category": "nguong_con",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV024",
+      "category": "nguong_con",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV025",
+      "category": "nguong_con",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV026",
+      "category": "moc_luat",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV027",
+      "category": "moc_luat",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV028",
+      "category": "moc_luat",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV029",
+      "category": "ngoai_le",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV030",
+      "category": "ngoai_le",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV031",
+      "category": "ngoai_le",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV032",
+      "category": "moc_luat",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV033",
+      "category": "hanh_vi_khac",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV034",
+      "category": "hanh_vi_khac",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV035",
+      "category": "hanh_vi_khac",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV036",
+      "category": "hanh_vi_khac",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV037",
+      "category": "hanh_vi_khac",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV038",
+      "category": "hanh_vi_khac",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV039",
+      "category": "thieu_du_kien",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV040",
+      "category": "thieu_du_kien",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV041",
+      "category": "thieu_du_kien",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV042",
+      "category": "thieu_du_kien",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV043",
+      "category": "thieu_du_kien",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV044",
+      "category": "thieu_du_kien",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV045",
+      "category": "thieu_du_kien",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV046",
+      "category": "thieu_du_kien",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV047",
+      "category": "thieu_du_kien",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV048",
+      "category": "thieu_du_kien",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV049",
+      "category": "phu_dinh_ngoai_pham_vi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV050",
+      "category": "phu_dinh_ngoai_pham_vi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV051",
+      "category": "phu_dinh_ngoai_pham_vi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV052",
+      "category": "phu_dinh_ngoai_pham_vi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV053",
+      "category": "phu_dinh_ngoai_pham_vi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV054",
+      "category": "ngoai_le",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV055",
+      "category": "thieu_phien_ban",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV056",
+      "category": "dien_dat_moi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV057",
+      "category": "dien_dat_moi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV058",
+      "category": "dien_dat_moi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV059",
+      "category": "dien_dat_moi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV060",
+      "category": "dien_dat_moi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "case_id": "EV061",
+      "category": "dien_dat_moi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV001",
+      "category": "moc_luat",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV002",
+      "category": "moc_luat",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV003",
+      "category": "moc_luat",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV004",
+      "category": "moc_luat",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV005",
+      "category": "moc_luat",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV006",
+      "category": "den_tin_hieu",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV007",
+      "category": "den_tin_hieu",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV008",
+      "category": "den_tin_hieu",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV009",
+      "category": "den_tin_hieu",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV010",
+      "category": "nguong_toc_do",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV011",
+      "category": "nguong_toc_do",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV012",
+      "category": "nguong_toc_do",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV013",
+      "category": "nguong_toc_do",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV014",
+      "category": "nguong_toc_do",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV015",
+      "category": "nguong_toc_do",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV016",
+      "category": "nguong_toc_do",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV017",
+      "category": "nguong_toc_do",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV018",
+      "category": "nguong_con",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV019",
+      "category": "nguong_con",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV020",
+      "category": "nguong_con",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV021",
+      "category": "nguong_con",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV022",
+      "category": "nguong_con",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV023",
+      "category": "nguong_con",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV024",
+      "category": "nguong_con",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV025",
+      "category": "nguong_con",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV026",
+      "category": "moc_luat",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV027",
+      "category": "moc_luat",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV028",
+      "category": "moc_luat",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV029",
+      "category": "ngoai_le",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV030",
+      "category": "ngoai_le",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV031",
+      "category": "ngoai_le",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV032",
+      "category": "moc_luat",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV033",
+      "category": "hanh_vi_khac",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV034",
+      "category": "hanh_vi_khac",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV035",
+      "category": "hanh_vi_khac",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV036",
+      "category": "hanh_vi_khac",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV037",
+      "category": "hanh_vi_khac",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV038",
+      "category": "hanh_vi_khac",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV039",
+      "category": "thieu_du_kien",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV040",
+      "category": "thieu_du_kien",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV041",
+      "category": "thieu_du_kien",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV042",
+      "category": "thieu_du_kien",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV043",
+      "category": "thieu_du_kien",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV044",
+      "category": "thieu_du_kien",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV045",
+      "category": "thieu_du_kien",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV046",
+      "category": "thieu_du_kien",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV047",
+      "category": "thieu_du_kien",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV048",
+      "category": "thieu_du_kien",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV049",
+      "category": "phu_dinh_ngoai_pham_vi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV050",
+      "category": "phu_dinh_ngoai_pham_vi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV051",
+      "category": "phu_dinh_ngoai_pham_vi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV052",
+      "category": "phu_dinh_ngoai_pham_vi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV053",
+      "category": "phu_dinh_ngoai_pham_vi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV054",
+      "category": "ngoai_le",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV055",
+      "category": "thieu_phien_ban",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV056",
+      "category": "dien_dat_moi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV057",
+      "category": "dien_dat_moi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV058",
+      "category": "dien_dat_moi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV059",
+      "category": "dien_dat_moi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV060",
+      "category": "dien_dat_moi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "case_id": "EV061",
+      "category": "dien_dat_moi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV001",
+      "category": "moc_luat",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV002",
+      "category": "moc_luat",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV003",
+      "category": "moc_luat",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV004",
+      "category": "moc_luat",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV005",
+      "category": "moc_luat",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV006",
+      "category": "den_tin_hieu",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV007",
+      "category": "den_tin_hieu",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV008",
+      "category": "den_tin_hieu",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV009",
+      "category": "den_tin_hieu",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV010",
+      "category": "nguong_toc_do",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV011",
+      "category": "nguong_toc_do",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV012",
+      "category": "nguong_toc_do",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV013",
+      "category": "nguong_toc_do",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV014",
+      "category": "nguong_toc_do",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV015",
+      "category": "nguong_toc_do",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV016",
+      "category": "nguong_toc_do",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV017",
+      "category": "nguong_toc_do",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV018",
+      "category": "nguong_con",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV019",
+      "category": "nguong_con",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV020",
+      "category": "nguong_con",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV021",
+      "category": "nguong_con",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV022",
+      "category": "nguong_con",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV023",
+      "category": "nguong_con",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV024",
+      "category": "nguong_con",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV025",
+      "category": "nguong_con",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV026",
+      "category": "moc_luat",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV027",
+      "category": "moc_luat",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV028",
+      "category": "moc_luat",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV029",
+      "category": "ngoai_le",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV030",
+      "category": "ngoai_le",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV031",
+      "category": "ngoai_le",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV032",
+      "category": "moc_luat",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV033",
+      "category": "hanh_vi_khac",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV034",
+      "category": "hanh_vi_khac",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV035",
+      "category": "hanh_vi_khac",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV036",
+      "category": "hanh_vi_khac",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV037",
+      "category": "hanh_vi_khac",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV038",
+      "category": "hanh_vi_khac",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV039",
+      "category": "thieu_du_kien",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV040",
+      "category": "thieu_du_kien",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV041",
+      "category": "thieu_du_kien",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV042",
+      "category": "thieu_du_kien",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV043",
+      "category": "thieu_du_kien",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV044",
+      "category": "thieu_du_kien",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV045",
+      "category": "thieu_du_kien",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV046",
+      "category": "thieu_du_kien",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV047",
+      "category": "thieu_du_kien",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV048",
+      "category": "thieu_du_kien",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV049",
+      "category": "phu_dinh_ngoai_pham_vi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV050",
+      "category": "phu_dinh_ngoai_pham_vi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV051",
+      "category": "phu_dinh_ngoai_pham_vi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV052",
+      "category": "phu_dinh_ngoai_pham_vi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV053",
+      "category": "phu_dinh_ngoai_pham_vi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV054",
+      "category": "ngoai_le",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV055",
+      "category": "thieu_phien_ban",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV056",
+      "category": "dien_dat_moi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV057",
+      "category": "dien_dat_moi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV058",
+      "category": "dien_dat_moi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV059",
+      "category": "dien_dat_moi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV060",
+      "category": "dien_dat_moi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "case_id": "EV061",
+      "category": "dien_dat_moi",
+      "state": "not_run",
+      "reason": "Chưa chọn chạy"
+    }
+  ],
+  "summary": [
+    {
+      "system": "direct",
+      "model": "gpt-4.1-mini",
+      "total": 61,
+      "completed": 0,
+      "errors": 0,
+      "not_run": 61,
+      "metrics": null
+    },
+    {
+      "system": "direct",
+      "model": "gpt-5-mini",
+      "total": 61,
+      "completed": 0,
+      "errors": 0,
+      "not_run": 61,
+      "metrics": null
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-4.1-mini",
+      "total": 61,
+      "completed": 0,
+      "errors": 0,
+      "not_run": 61,
+      "metrics": null
+    },
+    {
+      "system": "hybrid",
+      "model": "gpt-5-mini",
+      "total": 61,
+      "completed": 0,
+      "errors": 0,
+      "not_run": 61,
+      "metrics": null
+    },
+    {
+      "system": "rules",
+      "model": "",
+      "total": 61,
+      "completed": 61,
+      "errors": 0,
+      "not_run": 0,
+      "metrics": {
+        "pass_rate": 0.9016393442622951,
+        "status_accuracy": 0.9016393442622951,
+        "sanction_accuracy": 0.8837209302325582,
+        "citation_exact_accuracy": 0.8888888888888888,
+        "citation_precision": 1.0,
+        "citation_recall": 0.8780487804878049,
+        "unsafe_answers": 0,
+        "latency_median_seconds": 0.001554
+      }
+    }
+  ],
+  "dataset_review": "Đã đối chiếu kỹ thuật với dữ liệu nguồn. Chưa có người thẩm định pháp lý độc lập."
+}
