@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key
+*.tmp
+~$*
+data/30_loi_giao_thong.xlsx
