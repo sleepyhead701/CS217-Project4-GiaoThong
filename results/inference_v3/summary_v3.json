@@ -1,0 +1,36 @@
+{
+  "v2": {
+    "clarify": 49,
+    "manual_requests": 9,
+    "exact_answers": 18
+  },
+  "v3": {
+    "clarify": 47,
+    "manual_requests": 1,
+    "exact_answers": 20
+  },
+  "lost": [],
+  "changes": [
+    [
+      "IT001",
+      "no_data",
+      "clarify"
+    ],
+    [
+      "IT012",
+      "clarify",
+      "no_data"
+    ],
+    [
+      "IT028",
+      "clarify",
+      "answer"
+    ],
+    [
+      "IT053",
+      "clarify",
+      "answer"
+    ]
+  ],
+  "converted": 25
+}

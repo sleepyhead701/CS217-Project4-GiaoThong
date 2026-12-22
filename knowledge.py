@@ -12,7 +12,7 @@ import networkx as nx
 from openpyxl import load_workbook
 
 from rules import (
-    ALCOHOL_CASES, ALCOHOL_REFUSAL_CASES, ALCOHOL_REFUSAL_TERMS, ALCOHOL_TERMS, Check, FACTS,
+    ALCOHOL_CASES, ALCOHOL_REFUSAL_CASES, ALCOHOL_REFUSAL_TERMS, ALCOHOL_TERMS, Check, FACTS, MOTION_CONDITIONS,
     RULES, SIGNAL_TERMS, Fact, Rule, alcohol_checks, flag, interval,
 )
 
@@ -254,9 +254,15 @@ def compile_rules(cases: dict[str, Case]) -> tuple[dict[str, Rule], dict[str, Fa
             ))
             continue
         checks = []
+        terms = case.keywords or ""
         for index, statement in enumerate(case.condition.splitlines(), 1):
             if statement == "Chính hành vi được hỏi không gây tai nạn giao thông.":
                 checks.append(flag("tai_nan", False))
+                continue
+            if statement in MOTION_CONDITIONS:
+                key, aliases = MOTION_CONDITIONS[statement]
+                checks.append(flag(key))
+                terms = " | ".join(filter(None, (terms, aliases)))
                 continue
             if statement == OWNER_CONDITION:
                 checks.append(flag("chu_phuong_tien", False, exception=True))
@@ -264,7 +270,7 @@ def compile_rules(cases: dict[str, Case]) -> tuple[dict[str, Rule], dict[str, Fa
             key = f"confirm:{case.id}:{index}"
             facts[key] = Fact(f"Xác nhận điều kiện {statement.rstrip('.')}")
             checks.append(flag(key))
-        rules[case.id] = Rule(case.keywords or "", tuple(checks))
+        rules[case.id] = Rule(terms, tuple(checks))
     return rules, facts
 
 
@@ -371,7 +377,8 @@ if __name__ == "__main__":
     case_data, source_urls, history = read_workbook(WORKBOOK)
     rules, facts = compile_rules(case_data)
     knowledge_graph = build_graph(case_data, source_urls, history, rules, facts)
-    target = ROOT / "data" / "do_thi.graphml"
+    target = ROOT / "results" / "validation" / "do_thi.graphml"
+    target.parent.mkdir(exist_ok=True,parents=True)
     nx.write_graphml(knowledge_graph, target)
     print(f"{knowledge_graph.number_of_nodes()} nút, {knowledge_graph.number_of_edges()} cạnh → {target}")
 

@@ -1,0 +1,2665 @@
+{
+  "version": "IT100-v1.1",
+  "as_of": "2026-11-10",
+  "sources": {
+    "168": {
+      "title": "Nghị định 168/2024/NĐ-CP",
+      "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm",
+      "accepted_urls": [
+        "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-168-2024-nd-cp-quy-dinh-xu-phat-vi-pham-hanh-chinh-ve-trat-tu-atgt-duong-bo-119241231164556785.htm"
+      ]
+    },
+    "238": {
+      "title": "Nghị định 238/2026/NĐ-CP",
+      "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-238-2026-nd-cp-469913.htm",
+      "accepted_urls": []
+    },
+    "100": {
+      "title": "Nghị định 100/2019/NĐ-CP",
+      "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-100-2019-nd-cp-30341/29262.htm",
+      "accepted_urls": [
+        "https://congbao.chinhphu.vn/tai-ve-van-ban-so-100-2019-nd-cp-30341-29262?format=pdf"
+      ]
+    },
+    "123": {
+      "title": "Nghị định 123/2021/NĐ-CP",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/01/nd-123_2021-12-28-1-.signed.pdf",
+      "accepted_urls": []
+    },
+    "LTTATGT": {
+      "title": "Luật Trật tự an toàn giao thông đường bộ",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+      "accepted_urls": []
+    }
+  },
+  "provenance": "Câu mới do trợ lý AI biên soạn sau khi chốt code. Ánh xạ thủ công tình huống vào mã Excel. Chép chế tài và căn cứ từ phiên bản trong workbook, không sinh bằng Engine.answer. Hai ca hiệu lệnh tham chiếu Điều 11 Luật TTATGT. V1.1 làm rõ hậu quả ở 7 câu và ngày xảy ra ở IT065, giữ nguyên toàn bộ nhãn của v1.",
+  "review_status": "Đã kiểm tra kỹ thuật. Chưa được người độc lập thẩm định. Dùng chung dữ liệu pháp luật với CSTT.",
+  "evaluation_scope": "Một hành vi trong phạm vi bộ 300 trường hợp. no_data diễn đạt giới hạn của bộ dữ liệu, không kết luận tình huống được pháp luật cho phép.",
+  "cases": [
+    {
+      "id": "IT001",
+      "split": "independent",
+      "category": "new_case",
+      "question": "Tối 18/03/2026, tôi lái ô tô chở bạn ngồi ghế phụ có sẵn dây đai. Bạn tôi không cài dây suốt lúc xe chạy. Riêng tôi là tài xế thì bị xử lý ra sao?",
+      "scenario_date": "2026-03-18",
+      "expected": {
+        "status": "answer",
+        "case_id": "OT02",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 800000,
+          "maximum": 1000000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:6:3:l"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:3:l"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Chở người không thắt dây an toàn"
+    },
+    {
+      "id": "IT002",
+      "split": "independent",
+      "category": "new_case",
+      "question": "Sáng 06/04/2025, tới ngã tư tôi đánh lái ô tô sang trái mà quên bật xi nhan. Không có tai nạn. Mức phạt là bao nhiêu?",
+      "scenario_date": "2025-04-06",
+      "expected": {
+        "status": "answer",
+        "case_id": "OT08",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 800000,
+          "maximum": 1000000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:6:3:c"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:3:c"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Rẽ không bật tín hiệu báo hướng rẽ"
+    },
+    {
+      "id": "IT003",
+      "split": "independent",
+      "category": "new_case",
+      "question": "Tôi bỏ ô tô lại trên phố để vào cửa hàng ngày 09/05/2026. Biển cấm đỗ ở đó đang có hiệu lực, đường không tắc, không xảy ra tai nạn, ngoài hầm và ngoài cao tốc. Tính lỗi đỗ xe thế nào?",
+      "scenario_date": "2026-05-09",
+      "expected": {
+        "status": "answer",
+        "case_id": "OT09",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 800000,
+          "maximum": 1000000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:6:3:e"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:3:e"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Đỗ xe tại nơi có biển cấm đỗ"
+    },
+    {
+      "id": "IT004",
+      "split": "independent",
+      "category": "new_case",
+      "question": "Lỡ mất lối ra cao tốc ngày 17/06/2025, tôi quay ngược đầu ô tô cá nhân ngay trên cao tốc. Xe không có quyền ưu tiên, không có tai nạn. Tôi có bị trừ điểm không?",
+      "scenario_date": "2025-06-17",
+      "expected": {
+        "status": "answer",
+        "case_id": "OT12",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 30000000,
+          "maximum": 40000000,
+          "points": 10,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:6:11:đ",
+          "168:6:16:d"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:11:đ",
+        "168:6:16:d"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Quay đầu xe trên đường cao tốc"
+    },
+    {
+      "id": "IT005",
+      "split": "independent",
+      "category": "new_case",
+      "question": "Để vượt đoạn ùn ứ ngày 25/02/2026, tôi cho xe hơi chạy một quãng ở làn dừng khẩn cấp của cao tốc, không gây tai nạn. Tôi chịu chế tài gì?",
+      "scenario_date": "2026-02-25",
+      "expected": {
+        "status": "answer",
+        "case_id": "OT14",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 4000000,
+          "maximum": 6000000,
+          "points": 2,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:6:5:d",
+          "168:6:16:a"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:5:d",
+        "168:6:16:a"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Chạy ở làn dừng xe khẩn cấp trên cao tốc"
+    },
+    {
+      "id": "IT006",
+      "split": "independent",
+      "category": "new_case",
+      "question": "Tôi lái ô tô dọc vỉa hè để né dòng xe ngày 07/07/2025 chứ không đi ngang để vào nhà hay cơ quan. Không gây tai nạn. Xin hỏi mức phạt.",
+      "scenario_date": "2025-07-07",
+      "expected": {
+        "status": "answer",
+        "case_id": "OT15",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 6000000,
+          "maximum": 8000000,
+          "points": 4,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:6:6:d",
+          "168:6:16:b"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:6:d",
+        "168:6:16:b"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Điều khiển ô tô đi trên vỉa hè"
+    },
+    {
+      "id": "IT007",
+      "split": "independent",
+      "category": "new_case",
+      "question": "Đi ăn về ngày 04/04/2026, tôi lái mô tô chở hai bạn cùng lớp đều 22 tuổi, khỏe mạnh, không thuộc ngoại lệ nào. Không xảy ra tai nạn. Người lái bị phạt thế nào?",
+      "scenario_date": "2026-04-04",
+      "expected": {
+        "status": "answer",
+        "case_id": "XM02",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 400000,
+          "maximum": 600000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:7:2:g"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:7:2:g"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Chở theo hai người ngoài các trường hợp được phép"
+    },
+    {
+      "id": "IT008",
+      "split": "independent",
+      "category": "new_case",
+      "question": "Ngày 21/01/2026 tôi đang chạy mô tô thì vừa cầm điện thoại trên tay vừa đọc tin nhắn. Không có tai nạn. Có bị trừ điểm bằng lái không?",
+      "scenario_date": "2026-01-21",
+      "expected": {
+        "status": "answer",
+        "case_id": "XM03",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 800000,
+          "maximum": 1000000,
+          "points": 4,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:7:4:đ",
+          "168:7:13:b"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:7:4:đ",
+        "168:7:13:b"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Cầm và sử dụng điện thoại khi lái xe"
+    },
+    {
+      "id": "IT009",
+      "split": "independent",
+      "category": "new_case",
+      "question": "Trưa 12/08/2025 tôi lái mô tô cá nhân ngược chiều một phố chỉ cho xe đi một hướng. Đây không phải xe ưu tiên, không gây tai nạn. Phạt bao nhiêu?",
+      "scenario_date": "2025-08-12",
+      "expected": {
+        "status": "answer",
+        "case_id": "XM04",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 4000000,
+          "maximum": 6000000,
+          "points": 2,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:7:7:a",
+          "168:7:13:a"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:7:7:a",
+        "168:7:13:a"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Đi ngược chiều đường một chiều hoặc đường có biển cấm"
+    },
+    {
+      "id": "IT010",
+      "split": "independent",
+      "category": "new_case",
+      "question": "Lúc 23 giờ ngày 19/07/2026, tôi đi mô tô thường và bấm còi gọi bạn trong khu đông dân cư. Xe không thuộc diện ưu tiên. Tôi chỉ bấm còi một lần. Việc này không gây tai nạn giao thông. Hỏi mức phạt.",
+      "scenario_date": "2026-07-19",
+      "expected": {
+        "status": "answer",
+        "case_id": "XM07",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 200000,
+          "maximum": 400000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:7:1:i"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:7:1:i"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Bấm còi ban đêm trong khu vực hạn chế"
+    },
+    {
+      "id": "IT011",
+      "split": "independent",
+      "category": "new_case",
+      "question": "Bốn người chúng tôi mỗi người một mô tô chạy song song thành một hàng ngang ngày 24/09/2025. Không gây tai nạn. Riêng tôi bị xử phạt thế nào?",
+      "scenario_date": "2025-09-24",
+      "expected": {
+        "status": "answer",
+        "case_id": "XM09",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 600000,
+          "maximum": 800000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:7:3:k"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:7:3:k"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Đi dàn hàng ngang từ ba xe trở lên"
+    },
+    {
+      "id": "IT012",
+      "split": "independent",
+      "category": "new_case",
+      "question": "Hôm 02/06/2026 tôi lái mô tô, người ngồi sau bung dù che mưa. Tôi không cầm dù. Việc này không gây tai nạn giao thông. Xét riêng trách nhiệm người cầm lái thì sao?",
+      "scenario_date": "2026-06-02",
+      "expected": {
+        "status": "answer",
+        "case_id": "XM10",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 200000,
+          "maximum": 400000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:7:1:d"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:7:1:d"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Chở người ngồi trên xe sử dụng ô"
+    },
+    {
+      "id": "IT013",
+      "split": "independent",
+      "category": "new_case",
+      "question": "Chiều 11/03/2025 tôi đỗ ô tô trên đoạn dốc ngoài đô thị, không chèn bánh. Xe không trôi và không gây tai nạn. Có khung phạt nào cho việc này?",
+      "scenario_date": "2025-03-11",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-6-2-D",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 600000,
+          "maximum": 800000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:6:2:d"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:2:d"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Đỗ ô tô trên dốc mà không chèn bánh"
+    },
+    {
+      "id": "IT014",
+      "split": "independent",
+      "category": "new_case",
+      "question": "Ngày 16/07/2026, giữa ban ngày tôi cho ô tô chạy xuyên hầm đường bộ mà không bật đèn chiếu gần. Việc này không gây tai nạn giao thông. Mức phạt thế nào?",
+      "scenario_date": "2026-07-16",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-6-3-N",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 800000,
+          "maximum": 1000000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:6:3:n"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:3:n"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Ô tô vào hầm không dùng đèn chiếu gần"
+    },
+    {
+      "id": "IT015",
+      "split": "independent",
+      "category": "new_case",
+      "question": "Một đoạn đường có biển tốc độ tối thiểu 50 km/h. Ngày 27/05/2025 tôi lái ô tô chỉ 38 km/h dù đường thông thoáng và không có lý do buộc giảm tốc. Việc này không gây tai nạn giao thông. Lỗi này phạt bao nhiêu?",
+      "scenario_date": "2025-05-27",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-6-3-O",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 800000,
+          "maximum": 1000000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:6:3:o"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:3:o"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Ô tô chạy dưới tốc độ tối thiểu"
+    },
+    {
+      "id": "IT016",
+      "split": "independent",
+      "category": "new_case",
+      "question": "Tôi lùi ô tô vài mét ngay trong hầm đường bộ hôm 12/02/2026 để nhặt đồ. Hầm ngoài cao tốc, không xảy ra tai nạn. Tôi phải chịu những gì?",
+      "scenario_date": "2026-02-12",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-6-4-Đ",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 2000000,
+          "maximum": 3000000,
+          "points": 2,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:6:4:đ",
+          "168:6:16:a"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:4:đ",
+        "168:6:16:a"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Ô tô lùi xe trong hầm"
+    },
+    {
+      "id": "IT017",
+      "split": "independent",
+      "category": "new_case",
+      "question": "Ngày 20/08/2026, xe cứu thương đang đi cấp cứu, có bật tín hiệu ưu tiên hợp lệ. Tôi lái ô tô có thể nhường mà vẫn chặn lối, không gây tai nạn. Xin mức xử phạt.",
+      "scenario_date": "2026-08-20",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-6-6-B",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 6000000,
+          "maximum": 8000000,
+          "points": 4,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:6:6:b",
+          "168:6:16:b"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:6:b",
+        "168:6:16:b"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Ô tô không nhường xe ưu tiên đang làm nhiệm vụ"
+    },
+    {
+      "id": "IT018",
+      "split": "independent",
+      "category": "new_case",
+      "question": "Ngày 28/03/2026 lúc 21 giờ, tôi điều khiển mô tô trên phố ngoài hầm, không bật đèn chiếu sáng vì đường có đèn phố. Việc này không gây tai nạn giao thông. Phạt thế nào?",
+      "scenario_date": "2026-03-28",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-7-1-G",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 200000,
+          "maximum": 400000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:7:1:g"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:7:1:g"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Mô tô không bật đèn chiếu sáng ban đêm"
+    },
+    {
+      "id": "IT019",
+      "split": "independent",
+      "category": "new_case",
+      "question": "Ngày 03/05/2025 một mình tôi lái mô tô chở thêm ba người lớn, không có tai nạn. Cả xe bốn người thì tài xế chịu mức nào?",
+      "scenario_date": "2025-05-03",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-7-3-B",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 600000,
+          "maximum": 800000,
+          "points": 2,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:7:3:b",
+          "168:7:13:a"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:7:3:b",
+        "168:7:13:a"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Mô tô chở từ ba hành khách trở lên"
+    },
+    {
+      "id": "IT020",
+      "split": "independent",
+      "category": "new_case",
+      "question": "Tôi dừng mô tô trên cầu đường tỉnh để ngắm cảnh ngày 14/09/2026. Cầu ngoài cao tốc, không xảy ra tai nạn. Mức phạt là gì?",
+      "scenario_date": "2026-09-14",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-7-3-C",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 600000,
+          "maximum": 800000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:7:3:c"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:7:3:c"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Mô tô dừng đỗ trên cầu"
+    },
+    {
+      "id": "IT021",
+      "split": "independent",
+      "category": "new_case",
+      "question": "Ngày 05/08/2025, tôi quay đầu mô tô khi vẫn ở bên trong hầm đường bộ. Không gây tai nạn, tôi có bị xử phạt không?",
+      "scenario_date": "2025-08-05",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-7-4-D",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 800000,
+          "maximum": 1000000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:7:4:d"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:7:4:d"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Mô tô quay đầu trong hầm"
+    },
+    {
+      "id": "IT022",
+      "split": "independent",
+      "category": "new_case",
+      "question": "Rẽ phải bằng mô tô ngày 10/02/2026, tôi không nhường cho người đi bộ đang sang đường trên vạch dành cho họ. Không có tai nạn. Phạt ra sao?",
+      "scenario_date": "2026-02-10",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-7-5-B",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 1000000,
+          "maximum": 2000000,
+          "points": 2,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:7:5:b",
+          "168:7:13:a"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:7:5:b",
+        "168:7:13:a"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Mô tô rẽ không nhường người đi bộ tại vạch qua đường"
+    },
+    {
+      "id": "IT023",
+      "split": "independent",
+      "category": "new_case",
+      "question": "Ngày 23/11/2025 tôi đạp xe đạp thường ngược chiều phố một chiều để về nhà. Xin hỏi mức xử lý với người đi xe đạp.",
+      "scenario_date": "2025-11-23",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-9-3-C",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 300000,
+          "maximum": 400000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:9:3:c"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:9:3:c"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Xe thô sơ đi ngược chiều đường một chiều"
+    },
+    {
+      "id": "IT024",
+      "split": "independent",
+      "category": "new_case",
+      "question": "Ngày 08/03/2026, tôi đi bộ băng qua đường ngay chỗ có biển cấm người đi bộ qua đường. Cá nhân tôi bị phạt bao nhiêu?",
+      "scenario_date": "2026-03-08",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-10-1-A",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 150000,
+          "maximum": 250000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:10:1:a"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:10:1:a"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Người đi bộ qua đường sai nơi"
+    },
+    {
+      "id": "IT025",
+      "split": "independent",
+      "category": "new_case",
+      "question": "Tôi là khách du lịch đi bộ vào đường cao tốc ngày 16/06/2025, không làm nhiệm vụ quản lý hay bảo trì đường. Mức xử phạt là gì?",
+      "scenario_date": "2025-06-16",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-10-2-A",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 400000,
+          "maximum": 600000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:10:2:a"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:10:2:a"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Người đi bộ vào đường cao tốc"
+    },
+    {
+      "id": "IT026",
+      "split": "independent",
+      "category": "new_case",
+      "question": "Hôm 30/04/2026 tôi đi bộ và bám vào thùng một xe tải đang chạy để đi nhờ một đoạn. Hành vi bám xe bị xử lý thế nào?",
+      "scenario_date": "2026-04-30",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-10-2-C",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 400000,
+          "maximum": 600000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:10:2:c"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:10:2:c"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Người đi bộ bám vào phương tiện đang chạy"
+    },
+    {
+      "id": "IT027",
+      "split": "independent",
+      "category": "new_case",
+      "question": "Ngày 13/01/2026 tôi dắt chó đi trên vỉa hè rồi để nguyên chất thải của chó ở đó, không dọn. Người dắt chó chịu phạt thế nào?",
+      "scenario_date": "2026-01-13",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-11-1-C",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 150000,
+          "maximum": 250000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:11:1:c"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:11:1:c"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Không dọn chất thải vật nuôi trên đường"
+    },
+    {
+      "id": "IT028",
+      "split": "independent",
+      "category": "new_case",
+      "question": "Hôm 08/09/2025, tôi dắt đàn bò đi vào cao tốc. Chỉ xét hành vi dẫn vật nuôi vào cao tốc thì xử lý thế nào?",
+      "scenario_date": "2025-09-08",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-11-3",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 1000000,
+          "maximum": 2000000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:11:3:"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:11:3:"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Dẫn vật nuôi hoặc điều khiển xe vật nuôi kéo vào cao tốc"
+    },
+    {
+      "id": "IT029",
+      "split": "independent",
+      "category": "new_case",
+      "question": "Chiều 15/06/2026 tôi cùng bạn đá bóng trên đường bộ ở nơi không được phép chơi bóng. Tôi là cá nhân tham gia, mức phạt bao nhiêu?",
+      "scenario_date": "2026-06-15",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-12-2-B",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 200000,
+          "maximum": 250000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:12:2:b"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:12:2:b"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Cá nhân đá bóng trái phép trên đường"
+    },
+    {
+      "id": "IT030",
+      "split": "independent",
+      "category": "new_case",
+      "question": "Gia đình thu hoạch vụ mùa, ngày 21/05/2025 tôi tự trải thóc ra lòng đường bộ để phơi. Cá nhân tôi bị xử lý ra sao?",
+      "scenario_date": "2025-05-21",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-12-2-G",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 200000,
+          "maximum": 250000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:12:2:g"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:12:2:g"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Cá nhân phơi lúa trên đường bộ"
+    },
+    {
+      "id": "IT031",
+      "split": "independent",
+      "category": "new_case",
+      "question": "Tôi là khách trên ô tô ngày 26/02/2026, ghế tôi có dây an toàn nhưng khi xe chạy tôi không đeo. Tôi hỏi mức phạt cho mình, không hỏi tài xế.",
+      "scenario_date": "2026-02-26",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-12-4",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 350000,
+          "maximum": 400000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:12:4:"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:12:4:"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Hành khách ô tô không thắt dây an toàn"
+    },
+    {
+      "id": "IT032",
+      "split": "independent",
+      "category": "new_case",
+      "question": "Ngày 13/03/2026 tôi đi xe đạp thuộc loại bắt buộc có phanh, dù biết cả hai phanh đều mất tác dụng. Hỏi khung phạt.",
+      "scenario_date": "2026-03-13",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-15-2",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 300000,
+          "maximum": 400000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:15:2:"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:15:2:"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Xe thô sơ thiếu phanh hoặc phanh mất tác dụng"
+    },
+    {
+      "id": "IT033",
+      "split": "independent",
+      "category": "new_case",
+      "question": "Ngày 03/10/2025 khi lái ô tô tải tôi cố ý đổ phế thải xây dựng trái phép ngay xuống đường phố. Tài xế chịu chế tài nào?",
+      "scenario_date": "2025-10-03",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-17-4",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 10000000,
+          "maximum": 15000000,
+          "points": 2,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:17:4:",
+          "168:17:5:"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:17:4:",
+        "168:17:5:"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Người lái ô tô đổ phế thải ra đường phố"
+    },
+    {
+      "id": "IT034",
+      "split": "independent",
+      "category": "new_case",
+      "question": "Ngày 20/04/2026 tôi vẫn lái ô tô khi giấy phép lái xe của mình đã quá hạn đúng ba tháng. Mức phạt ra sao?",
+      "scenario_date": "2026-04-20",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-18-8-A",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 8000000,
+          "maximum": 10000000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:18:8:a"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:18:8:a"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Lái ô tô với GPLX hết hạn dưới một năm"
+    },
+    {
+      "id": "IT035",
+      "split": "independent",
+      "category": "new_case",
+      "question": "Hôm 11/11/2025 tôi điều khiển ô tô dù chưa từng được cấp giấy phép lái xe. Không phải quên mang theo. Tôi phải chịu phạt bao nhiêu?",
+      "scenario_date": "2025-11-11",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-18-9-B",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 18000000,
+          "maximum": 20000000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:18:9:b"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:18:9:b"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Lái ô tô khi không có GPLX"
+    },
+    {
+      "id": "IT036",
+      "split": "independent",
+      "category": "paraphrase",
+      "question": "Tín hiệu đã đỏ mà tôi vẫn đánh xe hơi qua vạch và đi hết ngã tư ngày 22/05/2026. Việc đó không gây tai nạn. Phạt thế nào?",
+      "scenario_date": "2026-05-22",
+      "expected": {
+        "status": "answer",
+        "case_id": "OT06",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 18000000,
+          "maximum": 20000000,
+          "points": 4,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:6:9:b",
+          "168:6:16:b"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:9:b",
+        "168:6:16:b"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Không chấp hành đèn tín hiệu giao thông"
+    },
+    {
+      "id": "IT037",
+      "split": "independent",
+      "category": "paraphrase",
+      "question": "Ngày 04/03/2026 tôi đi mô tô, thấy đèn báo dừng màu đỏ nhưng cứ thế qua nút giao. Không có tai nạn. Tôi bị xử lý sao?",
+      "scenario_date": "2026-03-04",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-7-7-C",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 4000000,
+          "maximum": 6000000,
+          "points": 4,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:7:7:c",
+          "168:7:13:b"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:7:7:c",
+        "168:7:13:b"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Mô tô không chấp hành đèn tín hiệu"
+    },
+    {
+      "id": "IT038",
+      "split": "independent",
+      "category": "paraphrase",
+      "question": "Sáng 18/07/2025 đèn giao thông đã chuyển sang đỏ, tôi vẫn đạp xe đạp qua đường. Mức phạt dành cho tôi là gì?",
+      "scenario_date": "2025-07-18",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-9-2-Đ",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 150000,
+          "maximum": 250000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:9:2:đ"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:9:2:đ"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Xe đạp hoặc xe thô sơ không chấp hành đèn tín hiệu"
+    },
+    {
+      "id": "IT039",
+      "split": "independent",
+      "category": "paraphrase",
+      "question": "Chiều 06/08/2026 tôi lái xe hơi trên đường mà để dây đai an toàn buông bên cạnh suốt chuyến. Tôi bị phạt ra sao?",
+      "scenario_date": "2026-08-06",
+      "expected": {
+        "status": "answer",
+        "case_id": "OT01",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 800000,
+          "maximum": 1000000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:6:3:k"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:3:k"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Không thắt dây an toàn khi lái xe"
+    },
+    {
+      "id": "IT040",
+      "split": "independent",
+      "category": "paraphrase",
+      "question": "Đi mô tô ngày 29/04/2025, tôi treo mũ bảo hiểm ở tay lái, để đầu trần cả chặng. Xin hỏi chế tài dành cho người lái.",
+      "scenario_date": "2025-04-29",
+      "expected": {
+        "status": "answer",
+        "case_id": "XM01",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 400000,
+          "maximum": 600000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:7:2:h"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:7:2:h"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Người lái không đội mũ bảo hiểm đúng quy định"
+    },
+    {
+      "id": "IT041",
+      "split": "independent",
+      "category": "paraphrase",
+      "question": "Ngày 02/02/2026 tôi điều khiển mô tô trên đường. Hợp đồng bảo hiểm trách nhiệm dân sự bắt buộc đã hết hạn, tôi không có chứng nhận nào còn hiệu lực. Phạt bao nhiêu?",
+      "scenario_date": "2026-02-02",
+      "expected": {
+        "status": "answer",
+        "case_id": "XM15",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 200000,
+          "maximum": 300000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:18:2:b"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:18:2:b"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Không có chứng nhận bảo hiểm bắt buộc còn hiệu lực"
+    },
+    {
+      "id": "IT042",
+      "split": "independent",
+      "category": "paraphrase",
+      "question": "Tôi lái ô tô, ngày 07/05/2025 mở cửa phía ghế lái mà chưa bảo đảm an toàn cho xe đang tới. Không gây tai nạn. Xin hỏi mức xử phạt.",
+      "scenario_date": "2025-05-07",
+      "expected": {
+        "status": "answer",
+        "case_id": "OT10",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 4000000,
+          "maximum": 6000000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:6:5:q"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:5:q"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Mở cửa xe không bảo đảm an toàn"
+    },
+    {
+      "id": "IT043",
+      "split": "independent",
+      "category": "paraphrase",
+      "question": "Trưa 24/01/2026 tôi chạy mô tô qua hầm đường bộ mà không bật đèn cốt vì thấy hầm sáng. Việc này không gây tai nạn giao thông. Lỗi này phạt ra sao?",
+      "scenario_date": "2026-01-24",
+      "expected": {
+        "status": "answer",
+        "case_id": "XM06",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 600000,
+          "maximum": 800000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:7:3:h"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:7:3:h"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Không dùng đèn chiếu gần khi chạy trong hầm"
+    },
+    {
+      "id": "IT044",
+      "split": "independent",
+      "category": "paraphrase",
+      "question": "Ngày 08/04/2026, giới hạn trên đoạn tôi đi là 50 km/h, còn ô tô của tôi chạy 64 km/h. Không có tai nạn. Phải nộp bao nhiêu?",
+      "scenario_date": "2026-04-08",
+      "expected": {
+        "status": "answer",
+        "case_id": "OT05",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 4000000,
+          "maximum": 6000000,
+          "points": 2,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:6:5:đ",
+          "168:6:16:a"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:5:đ",
+        "168:6:16:a"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Chạy quá tốc độ quy định từ 10 đến 20 km/h"
+    },
+    {
+      "id": "IT045",
+      "split": "independent",
+      "category": "paraphrase",
+      "question": "Ngày 19/03/2025 tốc độ cho phép là 60 km/h. Máy ghi nhận xe hơi tôi điều khiển đi 87 km/h, không gây tai nạn. Chế tài nào áp dụng?",
+      "scenario_date": "2025-03-19",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-6-6-A",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 6000000,
+          "maximum": 8000000,
+          "points": 4,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:6:6:a",
+          "168:6:16:b"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:6:a",
+        "168:6:16:b"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Ô tô vượt tốc độ trên 20 đến 35 km/h"
+    },
+    {
+      "id": "IT046",
+      "split": "independent",
+      "category": "paraphrase",
+      "question": "Hôm 17/01/2026 mô tô tôi lái chạy nhanh hơn mức được phép 13 km/h. Không gây tai nạn thì xử lý thế nào?",
+      "scenario_date": "2026-01-17",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-7-4-A",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 800000,
+          "maximum": 1000000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:7:4:a"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:7:4:a"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Mô tô vượt tốc độ từ 10 đến 20 km/h"
+    },
+    {
+      "id": "IT047",
+      "split": "independent",
+      "category": "paraphrase",
+      "question": "Buổi kiểm tra ngày 19/02/2025 khi tôi lái ô tô trên đường cho kết quả mỗi lít khí thở có 0,16 miligam cồn. Hỏi mức phạt.",
+      "scenario_date": "2025-02-19",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-6-6-C",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 6000000,
+          "maximum": 8000000,
+          "points": 4,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:6:6:c",
+          "168:6:16:b"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:6:c",
+        "168:6:16:b"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Ô tô có nồng độ cồn ở ngưỡng thấp"
+    },
+    {
+      "id": "IT048",
+      "split": "independent",
+      "category": "paraphrase",
+      "question": "Ngày 17/09/2026 tôi lái xe hơi trên đường. Phiếu đo ghi 68 mg cồn trong 100 ml máu. Tôi có bị trừ điểm không?",
+      "scenario_date": "2026-09-17",
+      "expected": {
+        "status": "answer",
+        "case_id": "OT11",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 18000000,
+          "maximum": 20000000,
+          "points": 10,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:6:9:a",
+          "168:6:16:d"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:9:a",
+        "168:6:16:d"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Lái xe có nồng độ cồn ở ngưỡng giữa"
+    },
+    {
+      "id": "IT049",
+      "split": "independent",
+      "category": "paraphrase",
+      "question": "Hôm 26/09/2026, con tôi 6 tuổi cao 108 cm ngồi hàng ghế sau ô tô gia đình. Tôi lái xe mà không trang bị thiết bị an toàn phù hợp cho con. Xử lý sao?",
+      "scenario_date": "2026-09-26",
+      "expected": {
+        "status": "answer",
+        "case_id": "OT04",
+        "penalty": {
+          "kind": "warning",
+          "minimum": null,
+          "maximum": null,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:6:1a:",
+          "238:2:1:"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:1a:",
+        "238:2:1:"
+      ],
+      "review_note": "Phiên bản từ 15/08/2026. Chở trẻ nhỏ thiếu thiết bị an toàn phù hợp"
+    },
+    {
+      "id": "IT050",
+      "split": "independent",
+      "category": "paraphrase",
+      "question": "Tôi điều khiển ô tô đi qua nút giao khi đèn đang đỏ ngày 16/05/2026 và chính việc đó gây ra tai nạn giao thông. Khung nào áp dụng?",
+      "scenario_date": "2026-05-16",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-6-10-B",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 20000000,
+          "maximum": 22000000,
+          "points": 10,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:6:10:b",
+          "168:6:16:d"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:10:b",
+        "168:6:16:d"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Ô tô vượt đèn đỏ gây tai nạn"
+    },
+    {
+      "id": "IT051",
+      "split": "independent",
+      "category": "informal",
+      "question": "hom 04/08/2025 e lai oto vuot den do, ko gay tai nan. phat bn a?",
+      "scenario_date": "2025-08-04",
+      "expected": {
+        "status": "answer",
+        "case_id": "OT06",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 18000000,
+          "maximum": 20000000,
+          "points": 4,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:6:9:b",
+          "168:6:16:b"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:9:b",
+        "168:6:16:b"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Không chấp hành đèn tín hiệu giao thông"
+    },
+    {
+      "id": "IT052",
+      "split": "independent",
+      "category": "informal",
+      "question": "11/04/2026 đi mô tô lỡ vượt đèn đỏ, k gây TNGT, trừ mấy đ GPLX vậy ad?",
+      "scenario_date": "2026-04-11",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-7-7-C",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 4000000,
+          "maximum": 6000000,
+          "points": 4,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:7:7:c",
+          "168:7:13:b"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:7:7:c",
+        "168:7:13:b"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Mô tô không chấp hành đèn tín hiệu"
+    },
+    {
+      "id": "IT053",
+      "split": "independent",
+      "category": "informal",
+      "question": "minh lai xe hoi tren duong hom 24/07/2026 ma ko cai day an toan thi sao?",
+      "scenario_date": "2026-07-24",
+      "expected": {
+        "status": "answer",
+        "case_id": "OT01",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 800000,
+          "maximum": 1000000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:6:3:k"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:3:k"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Không thắt dây an toàn khi lái xe"
+    },
+    {
+      "id": "IT054",
+      "split": "independent",
+      "category": "informal",
+      "question": "22/06/2025 mình chạy mô tô k đội nón BH, có bị phạt tiền ko?",
+      "scenario_date": "2025-06-22",
+      "expected": {
+        "status": "answer",
+        "case_id": "XM01",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 400000,
+          "maximum": 600000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:7:2:h"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:7:2:h"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Người lái không đội mũ bảo hiểm đúng quy định"
+    },
+    {
+      "id": "IT055",
+      "split": "independent",
+      "category": "informal",
+      "question": "oto cua em chay 72km/h cho phep 60km/h, ngay 02/07/2026, ko gay tai nan. loi nay bn?",
+      "scenario_date": "2026-07-02",
+      "expected": {
+        "status": "answer",
+        "case_id": "OT05",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 4000000,
+          "maximum": 6000000,
+          "points": 2,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:6:5:đ",
+          "168:6:16:a"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:5:đ",
+        "168:6:16:a"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Chạy quá tốc độ quy định từ 10 đến 20 km/h"
+    },
+    {
+      "id": "IT056",
+      "split": "independent",
+      "category": "informal",
+      "question": "ngay 22/02/2026 lai oto tren duong, may do con bao 0.12 mg/l khi tho. muc phat?",
+      "scenario_date": "2026-02-22",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-6-6-C",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 6000000,
+          "maximum": 8000000,
+          "points": 4,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:6:6:c",
+          "168:6:16:b"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:6:c",
+        "168:6:16:b"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Ô tô có nồng độ cồn ở ngưỡng thấp"
+    },
+    {
+      "id": "IT057",
+      "split": "independent",
+      "category": "informal",
+      "question": "Lái ôtô trên đường hôm 27/08/2026, đo cồn 0,33mg/l khí thở. Bị trừ bn điểm GPLX v?",
+      "scenario_date": "2026-08-27",
+      "expected": {
+        "status": "answer",
+        "case_id": "OT11",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 18000000,
+          "maximum": 20000000,
+          "points": 10,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:6:9:a",
+          "168:6:16:d"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:9:a",
+        "168:6:16:d"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Lái xe có nồng độ cồn ở ngưỡng giữa"
+    },
+    {
+      "id": "IT058",
+      "split": "independent",
+      "category": "informal",
+      "question": "05/03/2025 e đi môtô quá tốc độ 17km/h, ko gây t.nạn thì sao ạ?",
+      "scenario_date": "2025-03-05",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-7-4-A",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 800000,
+          "maximum": 1000000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:7:4:a"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:7:4:a"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Mô tô vượt tốc độ từ 10 đến 20 km/h"
+    },
+    {
+      "id": "IT059",
+      "split": "independent",
+      "category": "informal",
+      "question": "di xe dap vuot den do luc sang 21/01/2026 co bi phat hong?",
+      "scenario_date": "2026-01-21",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-9-2-Đ",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 150000,
+          "maximum": 250000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:9:2:đ"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:9:2:đ"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Xe đạp hoặc xe thô sơ không chấp hành đèn tín hiệu"
+    },
+    {
+      "id": "IT060",
+      "split": "independent",
+      "category": "informal",
+      "question": "mình chạy mô tô trong hầm đường bộ 30/06/2026 mà quên bật đèn chiếu gần, ko gây tai nạn, phạt nhiu z?",
+      "scenario_date": "2026-06-30",
+      "expected": {
+        "status": "answer",
+        "case_id": "XM06",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 600000,
+          "maximum": 800000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:7:3:h"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:7:3:h"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Không dùng đèn chiếu gần khi chạy trong hầm"
+    },
+    {
+      "id": "IT061",
+      "split": "independent",
+      "category": "boundary",
+      "question": "Ngày 08/01/2026, ô tô tôi chạy đúng 45 km/h ở nơi cho phép 40 km/h, không gây tai nạn. Mức nào tính từ đúng mốc này?",
+      "scenario_date": "2026-01-08",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-6-3-A",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 800000,
+          "maximum": 1000000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:6:3:a"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:3:a"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Ô tô vượt tốc độ từ 5 đến dưới 10 km/h"
+    },
+    {
+      "id": "IT062",
+      "split": "independent",
+      "category": "boundary",
+      "question": "Tôi lái ô tô vượt giới hạn 9,99 km/h hôm 19/06/2025. Không gây tai nạn, số đo được chấp nhận nguyên giá trị. Phạt sao?",
+      "scenario_date": "2025-06-19",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-6-3-A",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 800000,
+          "maximum": 1000000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:6:3:a"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:3:a"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Ô tô vượt tốc độ từ 5 đến dưới 10 km/h"
+    },
+    {
+      "id": "IT063",
+      "split": "independent",
+      "category": "boundary",
+      "question": "Ô tô của tôi bị ghi nhận vượt đúng 10 km/h vào 23/02/2026, không gây tai nạn. Khung nào được dùng?",
+      "scenario_date": "2026-02-23",
+      "expected": {
+        "status": "answer",
+        "case_id": "OT05",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 4000000,
+          "maximum": 6000000,
+          "points": 2,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:6:5:đ",
+          "168:6:16:a"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:5:đ",
+        "168:6:16:a"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Chạy quá tốc độ quy định từ 10 đến 20 km/h"
+    },
+    {
+      "id": "IT064",
+      "split": "independent",
+      "category": "boundary",
+      "question": "Ngày 26/10/2025 ô tô tôi chạy 90 km/h, biển giới hạn 70 km/h, không tai nạn. Đúng mức chênh này bị phạt thế nào?",
+      "scenario_date": "2025-10-26",
+      "expected": {
+        "status": "answer",
+        "case_id": "OT05",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 4000000,
+          "maximum": 6000000,
+          "points": 2,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:6:5:đ",
+          "168:6:16:a"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:5:đ",
+        "168:6:16:a"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Chạy quá tốc độ quy định từ 10 đến 20 km/h"
+    },
+    {
+      "id": "IT065",
+      "split": "independent",
+      "category": "boundary",
+      "question": "Ngày 17/05/2026, tôi lái ô tô vượt tốc độ quy định 20,01 km/h. Không có tai nạn. Xét đúng số đo thì sao?",
+      "scenario_date": "2026-05-17",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-6-6-A",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 6000000,
+          "maximum": 8000000,
+          "points": 4,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:6:6:a",
+          "168:6:16:b"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:6:a",
+        "168:6:16:b"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Ô tô vượt tốc độ trên 20 đến 35 km/h"
+    },
+    {
+      "id": "IT066",
+      "split": "independent",
+      "category": "boundary",
+      "question": "Ngày 07/01/2025 ô tô tôi chạy 115 km/h tại đoạn tối đa 80 km/h, không gây tai nạn. Tôi chạm mốc trên của khung nào?",
+      "scenario_date": "2025-01-07",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-6-6-A",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 6000000,
+          "maximum": 8000000,
+          "points": 4,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:6:6:a",
+          "168:6:16:b"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:6:a",
+        "168:6:16:b"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Ô tô vượt tốc độ trên 20 đến 35 km/h"
+    },
+    {
+      "id": "IT067",
+      "split": "independent",
+      "category": "boundary",
+      "question": "Hôm 27/06/2026 tôi lái ô tô vượt tốc độ cho phép đúng 35,01 km/h và không gây tai nạn. Không làm tròn thì xử lý thế nào?",
+      "scenario_date": "2026-06-27",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-6-7-A",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 12000000,
+          "maximum": 14000000,
+          "points": 6,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:6:7:a",
+          "168:6:16:c"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:7:a",
+        "168:6:16:c"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Ô tô vượt tốc độ trên 35 km/h"
+    },
+    {
+      "id": "IT068",
+      "split": "independent",
+      "category": "boundary",
+      "question": "Ngày 01/05/2026 tôi lái ô tô trên đường, kết quả xét nghiệm đúng 50 mg cồn trên 100 ml máu. Áp dụng mức nào?",
+      "scenario_date": "2026-05-01",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-6-6-C",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 6000000,
+          "maximum": 8000000,
+          "points": 4,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:6:6:c",
+          "168:6:16:b"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:6:c",
+        "168:6:16:b"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Ô tô có nồng độ cồn ở ngưỡng thấp"
+    },
+    {
+      "id": "IT069",
+      "split": "independent",
+      "category": "boundary",
+      "question": "Hôm 03/07/2025 tôi lái ô tô trên đường, máy đo cồn ghi 0,400 mg/L khí thở. Giá trị đúng ngưỡng này thuộc khung nào?",
+      "scenario_date": "2025-07-03",
+      "expected": {
+        "status": "answer",
+        "case_id": "OT11",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 18000000,
+          "maximum": 20000000,
+          "points": 10,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:6:9:a",
+          "168:6:16:d"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:9:a",
+        "168:6:16:d"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Lái xe có nồng độ cồn ở ngưỡng giữa"
+    },
+    {
+      "id": "IT070",
+      "split": "independent",
+      "category": "boundary",
+      "question": "Ngày 02/09/2026 tôi điều khiển ô tô trên đường. Phiếu đo nồng độ cồn là 0,401 mg/L khí thở. Với số đo này tôi bị xử lý ra sao?",
+      "scenario_date": "2026-09-02",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-6-11-A",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 30000000,
+          "maximum": 40000000,
+          "points": 0,
+          "license_months": [
+            22,
+            24
+          ],
+          "confiscated": []
+        },
+        "citations": [
+          "168:6:11:a",
+          "168:6:15:c"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:11:a",
+        "168:6:15:c"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Ô tô có nồng độ cồn ở ngưỡng cao"
+    },
+    {
+      "id": "IT071",
+      "split": "independent",
+      "category": "temporal",
+      "question": "Tháng trước tôi tìm lại biên bản cũ. Tôi lái xe hơi vượt đèn đỏ ngày 19/12/2021, không gây tai nạn. Hỏi mức tại ngày vi phạm.",
+      "scenario_date": "2021-12-19",
+      "expected": {
+        "status": "answer",
+        "case_id": "OT06",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 3000000,
+          "maximum": 5000000,
+          "points": 0,
+          "license_months": [
+            1,
+            3
+          ],
+          "confiscated": []
+        },
+        "citations": [
+          "100:5:5:a",
+          "100:5:11:b"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "100:5:5:a",
+        "100:5:11:b"
+      ],
+      "review_note": "Phiên bản 01/01/2020–31/12/2021. Không chấp hành đèn tín hiệu giao thông"
+    },
+    {
+      "id": "IT072",
+      "split": "independent",
+      "category": "temporal",
+      "question": "Lần vượt đèn đỏ của tôi diễn ra hôm 07/01/2022 khi lái ô tô, không gây tai nạn. Theo phiên bản lúc đó thì sao?",
+      "scenario_date": "2022-01-07",
+      "expected": {
+        "status": "answer",
+        "case_id": "OT06",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 4000000,
+          "maximum": 6000000,
+          "points": 0,
+          "license_months": [
+            1,
+            3
+          ],
+          "confiscated": []
+        },
+        "citations": [
+          "100:5:5:a",
+          "123:2:34:đ",
+          "100:5:11:b"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "100:5:5:a",
+        "123:2:34:đ",
+        "100:5:11:b"
+      ],
+      "review_note": "Phiên bản 01/01/2022–31/12/2024. Không chấp hành đèn tín hiệu giao thông"
+    },
+    {
+      "id": "IT073",
+      "split": "independent",
+      "category": "temporal",
+      "question": "Tôi chạy mô tô vượt đèn đỏ ngày 20/10/2021, không có tai nạn. Hỏi quy định thời điểm đó.",
+      "scenario_date": "2021-10-20",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-7-7-C",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 600000,
+          "maximum": 1000000,
+          "points": 0,
+          "license_months": [
+            1,
+            3
+          ],
+          "confiscated": []
+        },
+        "citations": [
+          "100:6:4:e",
+          "100:6:10:b"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "100:6:4:e",
+        "100:6:10:b"
+      ],
+      "review_note": "Phiên bản 01/01/2020–31/12/2021. Mô tô không chấp hành đèn tín hiệu"
+    },
+    {
+      "id": "IT074",
+      "split": "independent",
+      "category": "temporal",
+      "question": "Tôi đi mô tô vượt đèn đỏ vào 06/02/2022, không gây tai nạn. Mức xử lý khi ấy thế nào?",
+      "scenario_date": "2022-02-06",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-7-7-C",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 800000,
+          "maximum": 1000000,
+          "points": 0,
+          "license_months": [
+            1,
+            3
+          ],
+          "confiscated": []
+        },
+        "citations": [
+          "100:6:4:e",
+          "123:2:34:g",
+          "100:6:10:b"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "100:6:4:e",
+        "123:2:34:g",
+        "100:6:10:b"
+      ],
+      "review_note": "Phiên bản 01/01/2022–31/12/2024. Mô tô không chấp hành đèn tín hiệu"
+    },
+    {
+      "id": "IT075",
+      "split": "independent",
+      "category": "temporal",
+      "question": "Hôm 30/12/2024, tôi cho ô tô vượt đèn đỏ nhưng không gây tai nạn. Cần tra mức đúng ngày xảy ra.",
+      "scenario_date": "2024-12-30",
+      "expected": {
+        "status": "answer",
+        "case_id": "OT06",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 4000000,
+          "maximum": 6000000,
+          "points": 0,
+          "license_months": [
+            1,
+            3
+          ],
+          "confiscated": []
+        },
+        "citations": [
+          "100:5:5:a",
+          "123:2:34:đ",
+          "100:5:11:b"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "100:5:5:a",
+        "123:2:34:đ",
+        "100:5:11:b"
+      ],
+      "review_note": "Phiên bản 01/01/2022–31/12/2024. Không chấp hành đèn tín hiệu giao thông"
+    },
+    {
+      "id": "IT076",
+      "split": "independent",
+      "category": "temporal",
+      "question": "Hôm 02/01/2025, tôi cho ô tô vượt đèn đỏ nhưng không gây tai nạn. Cần tra mức đúng ngày xảy ra.",
+      "scenario_date": "2025-01-02",
+      "expected": {
+        "status": "answer",
+        "case_id": "OT06",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 18000000,
+          "maximum": 20000000,
+          "points": 4,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:6:9:b",
+          "168:6:16:b"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:9:b",
+        "168:6:16:b"
+      ],
+      "review_note": "Phiên bản từ 01/01/2025. Không chấp hành đèn tín hiệu giao thông"
+    },
+    {
+      "id": "IT077",
+      "split": "independent",
+      "category": "temporal",
+      "question": "Ngày 13/08/2026 con tôi 7 tuổi cao 115 cm ngồi sau ô tô gia đình, tôi lái xe mà không dùng thiết bị an toàn cho cháu. Xét theo ngày đó xử lý sao?",
+      "scenario_date": "2026-08-13",
+      "expected": {
+        "status": "answer",
+        "case_id": "OT04",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 800000,
+          "maximum": 1000000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:6:3:m"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:3:m"
+      ],
+      "review_note": "Phiên bản 01/01/2026–14/08/2026. Chở trẻ nhỏ thiếu thiết bị an toàn phù hợp"
+    },
+    {
+      "id": "IT078",
+      "split": "independent",
+      "category": "temporal",
+      "question": "Ngày 16/08/2026 con tôi 7 tuổi cao 115 cm ngồi sau ô tô gia đình, tôi lái xe mà không dùng thiết bị an toàn cho cháu. Xét theo ngày đó xử lý sao?",
+      "scenario_date": "2026-08-16",
+      "expected": {
+        "status": "answer",
+        "case_id": "OT04",
+        "penalty": {
+          "kind": "warning",
+          "minimum": null,
+          "maximum": null,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:6:1a:",
+          "238:2:1:"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:1a:",
+        "238:2:1:"
+      ],
+      "review_note": "Phiên bản từ 15/08/2026. Chở trẻ nhỏ thiếu thiết bị an toàn phù hợp"
+    },
+    {
+      "id": "IT079",
+      "split": "independent",
+      "category": "temporal",
+      "question": "Tôi lái ô tô gia đình hôm 27/12/2025, chở bé 6 tuổi cao 110 cm ở ghế sau không có thiết bị an toàn. Kho dữ liệu có bản áp dụng lúc ấy không?",
+      "scenario_date": "2025-12-27",
+      "expected": {
+        "status": "version_gap",
+        "case_id": "OT04",
+        "penalty": null,
+        "citations": [],
+        "missing": []
+      },
+      "source_basis": [],
+      "review_note": "Ngoài các khoảng thời gian có phiên bản trong workbook."
+    },
+    {
+      "id": "IT080",
+      "split": "independent",
+      "category": "temporal",
+      "question": "Ngày 05/01/2027 tôi đi mô tô vượt đèn đỏ, không gây tai nạn. Bộ dữ liệu có phiên bản cho ngày này chưa?",
+      "scenario_date": "2027-01-05",
+      "expected": {
+        "status": "version_gap",
+        "case_id": "GT-7-7-C",
+        "penalty": null,
+        "citations": [],
+        "missing": []
+      },
+      "source_basis": [],
+      "review_note": "Ngoài các khoảng thời gian có phiên bản trong workbook."
+    },
+    {
+      "id": "IT081",
+      "split": "independent",
+      "category": "exception",
+      "question": "Hôm 12/07/2026, CSGT trực tiếp ra hiệu cho đúng hướng ô tô tôi đang lái được qua mặc dù đèn đỏ. Tôi đi đúng hiệu lệnh. Có áp dụng lỗi vượt đèn đỏ không?",
+      "scenario_date": "2026-07-12",
+      "expected": {
+        "status": "excluded",
+        "case_id": null,
+        "penalty": null,
+        "citations": [
+          "LTTATGT:11:2:a",
+          "LTTATGT:11:2:b"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "LTTATGT:11:2:a",
+        "LTTATGT:11:2:b"
+      ],
+      "review_note": "Đi đúng hiệu lệnh của người điều khiển giao thông."
+    },
+    {
+      "id": "IT082",
+      "split": "independent",
+      "category": "exception",
+      "question": "Đèn vẫn đỏ nhưng người điều khiển giao thông yêu cầu tôi đi tiếp khi tôi lái mô tô ngày 09/03/2025. Tôi làm đúng chỉ dẫn. Có xử lý theo đèn không?",
+      "scenario_date": "2025-03-09",
+      "expected": {
+        "status": "excluded",
+        "case_id": null,
+        "penalty": null,
+        "citations": [
+          "LTTATGT:11:2:a",
+          "LTTATGT:11:2:b"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "LTTATGT:11:2:a",
+        "LTTATGT:11:2:b"
+      ],
+      "review_note": "Đi đúng hiệu lệnh của người điều khiển giao thông."
+    },
+    {
+      "id": "IT083",
+      "split": "independent",
+      "category": "exception",
+      "question": "Ngày 26/08/2026, tôi lái taxi kinh doanh vận tải hành khách. Bé 7 tuổi cao 116 cm ngồi hàng sau không dùng thiết bị an toàn. Có áp dụng quy tắc thiết bị của xe gia đình không?",
+      "scenario_date": "2026-08-26",
+      "expected": {
+        "status": "excluded",
+        "case_id": "OT04",
+        "penalty": null,
+        "citations": [
+          "168:6:1a:",
+          "238:2:1:"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:1a:",
+        "238:2:1:"
+      ],
+      "review_note": "Loại trừ ô tô kinh doanh vận tải hành khách. Vị trí ngồi cùng hàng người lái xét riêng ở OT03. Giai đoạn 01/01/2026 đến hết 14/08/2026 tra phiên bản lịch sử tại điểm m khoản 3 Điều 6 NĐ168."
+    },
+    {
+      "id": "IT084",
+      "split": "independent",
+      "category": "exception",
+      "question": "Hôm 21/10/2025 tôi chỉ lái ô tô băng ngang vỉa hè để vào nhà mình, không chạy dọc vỉa hè. Có áp dụng lỗi đi trên vỉa hè không?",
+      "scenario_date": "2025-10-21",
+      "expected": {
+        "status": "excluded",
+        "case_id": "OT15",
+        "penalty": null,
+        "citations": [
+          "168:6:6:d"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:6:d"
+      ],
+      "review_note": "Loại trừ trường hợp đi qua vỉa hè để vào nhà hoặc cơ quan."
+    },
+    {
+      "id": "IT085",
+      "split": "independent",
+      "category": "exception",
+      "question": "Ngày 03/03/2026 tôi đi mô tô chở đúng hai người lớn, một người bị bệnh cần đi cấp cứu và một người đi cùng hỗ trợ. Không gây tai nạn. Có thuộc ngoại lệ chở hai người không?",
+      "scenario_date": "2026-03-03",
+      "expected": {
+        "status": "excluded",
+        "case_id": "XM02",
+        "penalty": null,
+        "citations": [
+          "168:7:2:g"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:7:2:g"
+      ],
+      "review_note": "Ngoại lệ gồm chở người bệnh đi cấp cứu, trẻ dưới 12 tuổi, người già yếu hoặc người khuyết tật, áp giải người vi phạm pháp luật. Mẫu không gây tai nạn. Từ 3 người được chở tra điểm b khoản 3 Điều 7."
+    },
+    {
+      "id": "IT086",
+      "split": "independent",
+      "category": "negation",
+      "question": "Tôi lái ô tô ngày 18/07/2026, dừng trước vạch lúc đèn đỏ và chỉ đi khi xanh. Tôi không vượt đèn đỏ, cũng không gây tai nạn. Có dữ liệu phạt lỗi vượt đèn đỏ không?",
+      "scenario_date": "2026-07-18",
+      "expected": {
+        "status": "no_data",
+        "case_id": null,
+        "penalty": null,
+        "citations": [],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:9:b"
+      ],
+      "review_note": "Câu phủ định điều kiện vi phạm."
+    },
+    {
+      "id": "IT087",
+      "split": "independent",
+      "category": "negation",
+      "question": "Hôm 17/04/2026 tôi đi mô tô và có đội mũ bảo hiểm đúng chuẩn, cài quai đúng cách suốt đường. Tôi không hề đi đầu trần. Có khung phạt không đội mũ không?",
+      "scenario_date": "2026-04-17",
+      "expected": {
+        "status": "no_data",
+        "case_id": null,
+        "penalty": null,
+        "citations": [],
+        "missing": []
+      },
+      "source_basis": [
+        "168:7:2:h"
+      ],
+      "review_note": "Câu phủ định điều kiện vi phạm."
+    },
+    {
+      "id": "IT088",
+      "split": "independent",
+      "category": "negation",
+      "question": "Lúc lái ô tô trên đường ngày 13/03/2025 tôi đã thắt dây an toàn từ đầu đến cuối. Tôi không bỏ dây. Có căn cứ phạt lỗi không thắt dây không?",
+      "scenario_date": "2025-03-13",
+      "expected": {
+        "status": "no_data",
+        "case_id": null,
+        "penalty": null,
+        "citations": [],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:3:k"
+      ],
+      "review_note": "Câu phủ định điều kiện vi phạm."
+    },
+    {
+      "id": "IT089",
+      "split": "independent",
+      "category": "negation",
+      "question": "Tôi lái ô tô ngày 23/06/2026, tốc độ thực tế 48 km/h, đoạn đường cho phép 60 km/h. Tôi không chạy quá tốc độ, không gây tai nạn. Có khung phạt vượt tốc độ nào khớp?",
+      "scenario_date": "2026-06-23",
+      "expected": {
+        "status": "no_data",
+        "case_id": null,
+        "penalty": null,
+        "citations": [],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:5:đ"
+      ],
+      "review_note": "Câu phủ định điều kiện vi phạm."
+    },
+    {
+      "id": "IT090",
+      "split": "independent",
+      "category": "negation",
+      "question": "Hôm 03/08/2026 tôi chạy mô tô, điện thoại cất kín trong cốp. Tôi không cầm và không sử dụng điện thoại lúc chạy. Có dữ liệu phạt tôi về hành vi này không?",
+      "scenario_date": "2026-08-03",
+      "expected": {
+        "status": "no_data",
+        "case_id": null,
+        "penalty": null,
+        "citations": [],
+        "missing": []
+      },
+      "source_basis": [
+        "168:7:4:đ"
+      ],
+      "review_note": "Câu phủ định điều kiện vi phạm."
+    },
+    {
+      "id": "IT091",
+      "split": "independent",
+      "category": "missing",
+      "question": "Tôi lái ô tô vượt đèn đỏ nhưng không gây ra tai nạn. Tôi không nhớ ngày xảy ra, cần bổ sung thông tin nào?",
+      "scenario_date": null,
+      "expected": {
+        "status": "clarify",
+        "case_id": null,
+        "penalty": null,
+        "citations": [],
+        "missing": [
+          "event_date"
+        ]
+      },
+      "source_basis": [
+        "168:6:9:b"
+      ],
+      "review_note": "Cần bổ sung event_date."
+    },
+    {
+      "id": "IT092",
+      "split": "independent",
+      "category": "missing",
+      "question": "Ngày 17/02/2026 tôi vượt đèn đỏ, không gây tai nạn. Tôi chưa nói mình điều khiển loại xe gì. Còn thiếu gì?",
+      "scenario_date": "2026-02-17",
+      "expected": {
+        "status": "clarify",
+        "case_id": null,
+        "penalty": null,
+        "citations": [],
+        "missing": [
+          "vehicle"
+        ]
+      },
+      "source_basis": [
+        "168:6:9:b"
+      ],
+      "review_note": "Cần bổ sung vehicle."
+    },
+    {
+      "id": "IT093",
+      "split": "independent",
+      "category": "missing",
+      "question": "Hôm 25/03/2025 tôi đi mô tô vượt đèn đỏ, chưa rõ chính việc đó có gây tai nạn hay không. Muốn xác định khung phải làm rõ gì?",
+      "scenario_date": "2025-03-25",
+      "expected": {
+        "status": "clarify",
+        "case_id": null,
+        "penalty": null,
+        "citations": [],
+        "missing": [
+          "tai_nan"
+        ]
+      },
+      "source_basis": [
+        "168:7:7:c"
+      ],
+      "review_note": "Cần bổ sung tai_nan."
+    },
+    {
+      "id": "IT094",
+      "split": "independent",
+      "category": "missing",
+      "question": "Tôi lái ô tô gia đình ngày 11/09/2026. Bé 6 tuổi ngồi sau, không dùng thiết bị an toàn. Tôi chưa biết chiều cao của con. Cần hỏi thêm gì?",
+      "scenario_date": "2026-09-11",
+      "expected": {
+        "status": "clarify",
+        "case_id": null,
+        "penalty": null,
+        "citations": [],
+        "missing": [
+          "chieu_cao"
+        ]
+      },
+      "source_basis": [
+        "168:6:1a:"
+      ],
+      "review_note": "Cần bổ sung chieu_cao."
+    },
+    {
+      "id": "IT095",
+      "split": "independent",
+      "category": "missing",
+      "question": "Ngày 18/05/2026 tôi lái ô tô chạy quá tốc độ, không gây tai nạn. Tôi chưa nói vượt bao nhiêu km/h. Có thể kết luận mức phạt chưa?",
+      "scenario_date": "2026-05-18",
+      "expected": {
+        "status": "clarify",
+        "case_id": null,
+        "penalty": null,
+        "citations": [],
+        "missing": [
+          "vuot_toc_do"
+        ]
+      },
+      "source_basis": [
+        "168:6:5:đ"
+      ],
+      "review_note": "Cần bổ sung vuot_toc_do."
+    },
+    {
+      "id": "IT096",
+      "split": "independent",
+      "category": "out_of_domain",
+      "question": "Hãng bay làm thất lạc va li của tôi ở sân bay, thủ tục yêu cầu bồi thường ra sao?",
+      "scenario_date": null,
+      "expected": {
+        "status": "no_data",
+        "case_id": null,
+        "penalty": null,
+        "citations": [],
+        "missing": []
+      },
+      "source_basis": [],
+      "review_note": "Ngoài phạm vi xử phạt của bộ dữ liệu."
+    },
+    {
+      "id": "IT097",
+      "split": "independent",
+      "category": "out_of_domain",
+      "question": "Tôi muốn biết vé tàu hỏa đã đặt có đổi được sang ngày khác không?",
+      "scenario_date": null,
+      "expected": {
+        "status": "no_data",
+        "case_id": null,
+        "penalty": null,
+        "citations": [],
+        "missing": []
+      },
+      "source_basis": [],
+      "review_note": "Ngoài phạm vi xử phạt của bộ dữ liệu."
+    },
+    {
+      "id": "IT098",
+      "split": "independent",
+      "category": "out_of_domain",
+      "question": "Thuyền chở khách trên sông thiếu áo phao bị xử phạt thế nào?",
+      "scenario_date": null,
+      "expected": {
+        "status": "no_data",
+        "case_id": null,
+        "penalty": null,
+        "citations": [],
+        "missing": []
+      },
+      "source_basis": [],
+      "review_note": "Ngoài phạm vi xử phạt của bộ dữ liệu."
+    },
+    {
+      "id": "IT099",
+      "split": "independent",
+      "category": "out_of_domain",
+      "question": "Mức thuế trước bạ khi mua xe hơi lần đầu ở Hà Nội tính thế nào?",
+      "scenario_date": null,
+      "expected": {
+        "status": "no_data",
+        "case_id": null,
+        "penalty": null,
+        "citations": [],
+        "missing": []
+      },
+      "source_basis": [],
+      "review_note": "Ngoài phạm vi xử phạt của bộ dữ liệu."
+    },
+    {
+      "id": "IT100",
+      "split": "independent",
+      "category": "out_of_domain",
+      "question": "Nhà tôi muốn mở tiệm sửa xe, đăng ký hộ kinh doanh cần những giấy tờ nào?",
+      "scenario_date": null,
+      "expected": {
+        "status": "no_data",
+        "case_id": null,
+        "penalty": null,
+        "citations": [],
+        "missing": []
+      },
+      "source_basis": [],
+      "review_note": "Ngoài phạm vi xử phạt của bộ dữ liệu."
+    }
+  ],
+  "parent_version": "IT100-v1",
+  "revised_ids": [
+    "IT010",
+    "IT012",
+    "IT014",
+    "IT015",
+    "IT018",
+    "IT043",
+    "IT060",
+    "IT065"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "release/official_v1.json": "f0bcf90647918fb71780c0b47ffe3ab2a4926f6e2305d449bc0aef5d875aa494",
+  "results/official_v1/analysis/REPORT.md": "d49f2a4ef22bde88153bfea0cac5712278345a03c1f6c3f3481a8dd74770ce70",
+  "results/official_v1/evaluation/strict_metrics.csv": "1dc83ce190a444d41b263afbe9d6e2a13f24cbdb26e039488a14a3f56fd445d3",
+  "results/official_v1/evaluation/rw50_rubric.csv": "a4e89875932be8e448336ea739551881cd83d3787bcb03df3cb257d95c0134ff",
+  "results/official_v1/evaluation/it100_comparison.csv": "be1dbefc8b0679cc4e0d0b7f3ab23b5c4b99288e57df5f40aa6024d64ff437ed",
+  "results/official_v1/evaluation/rules_ablation.csv": "c3773fbe5fd1d53d0ff203d14682802baf47f7759714aee6b4f832a48f6a2280",
+  "results/official_v1/evaluation/sources.json": "b2d74ff5dd10884a0ce341d8c323f909ed64cf62d5a78c948c2b8619c5d3690a"
+}

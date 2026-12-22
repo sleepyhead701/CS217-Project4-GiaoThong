@@ -1,0 +1,248 @@
+{
+  "primary": "16013b87383da065d950b912c615f12a2071b01fc5ac27cd782f6344e6bc01e2",
+  "configuration": {
+    "dataset": "rw50",
+    "release": "f0bcf90647918fb71780c0b47ffe3ab2a4926f6e2305d449bc0aef5d875aa494",
+    "provider": "Kaggle Model Proxy"
+  },
+  "records": [
+    {
+      "case_id": "RW03",
+      "system": "hybrid",
+      "model": "openai/gpt-5.4-nano-2026-03-17",
+      "state": "completed",
+      "attempts": [
+        {
+          "started": "2026-12-22T16:01:10.236257+00:00",
+          "daily_before": 3.8822908099999998,
+          "monthly_before": 3.8822908100000006,
+          "style": "schema",
+          "http": 200,
+          "usage": {
+            "prompt_tokens": 21050,
+            "completion_tokens": 52,
+            "total_tokens": 21102
+          },
+          "finish": "stop",
+          "normalized": false,
+          "proposed_ids": [],
+          "seconds": 1.828
+        }
+      ],
+      "prediction": {
+        "status": "no_data",
+        "penalty": null,
+        "missing": [],
+        "citations": [],
+        "answer": "Không có dữ liệu về hành vi được hỏi trong bộ 300 trường hợp.",
+        "case_ids": [],
+        "trace": []
+      }
+    },
+    {
+      "case_id": "RW09",
+      "system": "hybrid",
+      "model": "openai/gpt-5.4-nano-2026-03-17",
+      "state": "error",
+      "attempts": [
+        {
+          "started": "2026-12-22T16:01:14.522456+00:00",
+          "daily_before": 3.88292549,
+          "monthly_before": 3.882925490000005,
+          "style": "schema",
+          "http": 200,
+          "usage": {
+            "prompt_tokens": 21074,
+            "completion_tokens": 123,
+            "total_tokens": 21197
+          },
+          "finish": "stop",
+          "normalized": false,
+          "proposed_ids": [
+            "GT-14-1-A"
+          ],
+          "error": "LLMError",
+          "reason": "Cần ngày tuyệt đối và đoạn câu hỏi khớp với ngày LLM trích xuất.",
+          "seconds": 2.562
+        },
+        {
+          "started": "2026-12-22T16:01:18.738999+00:00",
+          "daily_before": 3.8872940399999996,
+          "monthly_before": 3.8872940400000005,
+          "style": "schema",
+          "http": 200,
+          "usage": {
+            "prompt_tokens": 21074,
+            "completion_tokens": 51,
+            "total_tokens": 21125
+          },
+          "finish": "stop",
+          "normalized": false,
+          "proposed_ids": [],
+          "error": "LLMError",
+          "reason": "Cần ngày tuyệt đối và đoạn câu hỏi khớp với ngày LLM trích xuất.",
+          "seconds": 1.406
+        },
+        {
+          "started": "2026-12-22T16:01:22.497962+00:00",
+          "daily_before": 3.8879322700000003,
+          "monthly_before": 3.887932269999993,
+          "style": "schema",
+          "http": 200,
+          "usage": {
+            "prompt_tokens": 21074,
+            "completion_tokens": 98,
+            "total_tokens": 21172
+          },
+          "finish": "stop",
+          "normalized": false,
+          "proposed_ids": [],
+          "error": "LLMError",
+          "reason": "Cần ngày tuyệt đối và đoạn câu hỏi khớp với ngày LLM trích xuất.",
+          "seconds": 1.718
+        },
+        {
+          "started": "2026-12-22T16:01:26.793236+00:00",
+          "daily_before": 3.88862925,
+          "monthly_before": 3.888629249999994,
+          "style": "schema",
+          "http": 200,
+          "usage": {
+            "prompt_tokens": 21074,
+            "completion_tokens": 52,
+            "total_tokens": 21126
+          },
+          "finish": "stop",
+          "normalized": false,
+          "proposed_ids": [],
+          "error": "LLMError",
+          "reason": "Cần ngày tuyệt đối và đoạn câu hỏi khớp với ngày LLM trích xuất.",
+          "seconds": 1.813
+        }
+      ]
+    },
+    {
+      "case_id": "RW28",
+      "system": "hybrid",
+      "model": "openai/gpt-5.4-nano-2026-03-17",
+      "state": "completed",
+      "attempts": [
+        {
+          "started": "2026-12-22T16:01:31.257625+00:00",
+          "daily_before": 3.8892687300000004,
+          "monthly_before": 3.8892687299999977,
+          "style": "schema",
+          "http": 200,
+          "usage": {
+            "prompt_tokens": 21066,
+            "completion_tokens": 176,
+            "total_tokens": 21242
+          },
+          "finish": "stop",
+          "normalized": false,
+          "proposed_ids": [
+            "GT-7-2-I"
+          ],
+          "seconds": 2.344
+        }
+      ],
+      "prediction": {
+        "status": "clarify",
+        "penalty": null,
+        "missing": [
+          "vehicle"
+        ],
+        "citations": [],
+        "answer": "Cần bạn xác nhận dữ kiện đang được hiểu theo nhiều cách.",
+        "case_ids": [
+          "GT-7-2-I"
+        ],
+        "trace": []
+      }
+    },
+    {
+      "case_id": "RW41",
+      "system": "hybrid",
+      "model": "openai/gpt-5.4-nano-2026-03-17",
+      "state": "error",
+      "attempts": [
+        {
+          "started": "2026-12-22T16:01:36.183744+00:00",
+          "daily_before": 3.89006161,
+          "monthly_before": 3.8900616100000036,
+          "style": "schema",
+          "http": 200,
+          "usage": {
+            "prompt_tokens": 21052,
+            "completion_tokens": 68,
+            "total_tokens": 21120
+          },
+          "finish": "stop",
+          "normalized": false,
+          "proposed_ids": [],
+          "error": "LLMError",
+          "reason": "Cần ngày tuyệt đối và đoạn câu hỏi khớp với ngày LLM trích xuất.",
+          "seconds": 2.25
+        },
+        {
+          "started": "2026-12-22T16:01:40.817700+00:00",
+          "daily_before": 3.8907166899999996,
+          "monthly_before": 3.890716690000005,
+          "style": "schema",
+          "http": 200,
+          "usage": {
+            "prompt_tokens": 21058,
+            "completion_tokens": 125,
+            "total_tokens": 21183
+          },
+          "finish": "stop",
+          "normalized": false,
+          "proposed_ids": [
+            "GT-13-6-B"
+          ],
+          "error": "LLMError",
+          "reason": "Hành vi LLM chọn thiếu đoạn câu hỏi đối chiếu.",
+          "seconds": 2.281
+        },
+        {
+          "started": "2026-12-22T16:01:44.824740+00:00",
+          "daily_before": 3.8914442200000003,
+          "monthly_before": 3.891444219999997,
+          "style": "schema",
+          "http": 200,
+          "usage": {
+            "prompt_tokens": 21052,
+            "completion_tokens": 101,
+            "total_tokens": 21153
+          },
+          "finish": "stop",
+          "normalized": false,
+          "proposed_ids": [
+            "GT-13-6-B"
+          ],
+          "error": "LLMError",
+          "reason": "Hành vi LLM chọn thiếu đoạn câu hỏi đối chiếu.",
+          "seconds": 1.859
+        },
+        {
+          "started": "2026-12-22T16:01:48.313625+00:00",
+          "daily_before": 3.8921405499999997,
+          "monthly_before": 3.8921405499999935,
+          "style": "schema",
+          "http": 200,
+          "usage": {
+            "prompt_tokens": 21052,
+            "completion_tokens": 116,
+            "total_tokens": 21168
+          },
+          "finish": "stop",
+          "normalized": false,
+          "proposed_ids": [],
+          "error": "LLMError",
+          "reason": "Cần ngày tuyệt đối và đoạn câu hỏi khớp với ngày LLM trích xuất.",
+          "seconds": 1.859
+        }
+      ]
+    }
+  ]
+}

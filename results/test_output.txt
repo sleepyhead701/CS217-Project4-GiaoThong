@@ -55,8 +55,17 @@ test_ui_reuses_analysis_for_manual_followup (test_llm.LLMTests.test_ui_reuses_an
 test_ui_shows_api_failure_and_accepts_retry (test_llm.LLMTests.test_ui_shows_api_failure_and_accepts_retry) ... ok
 test_underage_person_is_not_confused_with_child_passenger (test_llm.LLMTests.test_underage_person_is_not_confused_with_child_passenger) ... ok
 test_live_legal_answers_and_missing_facts (test_llm.LiveLLMTests.test_live_legal_answers_and_missing_facts) ... skipped 'Cần RUN_LLM_LIVE=1 và OPENAI_API_KEY để kiểm thử với OpenAI thật.'
+test_directed_signal (test_local.LocalTests.test_directed_signal) ... ok
+test_gemini_errors (test_local.LocalTests.test_gemini_errors) ... ok
+test_gemini_request (test_local.LocalTests.test_gemini_request) ... ok
+test_holdout (test_local.LocalTests.test_holdout) ... ok
+test_motion_conditions (test_local.LocalTests.test_motion_conditions) ... ok
+test_negated_number (test_local.LocalTests.test_negated_number) ... ok
+test_signal_direction_needs_confirmation (test_local.LocalTests.test_signal_direction_needs_confirmation) ... ok
+test_speed_from_measurements (test_local.LocalTests.test_speed_from_measurements) ... ok
+test_superfluous_follow_up (test_local.LocalTests.test_superfluous_follow_up) ... ok
 
 ----------------------------------------------------------------------
-Ran 57 tests in 13.244s
+Ran 66 tests in 4.629s
 
 OK (skipped=1)

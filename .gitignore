@@ -10,3 +10,9 @@ venv/
 *.tmp
 ~$*
 data/30_loi_giao_thong.xlsx
+/ui_backup_*/
+/results/*.lock
+
+/results/official_v1/*.lock
+/release/*.zip
+/results/official_v1/evaluation/*.zip

@@ -1,0 +1,132 @@
+# Đề cương báo cáo Project 4
+**Hệ thống hỏi đáp Luật Giao thông theo ngữ nghĩa**
+
+CS217 · Hệ Cơ sở tri thức · Nhóm 3 · CS217-Official-v1 · Mốc dữ liệu 10/11/2026
+
+## Phần đầu báo cáo
+- Trang bìa theo mẫu của lớp, danh sách thành viên, MSSV và bảng phân công theo sản phẩm thực tế. Bổ sung mục lục, danh mục hình, bảng và từ viết tắt.
+- Tóm tắt khoảng 150–200 từ. Nêu nhu cầu tra cứu bằng tiếng Việt, 300 trường hợp, Hệ luật dẫn kết hợp Knowledge Graph, cách dùng LLM và kết quả Holdout-30. Ghi cả hạn chế về phạm vi pháp lý và số câu hỏi lại.
+- Từ khóa đề xuất gồm Knowledge Base, Semantic Matching, Inference Engine, Knowledge Graph và Large Language Model (LLM).
+
+## Chương 1. Giới thiệu đề tài (2–3 trang)
+### 1.1 Bối cảnh và bài toán
+Mở đầu bằng hai cách diễn đạt cùng một hành vi, chẳng hạn “vượt đèn đỏ” và “đèn đã chuyển đỏ mà vẫn chạy qua”. Đặt vấn đề về sự khác nhau giữa nhận diện ý định, xác định điều kiện và tìm đúng căn cứ. Dùng cả một ví dụ nhận diện chưa thành công để minh họa giới hạn.
+
+### 1.2 Mục tiêu và phạm vi
+Đầu vào là câu hỏi tự nhiên, có thể thiếu phương tiện, vai trò, thời điểm hoặc hậu quả. Đầu ra gồm hành vi, chế tài, hình thức bổ sung nếu có và căn cứ cụ thể. Nếu chưa đủ dữ kiện thì hỏi lại. Nếu thiếu căn cứ, phải thông báo “Không biết / Không có dữ liệu”.
+
+### 1.3 Câu hỏi nghiên cứu
+- RQ1. So với Rule-based và LLM-only, Hybrid thay đổi Strict Pass Rate và khả năng trích dẫn trên Holdout-30 như thế nào?
+- RQ2. Khi tắt Embedding Search, số câu đạt của Rule-based trên IT100 v1.1 thay đổi bao nhiêu?
+- RQ3. Những trường hợp nào khiến hệ thống hỏi lại quá mức hoặc xử lý thiếu ý trên câu hỏi thực tế?
+
+### 1.4 Đóng góp và bố cục
+Nêu ba sản phẩm có thể kiểm chứng gồm CSTT có phiên bản, bộ suy diễn có Inference Trace và thí nghiệm so sánh ba phương pháp. Dẫn chiếu đề bài Project 4, tr. 3–4. Số trang gợi ý trong đề cương là phương án phân bổ của nhóm.
+
+<!-- page -->
+## Chương 2. Cơ sở lý thuyết (3–4 trang)
+### 2.1 Hệ Cơ sở tri thức
+Định nghĩa tri thức, sự kiện, luật dẫn, Cơ sở tri thức và bộ suy diễn. Dựa vào Bài 2, 4, 7a và chương 10 của tài liệu tham khảo [7], giải thích cách tách tri thức miền, dữ kiện người dùng, chiến lược suy diễn và giao diện giải thích.
+
+### 2.2 Biểu diễn và truy xuất
+So sánh Hệ luật dẫn với biểu diễn đồ thị theo hai nhu cầu kiểm tra điều kiện và lần theo căn cứ. Giải thích Semantic Matching, Keyword Matching, TF-IDF, Latent Semantic Analysis (LSA), TruncatedSVD và Cosine Similarity. Tách độ tương đồng ngôn ngữ khỏi tính đúng của điều kiện pháp lý.
+
+### 2.3 Chiến lược suy diễn và LLM
+Giới thiệu suy diễn tiến, Bao đóng và kiểm tra tính nhất quán. Phân biệt đánh giá tiền đề theo dữ kiện trên tập ứng viên với tính Bao đóng nhiều bước trong TH3. So sánh vai trò sinh câu trả lời của LLM-only với vai trò phân tích truy vấn của Hybrid.
+
+## Chương 3. Thu thập và phân loại tri thức (3–4 trang)
+### 3.1 Nguồn và chuẩn hóa theo TH1
+Trong bảng nguồn, tách Nghị định 100/2019/NĐ-CP, 123/2021/NĐ-CP và 168/2024/NĐ-CP theo đề bài. Ghi riêng Nghị định 238/2026/NĐ-CP được nhóm bổ sung trong workbook. Với từng trích đoạn, lưu văn bản, điểm, khoản, điều, URL và khoảng áp dụng. Mô tả quy trình trích xuất, chuẩn hóa IF, kiểm tra biên, đối chiếu trích đoạn và quản lý sửa đổi.
+
+### 3.2 Thống kê và giới hạn của corpus
+{{corpus}}
+
+### 3.3 Thu thập bài toán mẫu
+Phân loại truy vấn đủ dữ kiện, thiếu dữ kiện, ngoại lệ, hỏi nhiều chủ thể, sai phiên bản và ngoài miền. Lập bảng nguồn, câu đã diễn đạt lại và mục đích sử dụng. Phân biệt 300 trường hợp trong CSTT với 61 + 100 + 50 + 30 = 241 mục đánh giá chính. Không giả định tất cả độc lập hoặc cùng cách chấm.
+
+**Minh chứng** Ảnh một dòng Excel đã chuẩn hóa, trích đoạn tương ứng, biểu đồ cơ cấu chế tài chính. Dùng data/300_loi_giao_thong.xlsx và results/official_excerpts.json.
+
+<!-- page -->
+## Chương 4. Thiết kế CSTT và thuật giải (6–8 trang)
+### 4.1 Mô hình biểu diễn tri thức theo TH2
+Quy ước trình bày K = (C, F, R, G, T), lần lượt gồm khái niệm, dữ kiện có kiểu, tập luật, đồ thị và các khoảng hiệu lực. Phân biệt dữ kiện đầu vào với điều kiện của luật. Biểu diễn mỗi luật bằng mã hành vi, phiên bản, tiền đề, kết luận và căn cứ. Đây là ký hiệu mô tả mô hình của nhóm.
+
+{{graph}}
+### 4.2 Bài toán và phương pháp giải theo TH4
+| Bài toán | Đầu vào, xử lý và đầu ra |
+|---|---|
+| Trích xuất dữ kiện | Text Normalization → Fact Extraction → Role Disambiguation. Kiểm tra phạm vi phủ định, độ chắc chắn, đơn vị và dữ kiện thiếu. |
+| Truy xuất hành vi | Từ mã, alias và loại xe tìm ứng viên trên đồ thị. Nếu cần, dùng LSA để truy xuất bổ sung và Candidate Ranking. |
+| Chọn luật | Lọc phiên bản, kiểm tra AND, OR, điều kiện loại trừ, biên đóng và mở. Tách điều kiện sai khỏi chưa biết. |
+| Giải quyết xung đột | Xét ngoại lệ, điều kiện phân biệt và khả năng phối hợp. Nếu thiếu căn cứ phối hợp, giữ lý do và dừng. |
+| Giải thích | Trả chế tài, căn cứ và Inference Trace hoặc chỉ rõ dữ kiện cần bổ sung, phiên bản bị thiếu hay lý do từ chối. |
+
+### 4.3 Giả mã và ví dụ xuyên suốt
+{{search}}
+{{example}}
+
+## Chương 5. Kiểm tra tính nhất quán theo TH3 (2–3 trang)
+Mô tả phép chiếu sang luật Horn và Bao đóng của tập sự kiện. Trình bày ba thuật toán theo thứ tự tối ưu Hệ luật dẫn (loại dư thừa, rút gọn tiền đề có kiểm tra bảo toàn), phát hiện và thử loại bỏ mâu thuẫn trên bản sao, phát hiện vòng lặp. Bổ sung kiểm tra khoảng chồng lấn, bỏ sót và Temporal Consistency Checking.
+
+{{th3}}
+
+<!-- page -->
+## Chương 6. Cài đặt và minh họa (3–4 trang)
+### 6.1 Kiến trúc và luồng hoạt động
+Vẽ hai luồng. Luồng xây dựng đọc workbook, biên dịch điều kiện và tạo Knowledge Graph bằng NetworkX. Luồng tra cứu tiếp nhận truy vấn từ Streamlit, phân tích theo chế độ, gọi Inference Engine rồi trình bày kết quả. Đánh dấu ranh giới gửi dữ liệu ra nhà cung cấp. LLM-only chỉ dùng trong Benchmark.
+
+| Thành phần | Mã nguồn và hình cần chèn |
+|---|---|
+| CSTT và đồ thị | knowledge.py, rules.py. Chèn sơ đồ nút, cạnh và các phiên bản OT06. |
+| Xử lý câu hỏi | language_scope.py, participants.py, measures.py, semantic_search.py. Minh họa câu có phủ định và dữ kiện chưa chắc chắn. |
+| Suy diễn | engine.py, consistency.py. Chèn lưu đồ lọc ứng viên và nhánh dừng. |
+| Phân tích bằng LLM | llm.py, kaggle_demo.py. Minh họa dữ kiện và đoạn trích làm bằng chứng. Ẩn khóa truy cập. |
+| Giao diện | app.py, traffic_view.py. Chụp câu hỏi, kết quả, Knowledge Graph và Inference Trace của cùng một tình huống. |
+
+### 6.2 Kịch bản kiểm chứng
+- Đủ dữ kiện. Tra OT06, mở căn cứ và đối chiếu từng bước suy diễn. Thử diễn đạt tương đương và ghi nhận cả trường hợp thất bại.
+- Thiếu dữ kiện. Bỏ phương tiện và hậu quả, điền từng trường rồi so sánh kết quả. Thử “không gây tai nạn” và “chưa rõ có gây tai nạn hay không”.
+- Phiên bản. So sánh hai ngày liền kề có chuyển phiên bản theo kịch bản demo. Với ngày sau mốc dữ liệu, minh họa giới hạn tra cứu.
+- Nhiều chủ thể và ngoài miền. Minh họa gợi ý tách người lái với hành khách và câu hỏi chi phí học lái xe.
+
+### 6.3 Phân biệt demo với giao thức đánh giá
+{{demo}}
+
+**Tệp đối chiếu** KICH_BAN_DEMO.md, test_traffic_view.py, results/validation/audit.json. Ghi rõ trường hợp dùng mock khi thử provider. Tránh dùng ảnh có API key, token hoặc thông tin cá nhân.
+
+<!-- page -->
+## Chương 7. Thiết kế thực nghiệm và kết quả (6–8 trang)
+### 7.1 Dữ liệu và quy trình
+{{protocol}}
+
+### 7.2 Evaluation Metrics
+{{metrics}}
+
+### 7.3 So sánh ba phương pháp
+{{strict}}
+
+{{holdout}}
+
+### 7.4 Ablation Study và Regression Testing
+{{changes}}
+
+{{regression}}
+
+### 7.5 Biểu đồ cần sử dụng
+Dùng hình 01 cho Strict Pass Rate, hình 02–04 cho hành vi và chỉ số thành phần, hình 07 cho thay đổi trên IT100. Đặt hình 06 của Regression-61 trong phụ lục vì khác model. Mỗi hình cần ghi rõ tập dữ liệu, mẫu số, phiên bản và nguồn từ results/official_v1/evaluation.
+
+<!-- page -->
+### 7.6 RealWorld-50 và Error Analysis
+{{real}}
+
+{{rubric}}
+
+{{discussion}}
+
+## Chương 8. Kết luận và hướng phát triển (1–2 trang)
+Trả lời RQ1 bằng kết quả Holdout-30 và phân rã theo trạng thái, RQ2 bằng Ablation Study, RQ3 bằng lỗi hỏi lại và rubric. Phân tích nguy cơ thiên lệch do tập nhỏ, nguồn tập trung, dữ liệu tổng hợp và tái dùng dự đoán. Ưu tiên bổ sung phiên bản, thẩm định căn cứ, giảm hỏi lại có kiểm soát và đánh giá lại trên tập độc lập mới.
+
+## Tài liệu tham khảo và phụ lục
+{{refs}}
+
+**Phụ lục A–D** Bảng ánh xạ yêu cầu với minh chứng, từ điển dữ kiện và ví dụ luật, giao thức tái lập cùng bảng điểm chi tiết, kịch bản demo và phân công. Trước khi nộp, kiểm tra mọi con số trên Word, PDF và slide theo cùng nguồn. Chỉ dùng 234 luật cần xác nhận khi nói về Baseline.

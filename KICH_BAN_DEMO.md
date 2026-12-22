@@ -1,6 +1,6 @@
 # Kịch bản demo Project 4
 
-Dự kiến trình bày trong 8–10 phút. Mở PowerShell tại thư mục Project4_GiaoThong và chạy ứng dụng bằng lệnh dưới đây.
+Dự kiến trình bày trong 8–10 phút. Mở PowerShell tại thư mục CS217-Project4-GiaoThong và chạy ứng dụng bằng lệnh dưới đây.
 
 ~~~powershell
 python -m streamlit run app.py
@@ -8,7 +8,7 @@ python -m streamlit run app.py
 
 ## 1 Giới thiệu phạm vi
 
-Nêu mục tiêu tra cứu một hành vi, điều kiện áp dụng, chế tài và căn cứ. Giới thiệu bộ 300 trường hợp, mốc dữ liệu 10/11/2026 và ba tab. Nếu chưa có API key, chọn **Mẫu câu + cơ sở tri thức**. Phần gọi model thật hiện chờ cấu hình key.
+Nêu mục tiêu tra cứu một hành vi, điều kiện áp dụng, chế tài và căn cứ. Giới thiệu bộ 300 trường hợp, mốc dữ liệu 10/11/2026 và ba tab. Nếu chưa có API key, chọn **Mẫu câu + cơ sở tri thức**. Hãy dùng chế độ này khi demo offline.
 
 ## 2 Một câu hỏi đủ dữ kiện
 
@@ -18,13 +18,13 @@ Nhập câu sau và bấm Tra cứu.
 
 Kết quả cần thấy là 18–20 triệu đồng theo điểm b khoản 9 Điều 6 và trừ 4 điểm GPLX theo điểm b khoản 16 Điều 6 Nghị định 168. Mở các link nguồn, sau đó mở Vết suy diễn.
 
-Chuyển sang tab Đồ thị tri thức và xem hành vi OT06. Chỉ ra đường đi đến quy tắc, điều kiện, phạt tiền, điểm GPLX, điều khoản và văn bản. Trong tab Bộ luật, chỉ ra điều kiện vi phạm hiệu lệnh và không gây tai nạn.
+Chuyển sang tab Knowledge Graph và xem hành vi OT06. Chỉ ra đường đi đến quy tắc, điều kiện, phạt tiền, điểm GPLX, điều khoản và văn bản. Trong tab Luật IF–THEN, chỉ ra điều kiện vi phạm hiệu lệnh và không gây tai nạn.
 
 ## 3 Câu hỏi thiếu dữ kiện
 
 > Tôi vượt đèn đỏ thì bị phạt bao nhiêu?
 
-Hệ thống cần hỏi loại phương tiện, ngày và quan hệ gây tai nạn. Chọn Ô tô, ngày 01/01/2025 và Không ở trường gây tai nạn, rồi bấm Tiếp tục suy diễn. Chỉ sau bước này mới thấy mức phạt của trường hợp đã xác nhận.
+UI dùng ngày tham khảo 10/11/2026 khi thiếu ngày. Chọn Ô tô và Không ở trường gây tai nạn. Muốn tra ngày khác, dùng **Đổi ngày**. Đối chiếu nhãn tham khảo với Inference Trace. Benchmark chạy Engine trực tiếp và có thể hỏi thêm ngày.
 
 ## 4 Hai phía của ngày đổi luật
 
@@ -54,7 +54,7 @@ Hệ thống dẫn sang nhánh chủ phương tiện tại Điều 32 qua khoả
 
 ## 7 Phần LLM
 
-Khi có key, chọn **LLM + cơ sở tri thức** và thử câu sau.
+Trong **Cài đặt**, chọn **LLM + cơ sở tri thức**, chọn Kaggle, Gemini hoặc OpenAI và dùng key đúng nhà cung cấp. Không chiếu key. Câu sau cũng được mẫu câu nhận diện, vì vậy cần mở Dữ kiện từ câu hỏi để minh họa bước LLM.
 
 > Hôm 10/11/2026 tôi lái xế hộp, cột đèn bắt dừng mà tôi vẫn chạy qua ngã tư; chẳng có tai nạn nào.
 
@@ -66,16 +66,27 @@ Khi chưa có key, giới thiệu llm.py và chạy kiểm thử hợp đồng d
 python -m unittest -v test_llm.LLMTests.test_api_contract_and_semantic_route
 ~~~
 
-## 8 Kết quả đánh giá
+## 8 Kiểm tra phủ định và ngoại lệ
 
-Mở report/Bao_cao_Project4.pdf và results/evaluation.json. Nêu 61 câu nội bộ, mẫu câu đạt 61/61 sau khi sửa và bốn cấu hình OpenAI chưa chạy. Mở results/fix_six_cases.json để đối chiếu sáu ca trước và sau sửa, đồng thời giải thích đây là bộ kiểm thử đã tham gia sửa lỗi.
+- Nhập “Ô tô vượt đèn đỏ theo hiệu lệnh của CSGT ngày 10/11/2026, không gây tai nạn.” Chọn Có khi xác nhận đúng hướng xe, bấm Xem kết quả và xem căn cứ ngoại lệ.
+- Nhập “Tôi lái ô tô ngày 10/11/2026, không chạy quá tốc độ 15 km/h, không gây tai nạn.” Hệ thống hỏi độ vượt, chưa gán 15 km/h.
+- Nhập “Ô tô lùi xe trong hầm đường bộ ngày 10/11/2026, không gây tai nạn.” Xem GT-6-4-Đ và Vết suy diễn.
 
-Các số đếm trên thuộc bản dữ liệu và mã nguồn trong kết quả. Khi cập nhật, chạy lại công cụ và tạo lại báo cáo trước khi sử dụng số mới.
+## 9 Kết quả đánh giá
+
+Mở report/DE_CUONG_PROJECT4.pdf và results/official_v1/evaluation/Evaluation.html. Trình bày riêng tập phát triển IT100 v1.1 và Holdout-30. Hybrid Gemini đạt 81/100 và 20/30, trong đó trả lời đúng 13/22 câu cần kết luận ở Holdout-30. So sánh với Rule-based 35/100 và 7/30. Với RealWorld-50, giải thích ba tiêu chí và mẫu số khác nhau. Regression-61 là kiểm thử hồi quy cũ.
 
 ## Các điểm cần giải thích khi bảo vệ
 
 - Vì sao chọn đồ thị và luật. Đồ thị liên kết hành vi, quy tắc theo phiên bản, chế tài và văn bản. Luật kiểm tra điều kiện và cho phép giải thích các bước đi đến kết luận.
 - LLM làm gì. LLM trích xuất dữ kiện và đề xuất hành vi. Bộ suy diễn chọn chế tài từ tri thức có nguồn.
 - Vì sao còn câu hỏi bổ sung. Thiếu dữ kiện làm thay đổi khung phạt và nhiều dòng chứa điều kiện cần xác nhận.
-- So sánh như thế nào. Hai model mặc định được chạy độc lập và kết hợp CSTT trên cùng bộ câu hỏi, cùng bộ chấm. Mẫu câu là cấu hình cục bộ để đối chiếu.
+- So sánh như thế nào. Hai model trong benchmark chính thức được chạy độc lập và kết hợp CSTT trên cùng bộ câu hỏi, cùng bộ chấm. Mẫu câu là cấu hình cục bộ để đối chiếu.
 - Độ chính xác được hiểu thế nào. Các tỷ lệ thuộc bộ đánh giá nội bộ, có công bố ca thất bại, chưa phải chứng nhận pháp lý độc lập.
+
+## 10 Kiểm tra giới hạn
+
+- Nhập “Tài xế và hành khách đều không cài dây, mỗi người bị phạt thế nào?” và tách câu theo hướng dẫn.
+- Hỏi học phí thi bằng lái. UI thông báo ngoài phạm vi trước khi gửi tới model.
+- Thử ngày 15/12/2026. UI không có phiên bản tương ứng. Nếu bật xem tham khảo, giải thích rõ mốc dữ liệu.
+- Hai hướng dẫn đầu là biện pháp ở giao diện sau khi khóa Benchmark. Các điểm đã công bố giữ nguyên.

@@ -1,4 +1,4 @@
-"""Trích xuất dữ kiện bằng OpenAI và nối với bộ suy diễn có căn cứ."""
+"""Trích xuất dữ kiện bằng LLM và nối với bộ suy diễn có căn cứ."""
 
 from dataclasses import dataclass, replace
 from datetime import date
@@ -209,6 +209,9 @@ def validate_analysis(payload, query: str, engine: Engine, model: str) -> Analys
     return Analysis(query, model, status, tuple(codes), interpreted, quotes, tuple(sorted(conflicts)))
 
 
+GEMINI_MODEL = "gemini-3.1-flash-lite"
+
+
 class OpenAIAnalyzer:
     def __init__(self, api_key: str | None = None, model: str | None = None):
         self._api_key = (api_key if api_key is not None else os.environ.get("OPENAI_API_KEY", "")).strip()
@@ -216,7 +219,7 @@ class OpenAIAnalyzer:
 
     def analyze(self, query: str, engine: Engine) -> Analysis:
         if not self._api_key or not self.model:
-            raise LLMError("Cần API key và tên model để phân tích bằng OpenAI.")
+            raise LLMError("Cần API key và tên model để phân tích bằng LLM.")
         if not query.strip() or len(query) > 2000:
             raise LLMError("Nhập câu hỏi có độ dài từ 1 đến 2.000 ký tự.")
         catalog = [
@@ -238,7 +241,7 @@ class OpenAIAnalyzer:
     def complete_json(self, instructions: str, messages: list[dict], output_schema: dict,
                       schema_name: str) -> dict:
         if not self._api_key or not self.model:
-            raise LLMError("Cần API key và tên model để phân tích bằng OpenAI.")
+            raise LLMError("Cần API key và tên model để phân tích bằng LLM.")
         body = {
             "model": self.model, "store": False, "max_output_tokens": 6000,
             "instructions": instructions, "input": messages,
@@ -269,6 +272,76 @@ class OpenAIAnalyzer:
         except (KeyError, TypeError, ValueError):
             raise LLMError("Phản hồi OpenAI chưa đúng cấu trúc trích xuất.") from None
         return payload
+
+
+class GeminiRequestError(LLMError):
+    """Chỉ giữ thông tin điều tiết. Không ghi key, URL, body hoặc headers."""
+    def __init__(self, status, daily=False, retry_after=0, unavailable=False):
+        super().__init__(f"Gemini HTTP {status}" if status else "Mất kết nối Gemini")
+        self.status = status
+        self.daily = daily
+        self.retry_after = retry_after
+        self.unavailable = unavailable
+
+    @classmethod
+    def from_http(cls, error):
+        if error.code != 429 and error.code < 500:
+            return cls(error.code)
+        try:
+            body = error.read(65536).decode("utf8", "replace").lower()
+        except (OSError, AttributeError):
+            body = ""
+        daily = bool(re.search(r"per[ _-]?day|daily|\brpd\b", body))
+        blocked = bool(re.search(r'limit[": ]+0\b', body))
+        delays = [float(n) for n in re.findall(r'"retrydelay"\s*:\s*"(\d+(?:\.\d+)?)s"', body)]
+        header = (error.headers or {}).get("Retry-After", "")
+        if header.isdigit():
+            delays.append(int(header))
+        return cls(error.code, daily, max(delays, default=0), blocked)
+
+
+class GeminiAnalyzer(OpenAIAnalyzer):
+    """Dùng chung catalog, schema và validate_analysis. Tách endpoint và API key."""
+
+    def __init__(self, api_key=None, model=None, before_request=None):
+        self.before_request = before_request
+        self._api_key = (os.getenv("GEMINI_API_KEY", "") if api_key is None else api_key).strip()
+        self.model = (model or os.getenv("GEMINI_MODEL") or GEMINI_MODEL).strip()
+
+    def complete_json(self, instructions, messages, output_schema, schema_name):
+        if not self._api_key or not re.fullmatch(r"gemini-[a-zA-Z0-9._-]+", self.model):
+            raise LLMError("Cần Gemini API key và model có dạng gemini-…")
+        context = [instructions] + [m["content"] for m in messages if m["role"] == "developer"]
+        body = {
+            "systemInstruction": {"parts": [{"text": part} for part in context]},
+            "contents": [{"role": "user", "parts": [{"text": m["content"]}]}
+                         for m in messages if m["role"] == "user"],
+            "generationConfig": {"responseMimeType": "application/json",
+                                 "responseJsonSchema": output_schema, "maxOutputTokens": 6000},
+        }
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{self.model}:generateContent"
+        request = Request(url, data=json.dumps(body, ensure_ascii=False).encode(),
+                          headers={"x-goog-api-key": self._api_key, "Content-Type": "application/json"})
+        if self.before_request:
+            self.before_request(len(request.data))
+        try:
+            with urlopen(request, timeout=60) as response:
+                candidate = json.loads(response.read(2_000_001))["candidates"][0]
+            if candidate.get("finishReason") != "STOP":
+                raise LLMError("Gemini chưa hoàn thành câu trả lời.")
+            text = "".join(p["text"] for p in candidate["content"]["parts"] if not p.get("thought"))
+            result = json.loads(text)
+            if not isinstance(result, dict):
+                raise TypeError
+            return result
+        except HTTPError as error:
+            raise GeminiRequestError.from_http(error) from None
+        except OSError:
+            raise GeminiRequestError(0) from None
+        except LLMError:
+            raise
+        except (KeyError, IndexError, AttributeError, ValueError, TypeError):
+            raise LLMError("Phản hồi Gemini không hợp lệ hoặc bị chặn.") from None
 
 
 def answer_from_analysis(engine: Engine, analysis: Analysis, supplied: dict | None = None) -> Answer:

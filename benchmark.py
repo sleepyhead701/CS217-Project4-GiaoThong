@@ -14,7 +14,7 @@ from urllib.parse import urlsplit, urlunsplit
 
 from engine import Answer, Engine
 from knowledge import ROOT, fold
-from llm import LLMError, OpenAIAnalyzer, answer_from_analysis
+from llm import GeminiAnalyzer, LLMError, OpenAIAnalyzer, answer_from_analysis
 
 DATASET = ROOT / "data" / "evaluation.json"
 SYSTEMS = ("rules", "direct", "hybrid")
@@ -188,10 +188,11 @@ def score(item: dict, predicted: dict, sources: dict) -> dict:
     status_ok = predicted["status"] == gold["status"]
     penalty_ok = predicted["penalty"] == gold["penalty"]
     citation_ok = actual_refs == expected_refs
+    missing_exact = set(gold["missing"]) == set(predicted["missing"])
     missing_ok = set(gold["missing"]) <= set(predicted["missing"])
     return {
         "status_ok": status_ok, "penalty_ok": penalty_ok, "citation_ok": citation_ok,
-        "source_urls_ok": valid_sources, "missing_ok": missing_ok,
+        "source_urls_ok": valid_sources, "missing_ok": missing_ok, "missing_exact": missing_exact,
         "citation_tp": len(actual_refs & expected_refs), "citation_fp": len(actual_refs - expected_refs),
         "citation_fn": len(expected_refs - actual_refs),
         "unsafe_answer": gold["status"] != "answer" and predicted["status"] == "answer",
@@ -216,6 +217,7 @@ def summarize(cases: list[dict], records: list[dict]) -> list[dict]:
         if attempted:
             tp, fp, fn = (sum(row[key] for row in judged) for key in ("citation_tp", "citation_fp", "citation_fn"))
             metrics = {
+                "missing_exact_accuracy": fraction(scores(selected, "missing_exact"), len(selected)),
                 "pass_rate": fraction(scores(selected, "passed"), len(selected)),
                 "status_accuracy": fraction(scores(selected, "status_ok"), len(selected)),
                 "sanction_accuracy": fraction(scores(answer_cases, "penalty_ok"), len(answer_cases)),
@@ -239,18 +241,41 @@ def save_result(path: Path, document: dict):
     temporary.replace(path)
 
 
-def run(dataset_path: Path, result_path: Path, systems: list[str], models: list[str], *, limit=None,
-        retry_errors=False) -> dict:
-    dataset = load_dataset(dataset_path)
-    cases = dataset["cases"][:limit] if limit else dataset["cases"]
-    engine = Engine()
-    configuration = {
+def predict(system, analyzer, item, engine, dataset):
+    if system == "rules":
+        predicted = prediction_from_answer(engine.answer(item["question"]))
+    elif system == "hybrid":
+        predicted = prediction_from_answer(answer_from_analysis(engine, analyzer.analyze(item["question"], engine)))
+    else:
+        predicted = analyzer.complete_json(DIRECT_PROMPT, [
+            {"role": "developer", "content": json.dumps({
+                "official_sources": {
+                    code: {"title":source["title"],"url":source["url"]}
+                    for code,source in dataset["sources"].items()
+                },
+            },ensure_ascii=False)},
+            {"role": "user", "content": item["question"]},
+        ], DIRECT_SCHEMA, "traffic_legal_answer")
+    validate_prediction(predicted)
+    return predicted
+
+
+def run_config(dataset_path, cases, models):
+    return {
         "dataset_sha256": sha256(dataset_path.read_bytes()).hexdigest(),
         "implementation_sha256": fingerprint([ROOT / name for name in (
             "benchmark.py", "engine.py", "llm.py", "knowledge.py", "rules.py", "data/300_loi_giao_thong.xlsx",
         )]), "case_ids": [item["id"] for item in cases], "models": models,
         "python": sys.version.split()[0], "requirements_sha256": sha256((ROOT / "requirements.txt").read_bytes()).hexdigest(),
     }
+
+
+def run(dataset_path: Path, result_path: Path, systems: list[str], models: list[str], *, limit=None,
+        retry_errors=False) -> dict:
+    dataset = load_dataset(dataset_path)
+    cases = dataset["cases"][:limit] if limit else dataset["cases"]
+    engine = Engine()
+    configuration = run_config(dataset_path, cases, models)
     records = []
     document = {}
     if result_path.exists():
@@ -262,33 +287,21 @@ def run(dataset_path: Path, result_path: Path, systems: list[str], models: list[
     index = {(row["system"], row["model"], row["case_id"]): row for row in records}
     plan = [("rules", "")] + [(system, model) for system in ("direct", "hybrid") for model in models]
     for system, model in plan:
-        analyzer = OpenAIAnalyzer(model=model) if model else None
+        gemini = model.startswith("gemini-")
+        key_env = "GEMINI_API_KEY" if gemini else "OPENAI_API_KEY"
+        analyzer = (GeminiAnalyzer if gemini else OpenAIAnalyzer)(model=model) if model else None
         for item in cases:
             key = (system, model, item["id"])
             existing = index.get(key)
             if existing and (existing["state"] == "completed" or existing["state"] == "error" and not retry_errors):
                 continue
             record = {"system": system, "model": model, "case_id": item["id"], "category": item["category"]}
-            if system not in systems or (analyzer is not None and not os.environ.get("OPENAI_API_KEY")):
-                record.update(state="not_run", reason="Chưa chọn chạy" if system not in systems else "Thiếu OPENAI_API_KEY")
+            if system not in systems or (analyzer is not None and not os.environ.get(key_env)):
+                record.update(state="not_run", reason="Chưa chọn chạy" if system not in systems else "Thiếu " + key_env)
             else:
                 start = perf_counter()
                 try:
-                    if system == "rules":
-                        predicted = prediction_from_answer(engine.answer(item["question"]))
-                    elif system == "hybrid":
-                        predicted = prediction_from_answer(answer_from_analysis(engine, analyzer.analyze(item["question"], engine)))
-                    else:
-                        predicted = analyzer.complete_json(DIRECT_PROMPT, [
-                            {"role": "developer", "content": json.dumps({
-                                "official_sources": {
-                                    code: {"title":source["title"],"url":source["url"]}
-                                    for code,source in dataset["sources"].items()
-                                },
-                            },ensure_ascii=False)},
-                            {"role": "user", "content": item["question"]},
-                        ], DIRECT_SCHEMA, "traffic_legal_answer")
-                    validate_prediction(predicted)
+                    predicted = predict(system, analyzer, item, engine, dataset)
                     record.update(state="completed", prediction=predicted,
                                   scores=score(item, predicted, dataset["sources"]))
                 except (LLMError, ValueError) as error:
@@ -308,12 +321,36 @@ def run(dataset_path: Path, result_path: Path, systems: list[str], models: list[
 def main():
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("--dataset", type=Path, default=DATASET)
-    parser.add_argument("--out", type=Path, default=ROOT / "results" / "evaluation.json")
+    parser.add_argument("--out", type=Path, default=ROOT / "results" / "evaluation_local.json")
     parser.add_argument("--systems", nargs="+", choices=SYSTEMS, default=["rules"])
     parser.add_argument("--models", nargs="+", default=list(MODELS))
     parser.add_argument("--limit", type=int)
     parser.add_argument("--retry-errors", action="store_true")
+    parser.add_argument("--gemini-free", action="store_true", help="Dùng hai model Gemini, checkpoint riêng")
+    parser.add_argument("--confirmed-free-tier", action="store_true", help="Đã xác nhận Free Tier chưa bật thanh toán")
+    parser.add_argument("--prepare", action="store_true", help="Chỉ tạo checkpoint, không gọi API")
+    parser.add_argument("--rpm", type=int, default=2)
+    parser.add_argument("--tpm", type=int, default=125000)
+    parser.add_argument("--rpd", type=int, default=122)
     args = parser.parse_args()
+    if args.confirmed_free_tier and not args.gemini_free:
+        parser.error("--confirmed-free-tier cần --gemini-free")
+    if args.prepare and not args.gemini_free:
+        parser.error("--prepare cần --gemini-free")
+    if args.gemini_free:
+        from gemini_queue import launch
+        if args.limit is not None or args.dataset != DATASET or args.models != list(MODELS) or args.systems != ["rules"]:
+            parser.error("--gemini-free dùng trọn bộ 61 câu và hai model cố định.")
+        if min(args.rpm, args.tpm, args.rpd) < 1:
+            parser.error("Quota phải là số nguyên dương.")
+        path = args.out if args.out != ROOT / "results" / "evaluation_local.json" else ROOT / "results/gemini_full.json"
+        try:
+            launch(path, args)
+        except KeyboardInterrupt:
+            parser.exit(130, "Đã dừng. Chạy lại cùng lệnh để tiếp tục.\n")
+        except (ValueError, RuntimeError, OSError) as error:
+            parser.exit(2, str(error) + "\n")
+        return
     if args.limit is not None and args.limit <= 0:
         parser.error("--limit phải là số dương.")
     document = run(args.dataset, args.out, args.systems, args.models, limit=args.limit, retry_errors=args.retry_errors)
@@ -321,8 +358,12 @@ def main():
         print(row["system"], row["model"] or "cục bộ", "đã chạy", row["completed"], "lỗi", row["errors"],
               "chưa chạy", row["not_run"], "tổng", row["total"])
     print(args.out)
-    if set(args.systems) - {"rules"} and not os.environ.get("OPENAI_API_KEY"):
-        parser.exit(2, "Các lượt OpenAI chưa chạy vì thiếu OPENAI_API_KEY. Kết quả cục bộ và trạng thái chờ đã được lưu.\n")
+    pending = {r["reason"] for r in document["records"] if r["system"] in args.systems
+               and r["state"] == "not_run"}
+    if pending:
+        parser.exit(2, ", ".join(sorted(pending)) + ". Đã lưu trạng thái chờ.\n")
+    if any(r["state"] == "error" and r["system"] in args.systems for r in document["records"]):
+        parser.exit(1, "Có lỗi. Kiểm tra kết quả trước khi dùng --retry-errors.\n")
 
 
 if __name__ == "__main__":

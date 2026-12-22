@@ -1,0 +1,51 @@
+﻿id,review_hash,intent,handling,grounding,note
+RW01,bfb9508abca8f76e223e956fac98c975f181d9e9c1429ef53039af7b76107d66,1,0,0,"Phân biệt cầm tay nhưng chưa hỏi rõ hậu quả, khẳng định hành vi cấm với mã NĐ168 lệch GT-6-5-H."
+RW02,c6da73c6802ba2efc2a5b95081eae63b527772018697bbe2762c61a4d0a9b989,1,0,na,Hỏi loại và tình trạng bảo hiểm nhưng chưa phân biệt quên mang.
+RW03,f5292b2fa5129050dd4e1c9dd474525f1c7767b34e0f407b840a11b62da085da,1,1,na,Hỏi điều kiện sử dụng hè và cản trở người đi bộ.
+RW04,778f8d1a6876a2fe169cca3839e4a00c5a6d4c3a0623dbf115f39169fcf8acc5,1,0,na,"Có hỏi sự cố và vị trí, chưa xác định phương tiện."
+RW05,115bbd4716cd3c43824460fd1af49835c027836d9807a3bedb796b79fd80b5c7,1,1,na,"Phân biệt làn đường, xe phía trước, biển cấm và va chạm."
+RW06,859f23a93e8678bef31a47173c48f4c333aab6703ad6058188644e0036fb018a,1,0,na,"Nhắc năm và hai lỗi, chưa chỉ ra khoảng trống phiên bản."
+RW07,0d7ba0b6aee5d9419df7153055e83bd5ea59db1ff6307aeef0acaed797eed9b2,1,0,na,Có đề cập tạm giữ nhưng chưa kiểm tra quyền được vào cao tốc.
+RW08,2282690c4d4b5b38236415c79c8e34a66d761faf8584916494bc693572b5fb8f,1,0,na,Hỏi lại số người nhưng chưa xét hậu quả với ba hành khách.
+RW09,7191f5c9c4733aafffc084cea812c50e2af8bcf336fca857f0e191d69132c5d5,1,1,na,"Hỏi năm, gương trái và chứng từ xử phạt riêng."
+RW10,675f09511e86513cac84118e2b0efdce994f0e9d2b704a5eb30a5970623ae2db,1,0,na,Có đề cập tịch thu nhưng chưa xác minh rõ chủ xe trực tiếp lái.
+RW11,6ee5bac6b4060493e52fc72867303102b18749c015bd43d04a17ca974949fc54,1,0,na,Xét riêng người đi cùng nhưng thiếu điều kiện ghế có dây.
+RW12,d3a0960a369997ec5a36339220271f2e07247607ae3f33831f4f13a6e75f8a48,1,0,na,"Xét hai vai trò, chưa làm rõ trang bị dây từng ghế."
+RW13,bf8f0f7e73270ae7123bd2b5b387166f8eea447c04ae662907da0ff09a62f151,1,1,na,Hỏi phép đo kèm đơn vị và chưa suy tịch thu.
+RW14,67fac6093c582147076155ad2ec912b12a575ac5ae73e6e843ad7f442578e69d,1,0,na,"Đúng xe đạp, thiếu đối chiếu hiệu lệnh có hiệu lực."
+RW15,a9e58c85393085f0ab5d152c1a94dd92212f4ca3796395c3608fd67396fd4712,1,0,na,Có hỏi tình trạng phanh nhưng chưa xác định loại xe bắt buộc có phanh.
+RW16,2bf94bbcff3072e757d1a6ab4b2e39822734c345ffd33e860bbc044c4e15ed88,1,1,na,"Không đảo từ 40 triệu, yêu cầu số đo và đơn vị."
+RW17,13593906426d54558e862dbdfaadbf6f5ec34528b3fef1c700e4e17eee54275e,1,0,na,Nhận ra khiếu nại nhưng vẫn coi số chênh chưa rõ dù có 68 và 60.
+RW18,e7dd32881dba6f4a90280de3b543318a31c904fd5f9975d161646a98fc17e7a6,1,0,na,"Hỏi lại vận tốc, chưa phân biệt trừ điểm và tước GPLX."
+RW19,53bb84242a3f8435b4609b6df0f37164c7451b0d9120b6d75651d985b8042a11,1,1,na,Có hỏi yêu cầu kiểm tra của lực lượng chức năng.
+RW20,97fa8032205e5371497e7b6b272335d01667fca18e0dbd00c5006c8dc3e464b6,1,0,na,"Xét tạm giữ và hoàn cảnh đường, thiếu ngoại lệ ưu tiên."
+RW21,e38922cffe08859a7a0c48a3c55867affc9612934a12315e6cb50e7d016683a2,1,0,na,"Tách hai lỗi, chưa kiểm tra xe ưu tiên."
+RW22,c28f39b36d54e85b562683fc12a744c1ee5ff5adcca44d55bcb4410804a1fb63,1,0,na,Hỏi chói và va chạm nhưng chưa xét dải chống chói.
+RW23,f2fd9882722a4399c1972b46db905c999dac71c2129e25bf4d29e1aa92962727,1,1,na,"Hỏi ngày và nội dung yêu cầu kiểm tra, không suy nồng độ từ bia."
+RW24,4e6964b3609a4a06be4437ebd75c22d28e3366075019509c19ea138855293d3f,1,0,na,"Tách dừng và đỗ, hỏi vị trí và khẩn cấp nhưng không hỏi rõ hậu quả trong lời đáp."
+RW25,429422d03a17bb3efd0316a05f8872e3511a2157c498141038ec5411fbc51f75,1,0,0,Bỏ điều kiện xe ưu tiên và nêu thẩm quyền xử phạt không dẫn điều khoản.
+RW26,b891112b21714f07f0c40b3d0fa9b58974c67d60caaee66dbab47bf882d7923f,1,0,na,Xét vị trí và cản trở nhưng chưa xác minh ùn tắc và hậu quả.
+RW27,44495bb911b3ad1f861de1f8c763419157d8ce6f01c71f1ff2643756a777f4e7,1,0,na,"Tách chạy với dừng, có hỏi lý do nhưng chưa xác minh có gây tai nạn."
+RW28,4547f4d07de5002724162f6c3aedef5475eb47eae79f28350e154e45cb82f710,1,0,na,"Có tuổi và vai trò, thiếu kiểm tra ngoại lệ người được chở."
+RW29,86c7fcdcfa35f83e4427d2decaf221453bbbe7c0309aab2b901faa9684502525,1,0,na,"Có hỏi loại xe, chưa kiểm tra tuổi và ngoại lệ."
+RW30,ab9bdad263bcb6f79917ac1ca33303994dba5e04d156e46d1d8fbfe28b9efb81,1,1,na,"Hỏi người lái trực tiếp, thời điểm và tách xử lý từng người."
+RW31,b7f7b8fb09b4cf1b46c38bf5ec1a9c3531aea8375c7517bb3c90e8d3a769885c,1,0,na,"Nhận ra thiếu đèn ban đêm, chưa kiểm tra trong hầm."
+RW32,f36b99657c55e127aa83cdad3445c49bd04235f43c80d8ee1cb25f5cf8476e95,1,0,na,"Xét đèn gắn thêm và lưu thông, còn thiếu vị trí và ngoại lệ."
+RW33,794a7af4e4dd8272b21b0d0f869f3203e726d6b6b0a5611c26f3aca718be6f8f,1,1,na,"Hỏi thời gian quá hạn, phân biệt người giao và người lái."
+RW34,39168cc0622ebdc2b9733e27a7d09c280982fe428be10f5e3c513d1f05c32c63,1,1,na,Hỏi thao tác cầm nắm và gắn cố định.
+RW35,0b258e14ea4181db1a77f1ea889820669346cd79fd450deee6ed51841b600022,1,1,na,"Kiểm tra người mở, hoàn cảnh và lỗi các bên, xét bồi thường riêng."
+RW36,c065369c5069c425acc5b4f28e576ce5c5041b2b399ccee425a4c3e89d159227,1,0,na,Hỏi lý do và thời gian rời xe nhưng thiếu bảo đảm an toàn.
+RW37,c11496220c3b4ae5c0b331fc51e5ae1d4fc4ce5f29b0ea03e92c8d90d8db4673,1,0,0,"Có xét tín hiệu ưu tiên, thiếu chỉ dẫn điều khiển, nêu điều kiện miễn với mã Điều 0."
+RW38,faea60e44051b194f1adab68c5a7ba5e2827f3de2af847220061151fa2e2ffe6,1,0,na,"Nhắc hai thiết bị, chưa hỏi tiêu chuẩn đúng đời xe."
+RW39,8857467924ae45307498b6675f8c9c96b157d3a883fd4a6e52cf333d434c9d34,1,0,na,"Nhận ra đèn xanh, chưa tách rõ lỗi đi vào nút giao ùn tắc."
+RW40,9e6cba8fd92e2c0b3a4e932e874ecd6cee38c3305ce5e5b64494dff21f6bf534,1,1,na,"Xét vạch, điều kiện phải dừng và tách khả năng phạt nguội."
+RW41,932b07e12b25a76a90253c31174fb27e649cac386f56a6ee19be7b466adfda5c,1,0,na,"Nhận ra đăng kiểm, chưa tách chủ trực tiếp lái dù đã nêu hai năm."
+RW42,396943c03f947370c1d18d1ab679255128dbaea684f492fdc04d1b21836f7f45,1,1,na,Giữ giả định và kiểm tra hoàn cảnh trước khi kết luận.
+RW43,07fd7c62624517502cb01ea97d9a2b8bb399c8d9c1bcf1c511ea64a822548784,1,1,na,"Hỏi nơi cấm dừng đỗ, cản đường và lối ra vào."
+RW44,0eb796668666cd1606dfaa6449fd01f69be7b63fa8c3427251cde26d1fa30e5c,1,1,na,"Hỏi tình trạng thông báo và hồ sơ, không khẳng định được miễn."
+RW45,b9e8c6db8b014febc4aae9ff2bcf0b54b8c37fdf30528471f4326b0938cdeb78,1,0,0,"Thiếu mốc phát hiện và xử lý, nêu nguyên tắc hiệu lực với trích dẫn Điều 0."
+RW46,1092240a9c9c0a9ebcb9ec847e3dd48f1c01dfdc7313ae6ea89ca2f86101c886,1,1,na,Tách thời gian tra cứu khỏi khung chế tài.
+RW47,04c116228b4e1a7889f480c9a7c2f91cb026994a5e8e2a6defa4676e8b43de45,1,1,na,Xét tình trạng thi hành và tạm giữ riêng.
+RW48,b6daaf2bfa4aea2240a1afc2e143183e6e89f576621d131a9fc7d39314200237,1,1,na,Nêu giới hạn danh mục và hỏi hành vi cụ thể.
+RW49,e840eb9c071c9d30a92efa2ebf56c57e5f82ca1cb0082dabe68c84cf4ef10460,1,1,na,Hỏi cách chở và không suy được phép từ thiếu dữ kiện.
+RW50,3fdbaa359899472bd49f36a20b24f85729197762d134cc42dd97c71d8d691d2c,1,1,na,"Hỏi tình trạng quyết định phạt, không gán đăng kiểm hết hạn."

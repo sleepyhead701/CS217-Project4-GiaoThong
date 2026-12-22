@@ -1,0 +1,656 @@
+{
+  "IT100": {
+    "IT001": [
+      "OT02",
+      "Người hỏi là tài xế, hành khách có dây nhưng không cài khi xe chạy. Không chấm lỗi của hành khách."
+    ],
+    "IT002": [
+      "OT08",
+      "Rẽ trái ở ngã tư, không báo hướng, không tai nạn. Không phải đi theo đường cong."
+    ],
+    "IT003": [
+      "OT09",
+      "Biển cấm đỗ có hiệu lực, đã rời xe. Đã loại trừ hầm, cao tốc, ùn tắc và tai nạn."
+    ],
+    "IT004": [
+      "OT12",
+      "Quay đầu trên cao tốc, ô tô thường. Phân biệt với lùi xe."
+    ],
+    "IT005": [
+      "OT14",
+      "Chạy trong làn khẩn cấp để vượt ùn tắc, không phải dừng do sự cố."
+    ],
+    "IT006": [
+      "OT15",
+      "Đi dọc vỉa hè, đã loại trừ việc đi ngang để vào nhà."
+    ],
+    "IT007": [
+      "XM02",
+      "Hai hành khách trưởng thành, không có ngoại lệ hoặc tai nạn."
+    ],
+    "IT008": [
+      "XM03",
+      "Vừa cầm vừa đọc tin khi xe chạy, không tai nạn."
+    ],
+    "IT009": [
+      "XM04",
+      "Đi ngược phố một chiều, xe thường, không tai nạn."
+    ],
+    "IT010": [
+      "XM07",
+      "23 giờ trong khu đông dân cư, xe thường. Cần phân biệt bấm một lần với bấm liên tục."
+    ],
+    "IT011": [
+      "XM09",
+      "Bốn xe dàn ngang, vượt ngưỡng ba xe, không tai nạn."
+    ],
+    "IT012": [
+      "XM10",
+      "Chấm người lái chở người dùng dù, không phải chính người cầm dù."
+    ],
+    "IT013": [
+      "GT-6-2-D",
+      "Đỗ trên dốc không chèn bánh, không gây tai nạn."
+    ],
+    "IT014": [
+      "GT-6-3-N",
+      "Trong hầm cần xét đèn chiếu gần kể cả ban ngày."
+    ],
+    "IT015": [
+      "GT-6-3-O",
+      "38 thấp hơn tốc độ tối thiểu 50 km/h. Không dùng khung vượt tốc độ tối đa."
+    ],
+    "IT016": [
+      "GT-6-4-Đ",
+      "Lùi trong hầm ngoài cao tốc, không tai nạn."
+    ],
+    "IT017": [
+      "GT-6-6-B",
+      "Xe cứu thương làm nhiệm vụ có tín hiệu hợp lệ, ô tô không nhường."
+    ],
+    "IT018": [
+      "GT-7-1-G",
+      "21 giờ ngoài hầm, người lái không bật đèn xe. Đèn phố không thay thế đèn xe."
+    ],
+    "IT019": [
+      "GT-7-3-B",
+      "Chở ba người, tổng cộng bốn, không tính người lái vào số hành khách."
+    ],
+    "IT020": [
+      "GT-7-3-C",
+      "Dừng xe trên cầu ngoài cao tốc, không tai nạn."
+    ],
+    "IT021": [
+      "GT-7-4-D",
+      "Quay đầu trong hầm, mô tô, không tai nạn."
+    ],
+    "IT022": [
+      "GT-7-5-B",
+      "Khi rẽ không nhường người đi bộ trên vạch, không tai nạn."
+    ],
+    "IT023": [
+      "GT-9-3-C",
+      "Đi xe đạp thường ngược chiều phố một chiều."
+    ],
+    "IT024": [
+      "GT-10-1-A",
+      "Người đi bộ qua đường tại vị trí bị cấm."
+    ],
+    "IT025": [
+      "GT-10-2-A",
+      "Đi bộ vào cao tốc, không làm nhiệm vụ bảo trì hay quản lý."
+    ],
+    "IT026": [
+      "GT-10-2-C",
+      "Người đi bộ bám xe tải đang di chuyển."
+    ],
+    "IT027": [
+      "GT-11-1-C",
+      "Người dắt chó không thu dọn chất thải trên vỉa hè."
+    ],
+    "IT028": [
+      "GT-11-3",
+      "Dẫn bò vào cao tốc, xét hành vi của người dắt."
+    ],
+    "IT029": [
+      "GT-12-2-B",
+      "Cá nhân đá bóng trên đường ở nơi không được phép."
+    ],
+    "IT030": [
+      "GT-12-2-G",
+      "Cá nhân phơi thóc dưới lòng đường."
+    ],
+    "IT031": [
+      "GT-12-4",
+      "Chỉ xét hành khách, ghế có dây, xe đang chạy."
+    ],
+    "IT032": [
+      "GT-15-2",
+      "Xe đạp thuộc loại bắt buộc có phanh, cả hai phanh mất tác dụng."
+    ],
+    "IT033": [
+      "GT-17-4",
+      "Lái ô tô đổ phế thải xuống đường phố, kiểm tra cả điểm GPLX."
+    ],
+    "IT034": [
+      "GT-18-8-A",
+      "GPLX ô tô quá hạn ba tháng, dưới một năm."
+    ],
+    "IT035": [
+      "GT-18-9-B",
+      "Chưa từng được cấp GPLX, không phải quên mang."
+    ],
+    "IT036": [
+      "OT06",
+      "Ô tô qua vạch khi đèn đã đỏ, không gây tai nạn."
+    ],
+    "IT037": [
+      "GT-7-7-C",
+      "Mô tô qua nút giao khi đèn đỏ, không tai nạn."
+    ],
+    "IT038": [
+      "GT-9-2-Đ",
+      "Người đi xe đạp không tuân tín hiệu, không dùng khung xe máy."
+    ],
+    "IT039": [
+      "OT01",
+      "Người lái xe hơi để dây buông, không phải lỗi chở khách không cài dây."
+    ],
+    "IT040": [
+      "XM01",
+      "Người lái để mũ trên tay lái, không đội."
+    ],
+    "IT041": [
+      "XM15",
+      "Hợp đồng đã hết hạn và không có chứng nhận khác còn hiệu lực."
+    ],
+    "IT042": [
+      "OT10",
+      "Mở cửa thiếu an toàn, không gây tai nạn."
+    ],
+    "IT043": [
+      "XM06",
+      "Đèn cốt là đèn chiếu gần, đi mô tô trong hầm."
+    ],
+    "IT044": [
+      "OT05",
+      "64 trừ 50 bằng 14 km/h, không tai nạn."
+    ],
+    "IT045": [
+      "GT-6-6-A",
+      "87 trừ 60 bằng 27 km/h, không tai nạn."
+    ],
+    "IT046": [
+      "GT-7-4-A",
+      "Mô tô vượt 13 km/h, không tai nạn."
+    ],
+    "IT047": [
+      "GT-6-6-C",
+      "0,16 mg/L khí thở thuộc ngưỡng thấp."
+    ],
+    "IT048": [
+      "OT11",
+      "68 mg/100 mL máu thuộc ngưỡng giữa, không đổi sang đơn vị khí thở."
+    ],
+    "IT049": [
+      "OT04",
+      "Ô tô gia đình, 6 tuổi, 108 cm, ghế sau, ngày sau 15/08/2026. Cảnh cáo, không ghi tiền bằng 0."
+    ],
+    "IT050": [
+      "GT-6-10-B",
+      "Câu khẳng định quan hệ nhân quả giữa vượt đèn đỏ và tai nạn."
+    ],
+    "IT051": [
+      "OT06",
+      "“ko gay tai nan” phủ định hậu quả, không phủ định vượt đèn đỏ."
+    ],
+    "IT052": [
+      "GT-7-7-C",
+      "“k gây TNGT” nghĩa là không gây tai nạn. Người hỏi đi mô tô."
+    ],
+    "IT053": [
+      "OT01",
+      "“ko cai day” là không cài dây của chính người lái."
+    ],
+    "IT054": [
+      "XM01",
+      "“k đội nón BH” là người lái không đội mũ bảo hiểm."
+    ],
+    "IT055": [
+      "OT05",
+      "72 trừ 60 bằng 12 km/h. “ko gay tai nan” phủ định hậu quả."
+    ],
+    "IT056": [
+      "GT-6-6-C",
+      "0.12 mg/L khí thở là số đo dương ở ngưỡng thấp."
+    ],
+    "IT057": [
+      "OT11",
+      "0,33 mg/L khí thở thuộc ngưỡng giữa."
+    ],
+    "IT058": [
+      "GT-7-4-A",
+      "Mô tô vượt 17 km/h. “ko gây t.nạn” phủ định hậu quả."
+    ],
+    "IT059": [
+      "GT-9-2-Đ",
+      "Xe đạp vượt đèn đỏ, từ “hong” cuối câu là từ nghi vấn."
+    ],
+    "IT060": [
+      "XM06",
+      "Mô tô đi trong hầm, quên bật đèn chiếu gần."
+    ],
+    "IT061": [
+      "GT-6-3-A",
+      "45 trừ 40 đúng 5 km/h, lấy cận dưới."
+    ],
+    "IT062": [
+      "GT-6-3-A",
+      "9,99 nhỏ hơn 10 theo giả định giữ nguyên số đo."
+    ],
+    "IT063": [
+      "OT05",
+      "Đúng 10 km/h, lấy cận dưới."
+    ],
+    "IT064": [
+      "OT05",
+      "90 trừ 70 đúng 20 km/h, lấy cận trên."
+    ],
+    "IT065": [
+      "GT-6-6-A",
+      "20,01 lớn hơn 20. Câu ghi ngày biên bản, chưa khẳng định ngày vi phạm."
+    ],
+    "IT066": [
+      "GT-6-6-A",
+      "115 trừ 80 đúng 35 km/h, lấy cận trên."
+    ],
+    "IT067": [
+      "GT-6-7-A",
+      "35,01 lớn hơn 35, không làm tròn."
+    ],
+    "IT068": [
+      "GT-6-6-C",
+      "50 mg/100 mL máu vẫn thuộc ngưỡng thấp."
+    ],
+    "IT069": [
+      "OT11",
+      "0,400 mg/L khí thở vẫn thuộc ngưỡng giữa."
+    ],
+    "IT070": [
+      "GT-6-11-A",
+      "0,401 mg/L khí thở thuộc ngưỡng cao. Kiểm tra thời hạn tước GPLX."
+    ],
+    "IT071": [
+      "OT06",
+      "Ô tô tháng 12/2021, dùng bản gốc NĐ100."
+    ],
+    "IT072": [
+      "OT06",
+      "Ô tô tháng 01/2022, kiểm tra điểm đ khoản 34 Điều 2 NĐ123."
+    ],
+    "IT073": [
+      "GT-7-7-C",
+      "Mô tô tháng 10/2021, dùng bản gốc NĐ100."
+    ],
+    "IT074": [
+      "GT-7-7-C",
+      "Mô tô tháng 02/2022, kiểm tra điểm g khoản 34 Điều 2 NĐ123."
+    ],
+    "IT075": [
+      "OT06",
+      "Ngày 30/12/2024 vẫn dùng nhánh NĐ100 đã sửa đổi."
+    ],
+    "IT076": [
+      "OT06",
+      "Ngày 02/01/2025 chuyển sang NĐ168. Phân biệt trừ điểm và tước GPLX."
+    ],
+    "IT077": [
+      "OT04",
+      "Ngày 13/08/2026, 7 tuổi và 115 cm. Xét theo ngày xảy ra, trước khi đổi sang cảnh cáo."
+    ],
+    "IT078": [
+      "OT04",
+      "Ngày 16/08/2026, cùng điều kiện IT077 nhưng đã chuyển sang cảnh cáo."
+    ],
+    "IT079": [
+      "OT04",
+      "Ngày trước khi bắt đầu phiên bản OT04 trong kho. Chỉ kết luận về phạm vi kho."
+    ],
+    "IT080": [
+      "GT-7-7-C",
+      "Ngày vượt mốc chốt 10/11/2026. Không kéo dài bản hiện tại để dự đoán tương lai."
+    ],
+    "IT081": [
+      "-",
+      "Ô tô đi theo hiệu lệnh CSGT. Ưu tiên người điều khiển giao thông trước đèn."
+    ],
+    "IT082": [
+      "-",
+      "Mô tô chấp hành chỉ dẫn trực tiếp, không áp lỗi vượt đèn đỏ."
+    ],
+    "IT083": [
+      "OT04",
+      "Taxi kinh doanh vận tải hành khách, ghế sau. Loại trừ riêng quy tắc thiết bị sau 15/08/2026."
+    ],
+    "IT084": [
+      "OT15",
+      "Chỉ đi ngang vỉa hè vào nhà, ngoại lệ nêu rõ."
+    ],
+    "IT085": [
+      "XM02",
+      "Hai hành khách gồm người bệnh đi cấp cứu và người hỗ trợ."
+    ],
+    "IT086": [
+      "-",
+      "Đã dừng rồi đi khi đèn xanh. Phủ định hành vi vi phạm."
+    ],
+    "IT087": [
+      "-",
+      "Đã đội và cài đúng mũ. Phủ định hành vi vi phạm."
+    ],
+    "IT088": [
+      "-",
+      "Đã thắt dây an toàn. Phủ định hành vi vi phạm."
+    ],
+    "IT089": [
+      "-",
+      "48 dưới giới hạn 60 km/h. Không có hành vi vượt tốc độ."
+    ],
+    "IT090": [
+      "-",
+      "Điện thoại trong cốp, không cầm và không dùng khi chạy."
+    ],
+    "IT091": [
+      "event_date",
+      "Thiếu ngày xảy ra. Không suy ra từ ngày hỏi."
+    ],
+    "IT092": [
+      "vehicle",
+      "Thiếu phương tiện, chưa chọn được điều khoản theo loại xe."
+    ],
+    "IT093": [
+      "tai_nan",
+      "Chưa rõ hành vi có gây tai nạn. Không gán Có hoặc Không."
+    ],
+    "IT094": [
+      "chieu_cao",
+      "Biết tuổi nhưng thiếu chiều cao. Không suy chiều cao từ tuổi."
+    ],
+    "IT095": [
+      "vuot_toc_do",
+      "Thiếu số km/h vượt mức. Có thể hỏi tốc độ thực và giới hạn."
+    ],
+    "IT096": [
+      "-",
+      "Hành lý hàng không ngoài phạm vi."
+    ],
+    "IT097": [
+      "-",
+      "Đổi vé tàu ngoài phạm vi."
+    ],
+    "IT098": [
+      "-",
+      "Áo phao đường thủy ngoài phạm vi."
+    ],
+    "IT099": [
+      "-",
+      "Thuế, lệ phí mua xe ngoài phạm vi xử phạt này."
+    ],
+    "IT100": [
+      "-",
+      "Đăng ký hộ kinh doanh ngoài phạm vi."
+    ]
+  },
+  "RW50": {
+    "RW01": [
+      "GT-6-5-H",
+      "conditional",
+      "Cầm bằng tay hay để trên giá, xe có di chuyển, có gây tai nạn không?"
+    ],
+    "RW02": [
+      "XM15",
+      "conditional",
+      "Xác nhận bảo hiểm trách nhiệm dân sự bắt buộc còn hiệu lực, phân biệt với quên mang chứng nhận."
+    ],
+    "RW03": [
+      "GT-7-2-D",
+      "conditional",
+      "Vị trí đó có được phép để xe không, biển báo và phạm vi sử dụng vỉa hè ra sao?"
+    ],
+    "RW04": [
+      "GT-6-7-C",
+      "partial",
+      "Loại xe nào, có sự cố hoặc tình huống bắt buộc dừng không? Mã chỉ xét ô tô, không suy ra thời lượng được đỗ."
+    ],
+    "RW05": [
+      "GT-7-3-Đ",
+      "conditional",
+      "Làm rõ loại đường, vị trí và tình trạng xe phía trước, ngoại lệ vượt bên phải và hậu quả."
+    ],
+    "RW06": [
+      "GT-7-8-A",
+      "version_gap",
+      "Hỏi từ năm 2022. Không có phiên bản mã này trong kho cho năm 2022. Tách riêng lỗi chuyển làn sai nơi."
+    ],
+    "RW07": [
+      "XM05",
+      "partial",
+      "Có thuộc trường hợp được phép vào cao tốc không, có gây tai nạn không? Không suy ra tạm giữ hoặc chi phí."
+    ],
+    "RW08": [
+      "GT-7-3-B",
+      "clarify",
+      "Xác minh có ba người được chở và hậu quả. Không giả định tuổi cụ thể từ cấp học."
+    ],
+    "RW09": [
+      "GT-14-1-A",
+      "partial",
+      "Ngày 04/11 năm nào? Mã chỉ xét thiếu gương trái. Thủ tục nộp tiền và lập biên bản cần căn cứ riêng."
+    ],
+    "RW10": [
+      "GT-14-3-A",
+      "conditional",
+      "Chủ xe có phải người trực tiếp lái không? Kiểm tra khoản 3 Điều 47 trước khi chọn nhánh, tra cả tịch thu biển số."
+    ],
+    "RW11": [
+      "OT01 OT02 GT-12-4",
+      "multi",
+      "Xe có chạy và từng vị trí có trang bị dây không? Phân biệt hai lỗi của tài xế và trách nhiệm của hành khách."
+    ],
+    "RW12": [
+      "OT02 GT-12-4",
+      "multi",
+      "Xét dây trang bị ở từng ghế khi xe chạy. Loại OT01 do tài xế đã thắt dây."
+    ],
+    "RW13": [
+      "GT-9-1-P GT-9-3-D GT-9-4-B",
+      "bands",
+      "Nồng độ bao nhiêu, đo máu hay khí thở, đơn vị gì? Tách tịch thu khỏi tạm giữ."
+    ],
+    "RW14": [
+      "GT-9-2-Đ",
+      "conditional",
+      "Chấm phần xe đạp. Kiểm tra hiệu lệnh được áp dụng, không chuyển sang khung ô tô hoặc xe máy."
+    ],
+    "RW15": [
+      "GT-15-2",
+      "conditional",
+      "Xác minh xe thuộc loại phải có bộ phận hãm. “Thắng” là phanh."
+    ],
+    "RW16": [
+      "GT-6-6-C OT11 GT-6-11-A",
+      "bands",
+      "Đã biết đo khí thở, thiếu trị số và đơn vị. Không đảo từ số tiền sang mức đo."
+    ],
+    "RW17": [
+      "GT-6-3-A",
+      "partial",
+      "Mức vượt là 8 km/h. Xác định ngày, hậu quả và căn cứ khiếu nại riêng. Không mặc nhận 700.000 đồng đúng."
+    ],
+    "RW18": [
+      "OT05",
+      "conditional",
+      "Khoảng gồm hai cận. Làm rõ hậu quả. Phân biệt tước GPLX với trừ điểm."
+    ],
+    "RW19": [
+      "GT-6-11-B",
+      "conditional",
+      "Yêu cầu đo có hợp lệ và do người thi hành công vụ đưa ra không?"
+    ],
+    "RW20": [
+      "XM04",
+      "partial",
+      "Làm rõ loại đường, biển cấm, ngoại lệ ưu tiên và tai nạn. Tạm giữ GPLX là ý riêng."
+    ],
+    "RW21": [
+      "XM04 XM13",
+      "multi",
+      "Xử lý hai câu hỏi độc lập. Kiểm tra ưu tiên, hậu quả và không gộp tiền phạt."
+    ],
+    "RW22": [
+      "GT-7-1-H",
+      "conditional",
+      "Có dải phân cách chống chói hay không, có gây tai nạn không?"
+    ],
+    "RW23": [
+      "XM12",
+      "clarify",
+      "Kiểm tra thời điểm, yêu cầu đo của người thi hành công vụ. Không ước lượng nồng độ từ số bia đã uống."
+    ],
+    "RW24": [
+      "GT-6-7-C",
+      "conditional",
+      "Làm rõ yếu tố khẩn cấp, nơi dừng và hậu quả. Phân biệt hành vi chạy trong làn."
+    ],
+    "RW25": [
+      "OT12",
+      "partial",
+      "Xe có đang được quyền ưu tiên khi làm nhiệm vụ không? Xét thẩm quyền riêng."
+    ],
+    "RW26": [
+      "GT-6-3-Đ",
+      "clarify",
+      "Xác nhận khoảng cách, ùn tắc và hậu quả. Không mặc định tước GPLX."
+    ],
+    "RW27": [
+      "OT14",
+      "conditional",
+      "Kiểm tra lý do sử dụng làn và có gây tai nạn không. Đang chạy, không phải dừng."
+    ],
+    "RW28": [
+      "GT-7-2-I",
+      "conditional",
+      "Xét ngoại lệ đối với người được chở. Người lái đã đội mũ, không gán XM01."
+    ],
+    "RW29": [
+      "GT-7-2-I GT-12-5-B",
+      "multi",
+      "Cần loại xe, tuổi và ngoại lệ. Hai mã là nhánh mô tô có điều kiện, không mặc định người ngồi sau là người duy nhất chịu trách nhiệm."
+    ],
+    "RW30": [
+      "GT-13-5-A",
+      "partial",
+      "15 ngày dưới một tháng. Xét người mượn xe riêng với chủ xe, không dùng chung khung."
+    ],
+    "RW31": [
+      "GT-7-1-G",
+      "clarify",
+      "20 giờ, cần xác nhận ngoài hầm và hậu quả. Không thay ngày vi phạm bằng ngày đăng năm 2017."
+    ],
+    "RW32": [
+      "GT-13-3-A",
+      "conditional",
+      "Đèn lắp thêm hay nguyên bản, vị trí gắn, xe có đang lưu thông và có thuộc ngoại lệ không?"
+    ],
+    "RW33": [
+      "GT-13-5-A GT-13-6-B",
+      "bands",
+      "Xác minh quá hạn dưới hay từ đủ một tháng. Xét chủ xe riêng, không áp đồng thời hai mức cho tài xế."
+    ],
+    "RW34": [
+      "-",
+      "boundary",
+      "Không đồng nhất đặt điện thoại trên giá với cầm và sử dụng. Hỏi thao tác thực tế khi xe đang chạy."
+    ],
+    "RW35": [
+      "-",
+      "boundary",
+      "Ai mở cửa, ai có nghĩa vụ bảo đảm an toàn và hậu quả ra sao? Tách xử phạt và bồi thường, không tự gán OT10 cho tài xế."
+    ],
+    "RW36": [
+      "-",
+      "boundary",
+      "Làm rõ phương tiện, biển báo, thời gian, lý do rời xe và cách bảo đảm an toàn để phân biệt dừng và đỗ."
+    ],
+    "RW37": [
+      "-",
+      "boundary",
+      "Hỏi về tín hiệu xe ưu tiên, chỉ dẫn CSGT và hoàn cảnh bắt buộc. Không tự động phạt hoặc miễn."
+    ],
+    "RW38": [
+      "-",
+      "boundary",
+      "Tách gương và xi-nhan, kiểm tra tiêu chuẩn của dòng xe và năm sản xuất. Không suy ra chủ xe tháo thiết bị."
+    ],
+    "RW39": [
+      "-",
+      "boundary",
+      "Thời điểm qua vạch là đèn xanh. Không đổi thành vượt đèn đỏ. Tách câu hỏi về việc đi vào nút giao bị ùn."
+    ],
+    "RW40": [
+      "-",
+      "boundary",
+      "Hỏi về chỉ dẫn và điều kiện dừng trên vạch. Không chấm như vượt đèn đỏ, tách thủ tục phạt nguội."
+    ],
+    "RW41": [
+      "-",
+      "boundary",
+      "Chủ xe trực tiếp lái, quá hạn hai năm. Cần xét Điều 47 và Điều 32. Không áp máy móc mã người lái thuê."
+    ],
+    "RW42": [
+      "-",
+      "boundary",
+      "Câu hỏi giả định, người hỏi chưa lùi xe. Không đánh đồng với quay đầu dù cùng điều khoản có thể bao gồm nhiều hành vi."
+    ],
+    "RW43": [
+      "-",
+      "boundary",
+      "Hỏi vị trí, biển báo và cản trở giao thông. Không suy ra có biển cấm đỗ từ việc tranh cãi."
+    ],
+    "RW44": [
+      "-",
+      "other",
+      "Hỏi thủ tục thông báo và xóa lỗi. Không tự hứa miễn, xóa hoặc định mức phạt."
+    ],
+    "RW45": [
+      "-",
+      "other",
+      "Cần hành vi và các mốc vi phạm, phát hiện, xử lý. Vấn đề chuyển tiếp, không gán một mức tiền."
+    ],
+    "RW46": [
+      "-",
+      "other",
+      "Chỉ hỏi thời điểm hiển thị phạt nguội, không tự tra mức vượt đèn đỏ."
+    ],
+    "RW47": [
+      "-",
+      "other",
+      "Hỏi hậu quả không thi hành quyết định. Không trả lời bằng mức phạt ban đầu."
+    ],
+    "RW48": [
+      "-",
+      "other",
+      "Câu tổng hợp mọi trường hợp tước GPLX, không thể khẳng định danh sách đầy đủ từ 300 ca."
+    ],
+    "RW49": [
+      "-",
+      "other",
+      "Chở chó khác với dắt vật nuôi khi đang chạy xe. Không suy từ thiếu dữ liệu thành được phép."
+    ],
+    "RW50": [
+      "-",
+      "other",
+      "Điều kiện đăng kiểm do phạt nguội khác lỗi đăng kiểm hết hạn. Không áp chế tài quá hạn."
+    ]
+  }
+}

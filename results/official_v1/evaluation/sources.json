@@ -1,0 +1,19 @@
+{
+  "release/official_v1.json": "f0bcf90647918fb71780c0b47ffe3ab2a4926f6e2305d449bc0aef5d875aa494",
+  "results/gemini_full.json": "a1cb631bce68eb5a004acd8e39da085eea093a542badebcd2f0ff3b22d027f47",
+  "data/evaluation.json": "a90718770bf60fee3d38f41892c506fa69e9912f8951b0a818969a4f2a34f0a5",
+  "results/official_v1/combined/it100_scores.json": "4208977b00bb0e217e8440cd89e2b641ca6065baf1449b445459431b9c180473",
+  "data/independent_100_v1_1.json": "528fc691f22f367e6e2f72ddd43c9cf7b2c4d7059304a2c2550ecbd99fc17b24",
+  "results/official_v1/it100.json": "d804b855182e6940dd99c40af54a733d78eac6a02f90329d0a5b0983dc38cbbb",
+  "results/official_v1/combined/h30_scores.json": "0044b8155459a7f406592b4e2335c60a4ddce58ea784a9a8ee3fcdeb85bcad89",
+  "data/holdout30/gold.json": "048c2abef6856df6bffa3db7b2755f4a4ab11818cb83ab48e93e1a04e7bc6f55",
+  "results/official_v1/h30.json": "703f080f34ebd4f95e54b6ef6c07b5fb04ecb775328a797d1aa5653188df0c2d",
+  "results/official_v1/analysis/rw50_summary.json": "f07866735d71fca24d46b3e26aa2e2269deabbbeece337d732012dac333c3e84",
+  "results/official_v1/analysis/rules/scores.json": "69462466b653dc58e387e739b315af88ffc2858ff34381573b80a35a7a57c8bd",
+  "results/official_v1/analysis/review_direct_google_gemini-3-flash-preview/scores.json": "83c40dd8f1e8e1253d4b63288d3283e43ee71a88d9d83ae4f56ea8f3dd22439e",
+  "results/official_v1/analysis/review_direct_openai_gpt-5.4-nano-2026-03-17/scores.json": "cf6c97792f909061cda7a75a47109aecaba0cf312ce6c030adad81fa67102f70",
+  "results/official_v1/analysis/review_hybrid_google_gemini-3-flash-preview/scores.json": "09801ccc12fc09debe08e2426a221e8c7e33b32f489db6187cf9c746e71d35e9",
+  "results/official_v1/analysis/review_hybrid_openai_gpt-5.4-nano-2026-03-17/scores.json": "eca88b341ba7d5d861d5370e3babbc03da9f83630520038f47a40d9da1112aad",
+  "results/validation/comparison.json": "bd6b7ef77380ac49e4a233ffb76588f959a2342a6cf13b61c3904d8226a98162",
+  "results/kaggle_it100_v11.json": "aefd3664fb5dca935a1a1bd825c991d6cfbe35f9c5865b2daf35581c1a028785"
+}

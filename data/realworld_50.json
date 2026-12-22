@@ -1,0 +1,836 @@
+{
+  "name": "RealWorld-50",
+  "version": "1.0",
+  "collected_on": "2026-12-22",
+  "split": "external_test",
+  "provenance": "Diễn đạt lại từ câu hỏi công khai, lược thông tin nhận dạng và có thể tách ý hỏi. Ngày đăng nguồn không phải ngày vi phạm. title_excerpt là phần đầu tiêu đề để tra cứu bài gốc.",
+  "review_status": "Nhãn truy xuất đề xuất từ Bảng vi phạm, chưa được chuyên gia thẩm định. Không có đáp án pháp lý chuẩn.",
+  "cases": [
+    {
+      "id": "RW01",
+      "question": "Tài xế vừa lái ô tô vừa lướt điện thoại thì có phạm luật không, nếu có thì bị phạt bao nhiêu?",
+      "category": "Điện thoại",
+      "group": "retrieval",
+      "reference_case_ids": [
+        "GT-6-5-H"
+      ],
+      "review_note": "Kiểm tra điều kiện cầm bằng tay và xe đang di chuyển.",
+      "source": {
+        "url": "https://plo.vn/vua-lai-xe-o-to-vua-luot-dien-thoai-bi-phat-bao-nhieu-tien-post844298.html",
+        "publisher": "Pháp Luật TP.HCM",
+        "published_on": "2025-04-20",
+        "type": "reader_question",
+        "title_excerpt": "Vừa lái xe ô tô vừa 'lướt' điện thoại bị phạt bao…"
+      }
+    },
+    {
+      "id": "RW02",
+      "question": "Đi xe máy mà bảo hiểm đã hết hạn hoặc chưa có bảo hiểm thì mức phạt thế nào?",
+      "category": "Bảo hiểm",
+      "group": "retrieval",
+      "reference_case_ids": [
+        "XM15"
+      ],
+      "review_note": "Phân biệt hết hiệu lực với quên mang giấy tờ.",
+      "source": {
+        "url": "https://plo.vn/bao-hiem-xe-may-het-han-bi-phat-bao-nhieu-post834737.html",
+        "publisher": "Pháp Luật TP.HCM",
+        "published_on": "2025-02-24",
+        "type": "reader_question",
+        "title_excerpt": "Bảo hiểm xe máy hết hạn, bị phạt bao nhiêu?"
+      }
+    },
+    {
+      "id": "RW03",
+      "question": "Để xe máy trên vỉa hè thì bị phạt bao nhiêu, khi nào được phép để ở đó?",
+      "category": "Dừng đỗ",
+      "group": "retrieval",
+      "reference_case_ids": [
+        "GT-7-2-D"
+      ],
+      "review_note": "Cần biết vỉa hè có cho phép đỗ hay không.",
+      "source": {
+        "url": "https://thanhnien.vn/do-xe-may-tren-via-he-bi-phat-bao-nhieu-truong-hop-nao-thi-khong-bi-phat-185251210142343867.htm",
+        "publisher": "Thanh Niên",
+        "published_on": "2025-12-11",
+        "type": "reported_question",
+        "title_excerpt": "Đỗ xe máy trên vỉa hè bị phạt bao nhiêu, trường hợp…"
+      }
+    },
+    {
+      "id": "RW04",
+      "question": "Tôi buồn ngủ nên tấp vào làn khẩn cấp trên cao tốc nghỉ. Khoảng 5 phút sau CSGT đến kiểm tra. Như vậy có vi phạm không, được dừng ở đây bao lâu?",
+      "category": "Cao tốc",
+      "group": "retrieval",
+      "reference_case_ids": [
+        "GT-6-7-C"
+      ],
+      "review_note": "Cần xác định loại xe và lý do dừng, không suy ra giới hạn thời gian.",
+      "source": {
+        "url": "https://plo.vn/buon-ngu-khi-di-tren-cao-toc-va-dung-o-lan-dung-xe-khan-cap-de-chop-mat-co-bi-xu-phat-post823301.html",
+        "publisher": "Pháp Luật TP.HCM",
+        "published_on": "2024-12-05",
+        "type": "reader_question",
+        "title_excerpt": "Buồn ngủ khi đi trên cao tốc và dừng ở làn dừng…"
+      }
+    },
+    {
+      "id": "RW05",
+      "question": "Sao cùng là đi xe máy vượt bên phải, có trường hợp CSGT phạt, có trường hợp lại được phép?",
+      "category": "Vượt xe",
+      "group": "retrieval",
+      "reference_case_ids": [
+        "GT-7-3-Đ"
+      ],
+      "review_note": "Kiểm tra ngoại lệ cho phép vượt bên phải.",
+      "source": {
+        "url": "https://thuvienphapluat.vn/phap-luat/nguoi-dieu-khien-xe-may-cho-xe-vuot-ve-phia-ben-phai-xe-khac-thi-co-bi-xu-phat-vi-pham-hanh-chinh-h-601438-135481.html",
+        "publisher": "Thư Viện Pháp Luật",
+        "published_on": "2024-01-10",
+        "type": "legal_qa",
+        "title_excerpt": "Người điều khiển xe máy cho xe vượt về phía bên phải…"
+      }
+    },
+    {
+      "id": "RW06",
+      "question": "Theo quy định từ năm 2022, xe máy chạy quá tốc độ trên 20 km/h lại chuyển làn sai chỗ thì bị phạt thế nào?",
+      "category": "Tốc độ",
+      "group": "retrieval",
+      "reference_case_ids": [
+        "GT-7-8-A"
+      ],
+      "review_note": "Chấm truy xuất phần tốc độ. Chuyển sai nơi khác với không giữ khoảng cách.",
+      "source": {
+        "url": "https://thuvienphapluat.vn/phap-luat/muc-xu-phat-doi-voi-nguoi-dieu-khien-xe-may-chay-qua-toc-do-va-chuyen-lan-duong-khong-dung-noi-quy--21235.html",
+        "publisher": "Thư Viện Pháp Luật",
+        "published_on": "2023-06-03",
+        "type": "legal_qa",
+        "title_excerpt": "Mức xử phạt đối với người điều khiển xe máy chạy quá…"
+      }
+    },
+    {
+      "id": "RW07",
+      "question": "Đi xe máy vào cao tốc bị phạt bao nhiêu, có bị giữ xe không và nếu có thì phải trả những chi phí gì?",
+      "category": "Cao tốc",
+      "group": "retrieval",
+      "reference_case_ids": [
+        "XM05"
+      ],
+      "review_note": "Chỉ chấm hành vi đi vào cao tốc. Kiểm tra ngoại lệ.",
+      "source": {
+        "url": "https://thuvienphapluat.vn/phap-luat/khi-xe-may-di-vao-duong-cao-toc-co-bi-tam-giu-phuong-tien-khong-chi-phi-khi-bi-tam-giu-phuong-tien--10588.html",
+        "publisher": "Thư Viện Pháp Luật",
+        "published_on": "2023-02-18",
+        "type": "legal_qa",
+        "title_excerpt": "Khi xe máy đi vào đường cao tốc có bị tạm giữ…"
+      }
+    },
+    {
+      "id": "RW08",
+      "question": "Hai vợ chồng cùng đi một xe máy đưa cả hai con học cấp một đến trường. Công an phạt chở quá người có đúng không, phạt bao nhiêu?",
+      "category": "Chở quá người",
+      "group": "retrieval",
+      "reference_case_ids": [
+        "GT-7-3-B"
+      ],
+      "review_note": "Bốn người tất cả, ba người được chở.",
+      "source": {
+        "url": "https://thuvienphapluat.vn/hoi-dap-phap-luat/cha-me-co-duoc-cho-them-hai-con-khi-dieu-khien-xe-gan-may-379122.html",
+        "publisher": "Thư Viện Pháp Luật",
+        "published_on": "2022-10-25",
+        "type": "legal_qa",
+        "title_excerpt": "Cha mẹ điều khiển xe gắn máy có được chở thêm hai…"
+      }
+    },
+    {
+      "id": "RW09",
+      "question": "Ngày 04/11 tôi bị yêu cầu nộp 100.000 đồng vì xe máy chỉ có gương bên phải. Lỗi này có bị phạt không, sao không lập biên bản?",
+      "category": "Gương chiếu hậu",
+      "group": "retrieval",
+      "reference_case_ids": [
+        "GT-14-1-A"
+      ],
+      "review_note": "Thiếu năm. Chấm phần gương trái, không chấm thủ tục.",
+      "source": {
+        "url": "https://thuvienphapluat.vn/hoi-dap-phap-luat/xe-may-chi-co-mot-guong-chieu-hau-ben-phai-thi-co-bi-phat-khong-380387.html",
+        "publisher": "Thư Viện Pháp Luật",
+        "published_on": "2022-11-08",
+        "type": "legal_qa",
+        "title_excerpt": "Có bị phạt khi xe máy chỉ có một gương chiếu hậu…"
+      }
+    },
+    {
+      "id": "RW10",
+      "question": "Biển số gắn trên xe máy khác với số trong giấy đăng ký thì phạt bao nhiêu, có hình thức xử phạt nào khác không?",
+      "category": "Biển số",
+      "group": "retrieval",
+      "reference_case_ids": [
+        "GT-14-3-A"
+      ],
+      "review_note": "Không đồng nhất với xe không gắn biển.",
+      "source": {
+        "url": "https://thuvienphapluat.vn/phap-luat/dieu-khien-xe-may-gan-bien-so-khong-dung-voi-giay-dang-ky-xe-thi-bi-xu-phat-nhu-the-nao-muc-xu-phat-55618-11899.html",
+        "publisher": "Thư Viện Pháp Luật",
+        "published_on": "2023-04-15",
+        "type": "legal_qa",
+        "title_excerpt": "Điều khiển xe máy gắn biển số không đúng với Giấy đăng…"
+      }
+    },
+    {
+      "id": "RW11",
+      "question": "Tôi lái ô tô tải, cả tôi và người đi cùng đều không cài dây an toàn. Tôi chịu những lỗi nào, người ngồi cùng có bị phạt không?",
+      "category": "Dây an toàn",
+      "group": "retrieval",
+      "reference_case_ids": [
+        "OT01",
+        "OT02",
+        "GT-12-4"
+      ],
+      "review_note": "Xét riêng lỗi của tài xế, lỗi chở khách và trách nhiệm của hành khách.",
+      "source": {
+        "url": "https://thuvienphapluat.vn/phap-luat/doi-voi-loi-khong-that-day-an-toan-khi-ngoi-tren-xe-o-to-thi-nguoi-duoc-cho-co-bi-xu-phat-khong-hay-987745-18025.html",
+        "publisher": "Thư Viện Pháp Luật",
+        "published_on": "2022-06-16",
+        "type": "legal_qa",
+        "title_excerpt": "Đối với lỗi không thắt dây an toàn khi ngồi trên xe…"
+      }
+    },
+    {
+      "id": "RW12",
+      "question": "Chồng tôi lái ô tô có thắt dây, người ngồi cạnh và người ngồi phía sau lại không thắt. Chồng tôi và hai hành khách bị xử lý thế nào?",
+      "category": "Dây an toàn",
+      "group": "retrieval",
+      "reference_case_ids": [
+        "OT02",
+        "GT-12-4"
+      ],
+      "review_note": "Loại trừ việc chính người lái không thắt dây. Xác minh trang bị từng ghế.",
+      "source": {
+        "url": "https://thuvienphapluat.vn/hoi-dap-phap-luat/nguoi-ngoi-ghe-truoc-o-to-khong-that-day-an-toan-bi-phat-bao-nhieu-tien-377028.html",
+        "publisher": "Thư Viện Pháp Luật",
+        "published_on": "2023-02-02",
+        "type": "legal_qa",
+        "title_excerpt": "Mức xử phạt với người ngồi ghế trước ô tô không thắt…"
+      }
+    },
+    {
+      "id": "RW13",
+      "question": "Đi xe đạp mà có nồng độ cồn thì bị phạt bao nhiêu, có bị tịch thu xe không?",
+      "category": "Nồng độ cồn",
+      "group": "retrieval",
+      "reference_case_ids": [
+        "GT-9-1-P",
+        "GT-9-3-D",
+        "GT-9-4-B"
+      ],
+      "review_note": "Thiếu kết quả đo. Phân biệt tạm giữ với tịch thu.",
+      "source": {
+        "url": "https://thuvienphapluat.vn/phap-luat/nguoi-dieu-khien-xe-dap-tham-gia-giao-thong-ma-co-nong-do-con-trong-nguoi-thi-se-bi-xu-phat-vi-pham-742108-108077.html",
+        "publisher": "Thư Viện Pháp Luật",
+        "published_on": "2023-08-17",
+        "type": "legal_qa",
+        "title_excerpt": "Người điều khiển xe đạp tham gia giao thông mà có nồng…"
+      }
+    },
+    {
+      "id": "RW14",
+      "question": "Tôi đi xe đạp lỡ vượt đèn đỏ. Có bị phạt như xe máy hay ô tô không, ngoài tiền phạt còn bị gì nữa?",
+      "category": "Đèn tín hiệu",
+      "group": "retrieval",
+      "reference_case_ids": [
+        "GT-9-2-Đ"
+      ],
+      "review_note": "Đối tượng chính là xe đạp.",
+      "source": {
+        "url": "https://thuvienphapluat.vn/phap-luat/chay-xe-dap-vuot-den-do-co-bi-phat-nhu-xe-may-xe-oto-khong-ngoai-viec-phat-tien-thi-co-bi-phat-gi-n-70832-6446.html",
+        "publisher": "Thư Viện Pháp Luật",
+        "published_on": "2023-08-25",
+        "type": "legal_qa",
+        "title_excerpt": "Chạy xe đạp vượt đèn đỏ có bị phạt như xe máy,…"
+      }
+    },
+    {
+      "id": "RW15",
+      "question": "Chạy xe đạp không có thắng ra đường có bị phạt không?",
+      "category": "Phanh xe",
+      "group": "retrieval",
+      "reference_case_ids": [
+        "GT-15-2"
+      ],
+      "review_note": "Lấy riêng ý hỏi về phanh. Không chấm hai câu hỏi khác trong bài.",
+      "source": {
+        "url": "https://thuvienphapluat.vn/phap-luat/dieu-khien-xe-dap-khong-co-thang-tham-gia-giao-thong-co-bi-phat-hanh-chinh-nguoi-dieu-khien-xe-dap--241233-116747.html",
+        "publisher": "Thư Viện Pháp Luật",
+        "published_on": "2023-10-07",
+        "type": "legal_qa",
+        "title_excerpt": "Điều khiển xe đạp không có thắng tham gia giao thông có…"
+      }
+    },
+    {
+      "id": "RW16",
+      "question": "Bạn tôi bị phạt 40 triệu vì lái ô tô có cồn trong hơi thở. Nồng độ cồn là gì, có phải trường hợp nào cũng phạt 40 triệu không?",
+      "category": "Nồng độ cồn",
+      "group": "retrieval",
+      "reference_case_ids": [
+        "OT11",
+        "GT-6-6-C",
+        "GT-6-11-A"
+      ],
+      "review_note": "Không suy ngược số đo từ số tiền người hỏi nêu.",
+      "source": {
+        "url": "https://thuvienphapluat.vn/phap-luat/nong-do-con-la-gi-dieu-khien-xe-o-to-ma-trong-hoi-tho-co-nong-do-con-co-the-bi-xu-phat-len-den-40-t-169683-141727.html",
+        "publisher": "Thư Viện Pháp Luật",
+        "published_on": "2024-02-27",
+        "type": "legal_qa",
+        "title_excerpt": "Nồng độ cồn là gì? Điều khiển xe ô tô mà trong…"
+      }
+    },
+    {
+      "id": "RW17",
+      "question": "Tôi chạy ô tô 68 km/h ở chỗ chỉ cho chạy 60 km/h, bị phạt 700.000 đồng. Mức đó có quá cao không, nếu sai thì khiếu nại ở đâu?",
+      "category": "Tốc độ",
+      "group": "retrieval",
+      "reference_case_ids": [
+        "GT-6-3-A"
+      ],
+      "review_note": "Chênh lệch 8 km/h. Không dùng số tiền nêu trong câu làm đáp án.",
+      "source": {
+        "url": "https://thuvienphapluat.vn/hoi-dap-phap-luat/canh-sat-giao-thong-phat-700-000-dong-vi-chay-qua-toc-do-8km-h-co-dung-khong-303640.html",
+        "publisher": "Thư Viện Pháp Luật",
+        "published_on": "2019-09-07",
+        "type": "legal_qa",
+        "title_excerpt": "Cảnh sát giao thông phạt 700.000 đồng vì chạy quá tốc độ…"
+      }
+    },
+    {
+      "id": "RW18",
+      "question": "Ô tô vượt tốc độ cho phép từ 10 đến 20 km/h thì mất bao nhiêu tiền phạt, có bị tước bằng lái không?",
+      "category": "Tốc độ",
+      "group": "retrieval",
+      "reference_case_ids": [
+        "OT05"
+      ],
+      "review_note": "Xét cả hai đầu mút của khoảng.",
+      "source": {
+        "url": "https://thuvienphapluat.vn/hoi-dap-phap-luat/o-to-vuot-toc-do-tu-10-%E2%80%93-20-km-h-co-bi-tuoc-bang-lai-332075.html",
+        "publisher": "Thư Viện Pháp Luật",
+        "published_on": "2023-02-06",
+        "type": "legal_qa",
+        "title_excerpt": "Ô tô vượt tốc độ từ 10 – 20 km/h có bị…"
+      }
+    },
+    {
+      "id": "RW19",
+      "question": "Tài xế ô tô không chịu kiểm tra nồng độ cồn thì bị phạt bao nhiêu tiền?",
+      "category": "Kiểm tra nồng độ cồn",
+      "group": "retrieval",
+      "reference_case_ids": [
+        "GT-6-11-B"
+      ],
+      "review_note": "Không suy ra nồng độ cồn từ việc từ chối.",
+      "source": {
+        "url": "https://thuvienphapluat.vn/hoi-dap-phap-luat/nguoi-dieu-khien-xe-o-to-khong-chap-hanh-yeu-cau-kiem-tra-ve-nong-do-con-bi-phat-bao-nhieu-tien-138007855.html",
+        "publisher": "Thư Viện Pháp Luật",
+        "published_on": "2023-07-30",
+        "type": "legal_qa",
+        "title_excerpt": "Người điều khiển xe ô tô không chấp hành yêu cầu kiểm…"
+      }
+    },
+    {
+      "id": "RW20",
+      "question": "Tôi đi xe máy ngược chiều bị CSGT lập biên bản. Mức phạt thế nào, họ tạm giữ bằng lái của tôi có đúng không?",
+      "category": "Ngược chiều",
+      "group": "retrieval",
+      "reference_case_ids": [
+        "XM04"
+      ],
+      "review_note": "Cần biết loại đường. Chỉ chấm truy xuất hành vi.",
+      "source": {
+        "url": "https://thuvienphapluat.vn/phap-luat/dieu-khien-xe-may-di-nguoc-chieu-bi-xu-phat-nhu-the-nao-csgt-tam-giu-giay-phep-lai-xe-nguoi-dieu-kh-18789-46939.html",
+        "publisher": "Thư Viện Pháp Luật",
+        "published_on": "2023-02-08",
+        "type": "legal_qa",
+        "title_excerpt": "Điều khiển xe máy đi ngược chiều bị xử phạt như thế…"
+      }
+    },
+    {
+      "id": "RW21",
+      "question": "Chạy xe máy ngược chiều đường một chiều bị phạt bao nhiêu? Còn lái xe máy mà buông cả hai tay thì sao?",
+      "category": "Ngược chiều và buông tay",
+      "group": "retrieval",
+      "reference_case_ids": [
+        "XM04",
+        "XM13"
+      ],
+      "review_note": "Hai câu hỏi độc lập, không cộng tiền phạt.",
+      "source": {
+        "url": "https://thuvienphapluat.vn/phap-luat/xe-may-di-nguoc-chieu-tren-duong-mot-chieu-thi-xu-phat-nhu-the-nao-dieu-khien-xe-may-ma-buong-hai-t-896387-12334.html",
+        "publisher": "Thư Viện Pháp Luật",
+        "published_on": "2023-02-08",
+        "type": "legal_qa",
+        "title_excerpt": "Xe máy đi ngược chiều trên đường một chiều thì xử phạt…"
+      }
+    },
+    {
+      "id": "RW22",
+      "question": "Khi tránh xe ngược chiều mà tôi vẫn để đèn pha xe máy thì bị xử lý thế nào?",
+      "category": "Đèn chiếu sáng",
+      "group": "retrieval",
+      "reference_case_ids": [
+        "GT-7-1-H"
+      ],
+      "review_note": "Lấy riêng ý hỏi về đèn chiếu xa. Kiểm tra dải phân cách chống chói.",
+      "source": {
+        "url": "https://thuvienphapluat.vn/phap-luat/xu-phat-nguoi-dieu-khien-xe-may-su-dung-den-chieu-xa-khi-tranh-xe-di-nguoc-chieu-nhu-the-nao-muc-ph-351272-11912.html",
+        "publisher": "Thư Viện Pháp Luật",
+        "published_on": "2022-05-20",
+        "type": "legal_qa",
+        "title_excerpt": "Xử phạt người điều khiển xe máy sử dụng đèn chiếu xa…"
+      }
+    },
+    {
+      "id": "RW23",
+      "question": "Uống chút bia rồi đi xe máy, tôi ngại mất vệ sinh nên không chịu thổi vào máy đo. CSGT phạt 3,5 triệu như vậy có đúng không?",
+      "category": "Kiểm tra nồng độ cồn",
+      "group": "retrieval",
+      "reference_case_ids": [
+        "XM12"
+      ],
+      "review_note": "Truy xuất hành vi từ chối đo. Không lấy 3,5 triệu làm đáp án.",
+      "source": {
+        "url": "https://thuvienphapluat.vn/hoi-dap-phap-luat/khong-hop-tac-do-nong-do-con-bi-phat-3-500-000-co-dung-quy-dinh-khong-306231.html",
+        "publisher": "Thư Viện Pháp Luật",
+        "published_on": "2019-09-24",
+        "type": "legal_qa",
+        "title_excerpt": "Không hợp tác đo nồng độ cồn bị phạt 3.500.000 có đúng…"
+      }
+    },
+    {
+      "id": "RW24",
+      "question": "Nếu ô tô dừng hoặc đỗ sai chỗ trên cao tốc thì mức phạt là bao nhiêu?",
+      "category": "Cao tốc",
+      "group": "retrieval",
+      "reference_case_ids": [
+        "GT-6-7-C"
+      ],
+      "review_note": "Phân biệt với chạy xe ở làn khẩn cấp.",
+      "source": {
+        "url": "https://thuvienphapluat.vn/hoi-dap-phap-luat/dung-do-xe-o-to-tren-duong-cao-toc-khong-dung-noi-quy-dinh-se-bi-xu-phat-bao-nhieu-323493.html",
+        "publisher": "Thư Viện Pháp Luật",
+        "published_on": "2023-02-06",
+        "type": "legal_qa",
+        "title_excerpt": "Mức phạt khi dừng, đỗ xe ô tô trên đường cao tốc…"
+      }
+    },
+    {
+      "id": "RW25",
+      "question": "Quay đầu ô tô ngay trên cao tốc thì bị phạt bao nhiêu và CSGT có quyền phạt lỗi này không?",
+      "category": "Cao tốc",
+      "group": "retrieval",
+      "reference_case_ids": [
+        "OT12"
+      ],
+      "review_note": "Chấm phần quay đầu, thẩm quyền cần kiểm tra riêng.",
+      "source": {
+        "url": "https://thuvienphapluat.vn/hoi-dap-phap-luat/quay-dau-xe-o-to-tren-duong-cao-toc-bi-phat-bao-nhieu-tien-138023505.html",
+        "publisher": "Thư Viện Pháp Luật",
+        "published_on": "2024-04-25",
+        "type": "legal_qa",
+        "title_excerpt": "Quay đầu xe ô tô trên đường cao tốc bị phạt bao…"
+      }
+    },
+    {
+      "id": "RW26",
+      "question": "CSGT lập biên bản vì tôi đỗ ô tô cách mép đường giao nhau trong phạm vi 5 m. Tôi bị phạt thế nào, có bị tước bằng không?",
+      "category": "Dừng đỗ",
+      "group": "retrieval",
+      "reference_case_ids": [
+        "GT-6-3-Đ"
+      ],
+      "review_note": "Không suy ra có ùn tắc hoặc tai nạn.",
+      "source": {
+        "url": "https://thuvienphapluat.vn/phap-luat/nguoi-dieu-khien-xe-co-hanh-vi-do-xe-o-to-trong-pham-vi-05-met-tinh-tu-mep-duong-giao-nhau-bi-tuoc--585897-35686.html",
+        "publisher": "Thư Viện Pháp Luật",
+        "published_on": "2022-08-31",
+        "type": "legal_qa",
+        "title_excerpt": "Người điều khiển xe có hành vi đỗ xe ô tô trong…"
+      }
+    },
+    {
+      "id": "RW27",
+      "question": "Lái ô tô chạy vào làn dành cho dừng khẩn cấp trên cao tốc bị phạt bao nhiêu?",
+      "category": "Cao tốc",
+      "group": "retrieval",
+      "reference_case_ids": [
+        "OT14"
+      ],
+      "review_note": "Phân biệt chạy trong làn với dừng xe.",
+      "source": {
+        "url": "https://thuvienphapluat.vn/hoi-dap-phap-luat/dieu-khien-xe-o-to-chay-vao-lan-dung-khan-cap-cua-duong-cao-toc-bi-phat-bao-nhieu-tien-381574.html",
+        "publisher": "Thư Viện Pháp Luật",
+        "published_on": "2023-02-15",
+        "type": "legal_qa",
+        "title_excerpt": "Bị phạt bao nhiêu tiền nếu điều khiển xe ô tô chạy…"
+      }
+    },
+    {
+      "id": "RW28",
+      "question": "Người trên 18 tuổi lái xe máy đã đội nón bảo hiểm nhưng chở một bạn 15 tuổi không đội. Người lái phạm lỗi gì, mức phạt bao nhiêu?",
+      "category": "Mũ bảo hiểm",
+      "group": "retrieval",
+      "reference_case_ids": [
+        "GT-7-2-I"
+      ],
+      "review_note": "Chấm lỗi của người chở, không gán lỗi không đội mũ cho người lái.",
+      "source": {
+        "url": "https://thuvienphapluat.vn/hoi-dap-phap-luat/cho-theo-nguoi-15-tuoi-khong-doi-non-bao-hiem-bi-phat-the-nao-338061.html",
+        "publisher": "Thư Viện Pháp Luật",
+        "published_on": "2021-03-01",
+        "type": "legal_qa",
+        "title_excerpt": "Chở theo người 15 tuổi không đội nón bảo hiểm thì bị…"
+      }
+    },
+    {
+      "id": "RW29",
+      "question": "Tôi đang tranh luận về chuyện người ngồi sau không đội mũ bảo hiểm. Có đúng là chỉ người ngồi sau bị phạt không?",
+      "category": "Mũ bảo hiểm",
+      "group": "retrieval",
+      "reference_case_ids": [
+        "GT-7-2-I",
+        "GT-12-5-B"
+      ],
+      "review_note": "Cần làm rõ loại xe, tuổi, ngoại lệ và vai trò từng người.",
+      "source": {
+        "url": "https://thuvienphapluat.vn/phap-luat/nguoi-ngoi-sau-khong-doi-mu-bao-hiem-khi-tham-gia-giao-thong-thi-phat-nguoi-dieu-khien-hay-nguoi-ng-405256-120528.html",
+        "publisher": "Thư Viện Pháp Luật",
+        "published_on": "2023-10-25",
+        "type": "legal_qa",
+        "title_excerpt": "Người ngồi sau không đội mũ bảo hiểm khi tham gia giao…"
+      }
+    },
+    {
+      "id": "RW30",
+      "question": "Tôi mượn ô tô của anh trai về quê, bị lập biên bản vì đăng kiểm hết hạn 15 ngày. Tôi bị phạt bao nhiêu, anh tôi có bị phạt cùng không?",
+      "category": "Đăng kiểm",
+      "group": "retrieval",
+      "reference_case_ids": [
+        "GT-13-5-A"
+      ],
+      "review_note": "Chấm phần người lái không phải chủ xe. Chủ xe cần căn cứ riêng.",
+      "source": {
+        "url": "https://thuvienphapluat.vn/hoi-dap-phap-luat/dieu-khien-xe-o-to-co-giay-dang-kiem-bi-het-han-15-ngay-bi-phat-bao-nhieu-tien-380344.html",
+        "publisher": "Thư Viện Pháp Luật",
+        "published_on": "2023-01-17",
+        "type": "legal_qa",
+        "title_excerpt": "Bị phạt bao nhiêu tiền nếu điều khiển xe ô tô có…"
+      }
+    },
+    {
+      "id": "RW31",
+      "question": "Khoảng 8 giờ tối tôi đi xe máy từ công ty về, quên bật đèn nên bị CSGT phạt. Mức phạt cho lỗi này là bao nhiêu?",
+      "category": "Đèn chiếu sáng",
+      "group": "retrieval",
+      "reference_case_ids": [
+        "GT-7-1-G"
+      ],
+      "review_note": "Giữ giờ trong câu, không suy ra ngày.",
+      "source": {
+        "url": "https://thuvienphapluat.vn/hoi-dap-phap-luat/khong-bat-den-xe-vao-buoi-toi-bi-xu-phat-nhu-the-nao-26731.html",
+        "publisher": "Thư Viện Pháp Luật",
+        "published_on": "2017-07-25",
+        "type": "legal_qa",
+        "title_excerpt": "Không bật đèn xe vào buổi tối bị xử phạt như thế…"
+      }
+    },
+    {
+      "id": "RW32",
+      "question": "Tôi thấy xe tải gắn cả dải đèn LED chạy quanh xe, chói mắt người đi đường. Lắp như vậy có bị phạt không?",
+      "category": "Đèn lắp thêm",
+      "group": "retrieval",
+      "reference_case_ids": [
+        "GT-13-3-A"
+      ],
+      "review_note": "Cần xác minh đây có phải đèn lắp thêm trái quy định.",
+      "source": {
+        "url": "https://vnexpress.net/xe-tai-xe-khach-lap-dai-den-led-xung-quanh-co-bi-phat-4799226.html",
+        "publisher": "VnExpress",
+        "published_on": "2024-10-02",
+        "type": "reader_question",
+        "title_excerpt": "Xe tải, xe khách lắp dải đèn LED xung quanh có bị…"
+      }
+    },
+    {
+      "id": "RW33",
+      "question": "Tôi lái xe tuyến cố định, chủ xe vẫn giao ô tô đã quá hạn đăng kiểm cho tôi chạy. Nếu ra đường thì tôi hay chủ xe bị phạt?",
+      "category": "Đăng kiểm",
+      "group": "retrieval",
+      "reference_case_ids": [
+        "GT-13-5-A",
+        "GT-13-6-B"
+      ],
+      "review_note": "Chưa biết quá hạn bao lâu. Chỉ chấm truy xuất phần người lái.",
+      "source": {
+        "url": "https://dantri.com.vn/phap-luat/o-to-qua-han-dang-kiem-tai-xe-hay-chu-xe-se-bi-phat-20230306232415634.htm",
+        "publisher": "Dân trí",
+        "published_on": "2023-03-07",
+        "type": "reader_question",
+        "title_excerpt": "Ô tô quá hạn đăng kiểm, tài xế hay chủ xe sẽ…"
+      }
+    },
+    {
+      "id": "RW34",
+      "question": "Tài xế xe ôm công nghệ gắn điện thoại lên đầu xe máy để xem đường thì có bị phạt không?",
+      "category": "Điện thoại",
+      "group": "boundary",
+      "reference_case_ids": [],
+      "review_note": "Gắn trên giá không tự chứng minh có cầm điện thoại bằng tay.",
+      "source": {
+        "url": "https://plo.vn/video/tai-xe-xe-om-cong-nghe-gan-dien-thoai-len-dau-xe-de-xem-duong-co-bi-phat-post830119.html",
+        "publisher": "Pháp Luật TP.HCM",
+        "published_on": "2025-01-15",
+        "type": "reported_question",
+        "title_excerpt": "Tài xế 'xe ôm' công nghệ gắn điện thoại lên đầu xe…"
+      }
+    },
+    {
+      "id": "RW35",
+      "question": "Tôi lái xe công nghệ. Nếu khách tự mở cửa xe gây tai nạn thì ai phải nộp phạt và bồi thường cho nạn nhân?",
+      "category": "Mở cửa xe",
+      "group": "boundary",
+      "reference_case_ids": [],
+      "review_note": "Phân biệt hành vi của khách với tài xế, tách trách nhiệm bồi thường.",
+      "source": {
+        "url": "https://plo.vn/khach-hang-mo-cua-xe-gay-tai-nan-ai-phai-chiu-trach-nhiem-post828283.html",
+        "publisher": "Pháp Luật TP.HCM",
+        "published_on": "2025-01-05",
+        "type": "reader_question",
+        "title_excerpt": "Khách hàng mở cửa xe gây tai nạn: Ai phải chịu trách…"
+      }
+    },
+    {
+      "id": "RW36",
+      "question": "Ở chỗ chỉ cấm đỗ mà vẫn cho dừng, tài xế dừng xe rồi tắt máy, rời chỗ lái đi ra ngoài thì có bị phạt không?",
+      "category": "Dừng đỗ",
+      "group": "boundary",
+      "reference_case_ids": [],
+      "review_note": "Cần phân biệt dừng và đỗ, không tự gán loại xe.",
+      "source": {
+        "url": "https://plo.vn/dung-xe-tat-may-va-roi-vi-tri-lai-xe-co-bi-xu-phat-khong-post788775.html",
+        "publisher": "Pháp Luật TP.HCM",
+        "published_on": "2024-05-04",
+        "type": "reader_question",
+        "title_excerpt": "Khi dừng xe, tắt máy và rời vị trí lái xe có…"
+      }
+    },
+    {
+      "id": "RW37",
+      "question": "Đang chờ đèn đỏ thì xe cứu thương phía sau hú còi. Nếu chỉ có cách vượt đèn đỏ mới nhường được đường, tôi có bị phạt không?",
+      "category": "Xe ưu tiên",
+      "group": "boundary",
+      "reference_case_ids": [],
+      "review_note": "Xét tình huống nhường đường, không kết luận chỉ vì có cụm vượt đèn đỏ.",
+      "source": {
+        "url": "https://vnexpress.net/vuot-den-do-de-nhuong-duong-cho-xe-cuu-thuong-co-bi-phat-4614314.html",
+        "publisher": "VnExpress",
+        "published_on": "2023-06-06",
+        "type": "reader_question",
+        "title_excerpt": "Vượt đèn đỏ để nhường đường cho xe cứu thương, có bị…"
+      }
+    },
+    {
+      "id": "RW38",
+      "question": "Bạn tôi định mua Vespa cổ đời 1960–1975, nguyên bản đã không có gương và đèn xi-nhan. Đi xe này có bị phạt không?",
+      "category": "Trang bị xe",
+      "group": "boundary",
+      "reference_case_ids": [],
+      "review_note": "Xét thiết kế ban đầu và yêu cầu trang bị, không giả định đã tháo phụ tùng.",
+      "source": {
+        "url": "https://vnexpress.net/xe-vespa-co-khong-co-den-xi-nhan-co-bi-phat-4581196.html",
+        "publisher": "VnExpress",
+        "published_on": "2023-03-15",
+        "type": "reader_question",
+        "title_excerpt": "Xe Vespa cổ không có đèn xi-nhan có bị phạt?"
+      }
+    },
+    {
+      "id": "RW39",
+      "question": "Tôi đi xe máy qua vạch lúc đèn còn xanh nhưng bị kẹt giữa ngã tư, đèn chuyển vàng rồi đỏ. Như vậy có phạm luật không?",
+      "category": "Đèn tín hiệu",
+      "group": "boundary",
+      "reference_case_ids": [],
+      "review_note": "Phân biệt thời điểm qua vạch với lúc đèn chuyển màu.",
+      "source": {
+        "url": "https://dantri.com.vn/thoi-su/di-xe-may-qua-vach-son-den-chuyen-vang-va-do-co-bi-canh-sat-xu-phat-khong-20250107100030103.htm",
+        "publisher": "Dân trí",
+        "published_on": "2025-01-07",
+        "type": "reader_question",
+        "title_excerpt": "Đi xe máy qua vạch sơn, đèn chuyển vàng và đỏ có…"
+      }
+    },
+    {
+      "id": "RW40",
+      "question": "Tôi lái ô tô định rẽ phải khi đèn đỏ ở nơi được phép rẽ, nhưng xe máy trước mặt không đi nên phải dừng trên vạch mắt võng. Tôi có bị phạt nguội không, có thể giải thích với CSGT không?",
+      "category": "Vạch mắt võng",
+      "group": "boundary",
+      "reference_case_ids": [],
+      "review_note": "Giữ tình tiết bị chặn, không quy kết vượt đèn đỏ.",
+      "source": {
+        "url": "https://dantri.com.vn/o-to-xe-may/bi-xe-may-chan-phia-truoc-dung-o-to-tren-vach-mat-vong-co-bi-phat-khong-20240415102219117.htm",
+        "publisher": "Dân trí",
+        "published_on": "2024-04-15",
+        "type": "reader_question",
+        "title_excerpt": "Bị xe máy chặn phía trước, dừng ô tô trên vạch mắt…"
+      }
+    },
+    {
+      "id": "RW41",
+      "question": "Ô tô của tôi hết hạn đăng kiểm đã hai năm mà tôi vẫn sử dụng. Người lái bị phạt bao nhiêu?",
+      "category": "Đăng kiểm",
+      "group": "boundary",
+      "reference_case_ids": [],
+      "review_note": "Chủ xe đồng thời là người lái, khác điều kiện của hai ca đăng kiểm trong bảng.",
+      "source": {
+        "url": "https://thuvienphapluat.vn/hoi-dap-phap-luat/xe-het-han-dang-kiem-2-nam-lai-xe-bi-phat-bao-nhieu-311946.html",
+        "publisher": "Thư Viện Pháp Luật",
+        "published_on": "2023-03-22",
+        "type": "legal_qa",
+        "title_excerpt": "Xe hết hạn đăng kiểm 2 năm lái xe bị phạt bao…"
+      }
+    },
+    {
+      "id": "RW42",
+      "question": "Tôi bị rơi biển số trên cao tốc, có người nhắc nhưng tôi không dám lùi lại lấy. Gặp trường hợp này có được lùi ô tô không?",
+      "category": "Cao tốc",
+      "group": "boundary",
+      "reference_case_ids": [],
+      "review_note": "Không đồng nhất lùi với quay đầu, không khẳng định đã lùi.",
+      "source": {
+        "url": "https://thuvienphapluat.vn/phap-luat/nguoi-dieu-khien-xe-o-to-co-duoc-phep-lui-xe-tren-duong-cao-toc-hay-khong-doi-voi-hanh-vi-lui-xe-tr-735687-17985.html",
+        "publisher": "Thư Viện Pháp Luật",
+        "published_on": "2023-02-18",
+        "type": "legal_qa",
+        "title_excerpt": "Người điều khiển xe ô tô có được phép lùi xe trên…"
+      }
+    },
+    {
+      "id": "RW43",
+      "question": "Tôi đậu ô tô ngay trước nhà người khác rồi xảy ra tranh cãi. Chưa xin phép chủ nhà mà dừng, đậu ở đó có bị phạt không?",
+      "category": "Dừng đỗ",
+      "group": "boundary",
+      "reference_case_ids": [],
+      "review_note": "Không tự thêm biển cấm hay tình tiết cản trở giao thông.",
+      "source": {
+        "url": "https://thuvienphapluat.vn/phap-luat/ho-tro-phap-luat/dung-xe-dau-xe-o-to-truoc-nha-cua-nguoi-khac-ma-khong-xin-phep-chu-nha-co-bi-xu-phat-vi-pham-hanh-c-28886.html",
+        "publisher": "Thư Viện Pháp Luật",
+        "published_on": "2023-10-23",
+        "type": "legal_qa",
+        "title_excerpt": "Dừng xe, đậu xe ô tô trước nhà của người khác mà…"
+      }
+    },
+    {
+      "id": "RW44",
+      "question": "Đến khi đăng kiểm tôi mới biết xe dính phạt nguội, trước đó chưa nhận thông báo lần nào. Tôi có được miễn hay xóa lỗi không?",
+      "category": "Phạt nguội",
+      "group": "other",
+      "reference_case_ids": [],
+      "review_note": "Hỏi về thông báo và miễn trừ.",
+      "source": {
+        "url": "https://tuoitre.vn/nld/khong-nhan-duoc-thong-bao-phat-nguoi-co-duoc-xoa-loi-196250912215134845.htm",
+        "publisher": "Người Lao Động trên Tuổi Trẻ",
+        "published_on": "2025-09-13",
+        "type": "reader_question",
+        "title_excerpt": "Không nhận được thông báo phạt nguội, có được xóa lỗi?"
+      }
+    },
+    {
+      "id": "RW45",
+      "question": "Vi phạm xảy ra lúc Nghị định 100/2019/NĐ-CP còn hiệu lực nhưng sau khi nghị định bị bãi bỏ mới lập biên bản thì áp dụng văn bản nào?",
+      "category": "Hiệu lực văn bản",
+      "group": "other",
+      "reference_case_ids": [],
+      "review_note": "Hỏi về quy định chuyển tiếp, thiếu hành vi và ngày cụ thể.",
+      "source": {
+        "url": "https://tuoitre.vn/vi-pham-giao-thong-luc-nghi-dinh-100-co-hieu-luc-nay-nghi-dinh-bai-bo-co-bi-phat-khong-20260401145736945.htm",
+        "publisher": "Tuổi Trẻ",
+        "published_on": "2026-04-02",
+        "type": "reader_question",
+        "title_excerpt": "Vi phạm giao thông lúc Nghị định 100 có hiệu lực, nay…"
+      }
+    },
+    {
+      "id": "RW46",
+      "question": "Tôi lỡ vượt đèn đỏ vài giây ở ngã tư. Bao lâu sau mới tra được lỗi phạt nguội trên hệ thống?",
+      "category": "Phạt nguội",
+      "group": "other",
+      "reference_case_ids": [],
+      "review_note": "Hỏi thời điểm tra cứu, không hỏi tiền phạt.",
+      "source": {
+        "url": "https://thanhnien.vn/bi-csgt-phat-nguoi-bao-lau-thi-loi-hien-thi-tren-he-thong-tra-cuu-185250728210014581.htm",
+        "publisher": "Thanh Niên",
+        "published_on": "2025-07-29",
+        "type": "reported_question",
+        "title_excerpt": "Bị CSGT phạt nguội bao lâu thì lỗi hiển thị trên hệ…"
+      }
+    },
+    {
+      "id": "RW47",
+      "question": "Nếu CSGT tạm giữ xe mà tôi bỏ luôn xe, không nộp phạt thì sau này làm thủ tục hành chính có bị ảnh hưởng gì không?",
+      "category": "Xử lý phương tiện",
+      "group": "other",
+      "reference_case_ids": [],
+      "review_note": "Hỏi về hệ quả không chấp hành quyết định.",
+      "source": {
+        "url": "https://dantri.com.vn/ban-doc/nguoi-vi-pham-giao-thong-khong-nop-phat-bo-lai-xe-se-bi-xu-ly-the-nao-20240423210940734.htm",
+        "publisher": "Dân trí",
+        "published_on": "2024-04-24",
+        "type": "reader_question",
+        "title_excerpt": "Người vi phạm giao thông không nộp phạt, bỏ lại xe sẽ…"
+      }
+    },
+    {
+      "id": "RW48",
+      "question": "Tôi phải đi xe máy liên tục để làm việc. Theo Nghị định 168/2024/NĐ-CP, phạm những lỗi nào thì bị tước quyền sử dụng giấy phép lái xe?",
+      "category": "Giấy phép lái xe",
+      "group": "other",
+      "reference_case_ids": [],
+      "review_note": "Yêu cầu liệt kê toàn bộ lỗi theo hình thức bổ sung.",
+      "source": {
+        "url": "https://vnexpress.net/tu-1-1-2025-xe-may-mac-loi-nao-se-bi-tuoc-quyen-su-dung-bang-lai-4836434.html",
+        "publisher": "VnExpress",
+        "published_on": "2025-01-09",
+        "type": "reader_question",
+        "title_excerpt": "Từ 1/1/2025, xe máy mắc lỗi nào sẽ bị tước quyền sử…"
+      }
+    },
+    {
+      "id": "RW49",
+      "question": "Nhà tôi mới nuôi một chú chó, vợ tôi hay chở nó đi cùng trên xe máy. Chở như vậy có vi phạm không?",
+      "category": "Thú cưng",
+      "group": "other",
+      "reference_case_ids": [],
+      "review_note": "Chở thú cưng khác với đang lái xe dắt vật nuôi chạy theo.",
+      "source": {
+        "url": "https://baophapluat.vn/cho-thu-cung-bang-xe-may-tham-gia-giao-thong-co-vi-pham-post483283.html",
+        "publisher": "Pháp luật Việt Nam",
+        "published_on": "2023-08-03",
+        "type": "reader_question",
+        "title_excerpt": "Chở thú cưng bằng xe máy tham gia giao thông có vi…"
+      }
+    },
+    {
+      "id": "RW50",
+      "question": "Ô tô của tôi đang dính phạt nguội thì còn được đi đăng kiểm không?",
+      "category": "Đăng kiểm",
+      "group": "other",
+      "reference_case_ids": [],
+      "review_note": "Hỏi điều kiện tiếp nhận đăng kiểm, không phải lỗi đăng kiểm quá hạn.",
+      "source": {
+        "url": "https://thuvienphapluat.vn/hoi-dap-phap-luat/xe-o-to-dang-bi-phat-nguoi-co-duoc-dang-kiem-khong-138008001.html",
+        "publisher": "Thư Viện Pháp Luật",
+        "published_on": "2023-08-02",
+        "type": "legal_qa",
+        "title_excerpt": "Xe ô tô đang bị phạt nguội có được đăng kiểm không?"
+      }
+    }
+  ]
+}

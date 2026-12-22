@@ -1,0 +1,10 @@
+{
+  "predictions": "3cd63503266274fa38a0fa258b8e0cb6bd55a8ce3d21ca9ce2cd4f7e26192174",
+  "rubric": "4a65f4c7acc210ce66f7fac685974ae1b408c9b86e6aceccbd7a0fb1440c5404",
+  "grades": "f7fc388e23e38f56828f6193f7c0e2e25ef399e3d45f1b9bb2dd11cefc867fd2",
+  "scoring": "58096100e3e74e02fc63b801f56ae867f61771bd299968eefc2e66e31bd89c55",
+  "base_scoring": "7f5cd78c52de7772720f7e47dd91e6723144074a47be359e2a2c8643c34d57c0",
+  "review": "AI technical review",
+  "system": null,
+  "model": null
+}

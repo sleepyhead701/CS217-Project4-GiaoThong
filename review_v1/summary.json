@@ -1,0 +1,29 @@
+{
+  "baseline": "22b1fdae9521be57d800761d612937793bc04361",
+  "IT100": {
+    "answer": 78,
+    "version_gap": 2,
+    "excluded": 5,
+    "no_data": 10,
+    "clarify": 5
+  },
+  "proposed_edits": [
+    "IT010",
+    "IT012",
+    "IT014",
+    "IT015",
+    "IT018",
+    "IT043",
+    "IT060",
+    "IT065"
+  ],
+  "RW50": {
+    "retrieval": 33,
+    "boundary": 10,
+    "other": 7
+  },
+  "source_before_version": 30,
+  "current_codes": 74,
+  "source_segments": 179,
+  "normalized_distinct": 150
+}

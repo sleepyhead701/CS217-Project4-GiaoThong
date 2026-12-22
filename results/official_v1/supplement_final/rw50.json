@@ -1,0 +1,137 @@
+{
+  "primary": "16013b87383da065d950b912c615f12a2071b01fc5ac27cd782f6344e6bc01e2",
+  "configuration": {
+    "dataset": "rw50",
+    "release": "f0bcf90647918fb71780c0b47ffe3ab2a4926f6e2305d449bc0aef5d875aa494",
+    "provider": "Kaggle Model Proxy"
+  },
+  "records": [
+    {
+      "case_id": "RW09",
+      "system": "hybrid",
+      "model": "openai/gpt-5.4-nano-2026-03-17",
+      "state": "error",
+      "attempts": [
+        {
+          "started": "2026-12-22T16:04:55.001870+00:00",
+          "daily_before": 4.34329852,
+          "monthly_before": 4.343298520000005,
+          "style": "schema",
+          "http": 200,
+          "usage": {
+            "prompt_tokens": 20839,
+            "completion_tokens": 112,
+            "total_tokens": 20951
+          },
+          "finish": "stop",
+          "normalized": false,
+          "proposed_ids": [],
+          "error": "LLMError",
+          "reason": "LLM trả ngày chưa hợp lệ.",
+          "seconds": 2.125
+        },
+        {
+          "started": "2026-12-22T16:04:58.819104+00:00",
+          "daily_before": 4.343966,
+          "monthly_before": 4.343965999999995,
+          "style": "schema",
+          "http": 200,
+          "usage": {
+            "prompt_tokens": 21062,
+            "completion_tokens": 64,
+            "total_tokens": 21126
+          },
+          "finish": "stop",
+          "normalized": false,
+          "proposed_ids": [],
+          "error": "LLMError",
+          "reason": "Cần ngày tuyệt đối và đoạn câu hỏi khớp với ngày LLM trích xuất.",
+          "seconds": 1.75
+        },
+        {
+          "started": "2026-12-22T16:05:02.899734+00:00",
+          "daily_before": 4.34461808,
+          "monthly_before": 4.344618080000004,
+          "style": "schema",
+          "http": 200,
+          "usage": {
+            "prompt_tokens": 21074,
+            "completion_tokens": 55,
+            "total_tokens": 21129
+          },
+          "finish": "stop",
+          "normalized": false,
+          "proposed_ids": [],
+          "error": "LLMError",
+          "reason": "Cần ngày tuyệt đối và đoạn câu hỏi khớp với ngày LLM trích xuất.",
+          "seconds": 1.515
+        },
+        {
+          "started": "2026-12-22T16:05:06.124721+00:00",
+          "daily_before": 4.34526131,
+          "monthly_before": 4.345261309999998,
+          "style": "schema",
+          "http": 200,
+          "usage": {
+            "prompt_tokens": 21074,
+            "completion_tokens": 105,
+            "total_tokens": 21179
+          },
+          "finish": "stop",
+          "normalized": false,
+          "proposed_ids": [],
+          "error": "LLMError",
+          "reason": "Cần ngày tuyệt đối và đoạn câu hỏi khớp với ngày LLM trích xuất.",
+          "seconds": 2.281
+        }
+      ]
+    },
+    {
+      "case_id": "RW41",
+      "system": "hybrid",
+      "model": "openai/gpt-5.4-nano-2026-03-17",
+      "state": "completed",
+      "attempts": [
+        {
+          "started": "2026-12-22T16:05:10.299684+00:00",
+          "daily_before": 4.34596704,
+          "monthly_before": 4.345967040000005,
+          "style": "schema",
+          "http": 200,
+          "usage": {
+            "prompt_tokens": 20823,
+            "completion_tokens": 114,
+            "total_tokens": 20937
+          },
+          "finish": "stop",
+          "normalized": true,
+          "proposed_ids": [
+            "GT-13-6-B"
+          ],
+          "seconds": 4.36
+        }
+      ],
+      "prediction": {
+        "status": "clarify",
+        "penalty": null,
+        "missing": [
+          "event_date",
+          "dang_van_hanh",
+          "chu_phuong_tien"
+        ],
+        "citations": [],
+        "answer": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+        "case_ids": [
+          "GT-13-6-B"
+        ],
+        "trace": [
+          "Phân tích câu hỏi bằng openai/gpt-5.4-nano-2026-03-17, đối chiếu đoạn trích từ câu hỏi.",
+          "Đối sánh LSA cosine=0.876, phân tích ngữ nghĩa LLM → GT-13-6-B → dòng Excel 264.",
+          "Thiếu dữ kiện — Người được hỏi đang điều khiển xe tham gia giao thông?",
+          "Đạt — Đã quá hạn tem hoặc giấy kiểm định bao nhiêu tháng?",
+          "Thiếu dữ kiện — Người đang lái có đồng thời là chủ phương tiện không?"
+        ]
+      }
+    }
+  ]
+}

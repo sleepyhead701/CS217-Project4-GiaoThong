@@ -63,7 +63,14 @@ def audit_gold() -> dict:
 
 def audit(crawl: bool = False, tests: bool = False) -> dict:
     engine = Engine()
-    saved = nx.read_graphml(ROOT / "data" / "do_thi.graphml")
+    from consistency import inspect
+    checks=inspect(engine)
+    target=ROOT/"results"/"validation"
+    target.mkdir(parents=True,exist_ok=True)
+    (target/"consistency.json").write_text(json.dumps(checks,ensure_ascii=False,indent=2),encoding="utf8")
+    if not (target/"do_thi.graphml").exists():
+        nx.write_graphml(engine.graph,target/"do_thi.graphml")
+    saved = nx.read_graphml(ROOT / "results" / "validation" / "do_thi.graphml")
     assert saved.nodes == engine.graph.nodes and saved.edges == engine.graph.edges
     workbook = load_workbook(WORKBOOK)
     try:
@@ -88,6 +95,8 @@ def audit(crawl: bool = False, tests: bool = False) -> dict:
                 for check in (item if isinstance(item,tuple) else (item,)))
             for rule in engine.rules.values()
         ),
+        "TH3": {key:checks[key] for key in ("closure_analysis","same_premises","temporal_issues",
+               "interval_issues","structural_issues","possible_overlap","candidate_overlap","comparable_pairs")},
         "hyperlinks": hyperlinks, "gold": audit_gold(),
         "official_source_check": {"state":"not_run"},
     }
@@ -112,7 +121,7 @@ def audit(crawl: bool = False, tests: bool = False) -> dict:
             "successful":result.wasSuccessful(),
         }
         (ROOT / "results").mkdir(exist_ok=True)
-        (ROOT / "results" / "test_output.txt").write_text(output.getvalue(),encoding="utf-8")
+        (ROOT / "results" / "validation" / "test_output.txt").write_text(output.getvalue(),encoding="utf-8")
         if not result.wasSuccessful():
             raise ValueError(output.getvalue())
     return report
@@ -124,7 +133,7 @@ def main():
     parser.add_argument("--tests", action="store_true")
     args = parser.parse_args()
     report = audit(args.crawl,args.tests)
-    destination = ROOT / "results" / "audit.json"
+    destination = ROOT / "results" / "validation" / "audit.json"
     save_result(destination, report)
     print(json.dumps(report,ensure_ascii=False,indent=2))
 

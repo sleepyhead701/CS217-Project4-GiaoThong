@@ -10,10 +10,12 @@ from knowledge import (
     OWNER_RULES, SIGNAL_CASES, SNAPSHOT, SPEED_CASES, SPEED_CRASH_CASES, TRAFFIC_LAW_URL,
     VEHICLE_NAMES, WORKBOOK, build_graph, compile_rules, fold, read_workbook, version_checks, words,
 )
-from rules import ALCOHOL_CASES, ALCOHOL_REFUSAL_CASES, Check, FACTS, alcohol_checks
+from language_scope import DOUBT, scope
+from participants import ANIMAL, PASS_CODES, TOPICS, evidence, select_role
+from measures import expiry_months, normalize_units, speed_delta
+from rules import AGE_RULES, ALCOHOL_CASES, ALCOHOL_REFUSAL_CASES, Check, FACTS, alcohol_checks
 
 NUMBER = r"(\d+(?:[.,]\d+)?)"
-SPEED_UNIT = r"\s*(?:km\s*(?:/\s*h|/\s*gio|gio)|ki lo met (?:tren|moi) gio)"
 NEGATION = re.compile(r"\b(?:khong|chua|chang)(?: (?:he|co|vi pham|loi|phai)){0,3} $")
 DATE_TOKEN = r"(?:\d{4}-\d{1,2}-\d{1,2}|\d{1,2}(?:[/-]| thang )\d{1,2}(?:[/-]| nam )\d{4})"
 REPORT_EVENT = (
@@ -50,7 +52,33 @@ def spoken_integer(value: str) -> int | None:
 
 
 def normalize_query(query: str) -> str:
-    text = " ".join(fold(query).split())
+    text = normalize_units(" ".join(fold(query).split()))
+    text = re.sub(r"\b(?:nguoi dieu khien phuong tien|nguoi truc tiep cam lai)\b","nguoi lai",text)
+    text = re.sub(r"\b(?:nguoi ngoi phia sau|nguoi ngoi tren yen sau|nguoi ngoi sau lung)\b","nguoi ngoi sau",text)
+    text = re.sub(r"\b(?:ghe ben canh tai xe|ghe ben phai tai xe)\b","ghe phu",text)
+    text = re.sub(r"\b(?:non bh|mu bh|mbh)\b","mu bao hiem",text)
+    text = re.sub(r"\b(?:khong|ko) (?:he )?(?:cai|that|deo) (?:dai|day) an toan\b","khong cai day an toan",text)
+    text = re.sub(r"\b(?:khong|chua) (?:co )?(?:bat ky )?tai nan(?: giao thong)? (?:nao )?xay ra\b", "khong co tai nan", text)
+    text = re.sub(r"\b(?:khong|chua) (?:he )?(?:gay|lam) xay ra tai nan\b", "khong gay tai nan", text)
+    text = re.sub(r"\b(?:khong|ko) (?:gay |lam )?(?:ach tac|ket duong|un u) (?:giao thong)?", "khong gay un tac ",text)
+    text = re.sub(r"\b(?:khong|ko) (?:su dung|bat) (?:tin hieu |den )?(?:bao huong re|bao re|xi nhan)\b","khong bat xi nhan",text)
+    text = re.sub(r"\b(?:khong dung|khong su dung|khong bat) (?:den )?chieu gan\b","khong bat den cot",text)
+    text = re.sub(r"\b(?:di|chay) theo chieu nguoc lai (?:tren |cua )?duong mot chieu\b", "di nguoc chieu tren duong mot chieu",text)
+    text = re.sub(r"\b(?:ko|khong|chua) (?:he |co )?gay (?:ra |nen )?tai nan(?: giao thong)?\b", "khong gay tai nan", text)
+    text = re.sub(r"\b(?:khong|chua) (?:co )?(?:tai nan(?: giao thong)? nao|xay ra tai nan)\b", "khong co tai nan", text)
+    text = re.sub(r"\b(?:khong|ko) (?:he )?(?:bat|mo|su dung|dung) (?:den )?(?:chieu sang gan|den cot|den chieu gan)\b","khong bat den cot",text)
+    text = re.sub(r"\b(?:khi |luc )?(?:dang )?(?:di qua|chay qua|luu thong trong|chay trong) (?:duong )?ham\b","trong ham",text)
+    text = re.sub(r"\b(?:day dai an toan|day dai bao hiem)\b","day an toan",text)
+    text = re.sub(r"\b(?:dieu khien|lai) (?:chiec )?xe o to\b","lai o to",text)
+    text = re.sub(r"\b(?:khong|chua) (?:he )?(?:gay nen|gay ra|dan toi) (?:vu )?tai nan\b","khong gay tai nan",text)
+    text = re.sub(r"\b(?:khong|chua) (?:co )?(?:bat cu |bat ky )?(?:vu )?tai nan(?: giao thong)? nao\b","khong co tai nan",text)
+    text = re.sub(r"\b(?:vong dau|quay dau chiec xe)\b","quay dau",text)
+    text = re.sub(r"\b(?:tuyen |doan )?duong mot chieu\b","duong mot chieu",text)
+    text = re.sub(r"\b(?:bang lai xe|giay phep lai xe|bang lai)\b","gplx",text)
+    text = re.sub(r"\b(gplx|dang kiem) (?:da )?(?:qua han|het hieu luc|het han)\b", r"\1 het han", text)
+    text = re.sub(r"\b(?:ko|khongg|khg|k0)\b", "khong", text)
+    text = re.sub(r"\b(?:xi[- ]?nhan|xi nhang|xinhan|xinhanh)\b", "xi nhan", text)
+    text = re.sub(r"\b(?:den tin hieu (?:da )?chuyen (?:sang )?do)\b", "den da do", text)
     text = re.sub(r"\bxe hop\b", "o to", text)
     text = re.sub(r"\bcam lai(?: chiec)?\b", "lai", text)
 
@@ -149,7 +177,11 @@ def extract(query: str) -> dict:
     vehicles = {code for code, pattern in vehicle_patterns.items() if hits(pattern, text)}
     if hits(r"xe may(?! chuyen dung)", text) and not vehicles.intersection({"moto", "ganmay"}):
         vehicles.update({"moto", "ganmay"})
-    if not vehicles and hits(r"nguoi di bo|toi di bo", text):
+    if not vehicles and hits(ANIMAL, text):
+        vehicles.add("animal")
+    if not vehicles and hits(r"(?:de|tha) (?:bo|ngua|trau|vat nuoi) keo xe", text):
+        vehicles.add("animalcart")
+    if not vehicles and hits(r"nguoi di bo|toi di bo|toi dang di bo|di bo (?:tren|vao|len|qua) (?:duong )?cao toc", text):
         vehicles.add("ped")
     if not vehicles and hits(r"dan dat vat nuoi|dan vat nuoi|dat vat nuoi", text):
         vehicles.add("animal")
@@ -165,9 +197,14 @@ def extract(query: str) -> dict:
     facts["nguoi_dieu_khien_cho_di"] = hits(
         r"(csgt|canh sat giao thong|nguoi dieu khien giao thong) "
         r"(?:da )?(?:ra hieu lenh |ra hieu |huong dan |chi dan )?(?:cho|yeu cau) "
-        r"(?:toi |xe |toi dieu khien xe )?(?:di|tiep tuc di|re trai|re phai)",
+        r"(?:toi |xe |toi dieu khien xe )?(?:di|tiep tuc di|re trai|re phai|qua|di qua)(?! (?:huong khac|xe khac))",
         text,
     )
+    if hits(r"(?:csgt|canh sat giao thong|nguoi dieu khien giao thong) "
+            r"(?:da )?(?:ra hieu|ra hieu lenh|huong dan|chi dan|cho xe khac|cho huong khac)|"
+            r"(?:theo|tuan theo) (?:hieu lenh|chi dan) (?:cua )?(?:csgt|canh sat giao thong)", text):
+        if not facts["nguoi_dieu_khien_cho_di"]:
+            facts["nguoi_dieu_khien_cho_di"] = None
     if hits(r"den (phu|mui ten) (mau )?xanh|den xanh mui ten|bien phu cho (re|di)", text):
         facts["vi_pham_den"] = None
     facts["tuoi_chu_the"] = quantity(
@@ -179,7 +216,7 @@ def extract(query: str) -> dict:
         report_dates.update(dates(value) for value in pattern.findall(occurrence))
         occurrence = pattern.sub(" ", occurrence)
     if hits(r"ngay (?:truoc|sau)|khong ro ngay", words(occurrence)) or re.search(
-        rf"\b(?:truoc|sau|tu|den|toi) (?:ngay )?{DATE_TOKEN}\b", occurrence
+        rf"(?<!phia )\b(?:truoc|sau|tu|den|toi) (?:ngay )?{DATE_TOKEN}\b", occurrence
     ):
         event_date = None
     else:
@@ -188,24 +225,25 @@ def extract(query: str) -> dict:
                  vehicle_options=vehicles or set(VEHICLE_NAMES), event_date=event_date,
                  report_date=next(iter(report_dates)) if len(report_dates) == 1 else None)
 
-    excess = quantity(r"\b(?:(?:qua|vuot) (?:toc do (?:quy dinh )?|gioi han )|lo )" + NUMBER + SPEED_UNIT, raw)
-    speed = quantity(
-        r"(?<!cho )(?<!phep )\b(?:chay(?: (?:xe )?(?:o to|oto|xe hoi|xe tai|mo to|xe may|xe gan may))?"
-        r"|toc do xe|(?:kim )?dong ho chi) " + NUMBER + SPEED_UNIT, raw,
-    )
-    limit = quantity(
-        r"\b(?:gioi han(?: cho phep)?|toc do (?:quy dinh|toi da|cho phep)|chi cho (?:phep )?chay|bien cho phep) "
-        + NUMBER + SPEED_UNIT, raw,
-    )
-    if speed is not None and limit is not None:
-        computed = speed - limit
-        excess = computed if excess is None or excess == computed else None
-    facts["vuot_toc_do"] = excess
+    excess = speed_delta(raw)
+    # Negation scopes over the speed phrase, not an unrelated accident clause.
+    facts["toc_do_phu_dinh"] = bool(re.search(
+        r"\b(?:khong|chua|chang) (?:he |co |phai )*(?:chay |di )?"
+        r"(?:(?:vuot |qua )+(?:toc do|gioi han)|lo |chay [0-9])", text
+    ))
+    facts["vuot_toc_do"] = None if facts["toc_do_phu_dinh"] else excess
     alcohol_number = r"(?<![\d.,])(-?\d+(?:[.,]\d+)?)"
     facts["con_khi"] = quantity(alcohol_number + r"\s*mg\s*/\s*(?:1\s*)?(?:lit(?: khi tho)?|l)\b", raw)
     facts["con_mau"] = quantity(alcohol_number + r"\s*mg\s*/\s*100\s*(?:ml|mililit)\b", raw)
     facts["tuoi_tre"] = quantity(r"\b(?:tre(?: em)?|be|chau|con)(?: (?:nha )?toi)? " + NUMBER + r"\s*tuoi", raw)
-    facts["tuoi_lai"] = quantity(r"\b" + NUMBER + r"\s*tuoi\b", raw)
+    # Tuổi trẻ được chở không phải tuổi người lái.
+    driver_ages = [facts["tuoi_chu_the"],quantity(
+        r"\b(?:nguoi |em |chau |con toi )?(?:du )?" + NUMBER
+        + r"\s*tuoi (?:dang |da )?(?:lai|dieu khien|chay) (?:xe|o to|mo to)", raw)]
+    explicit = {a for a in driver_ages if a is not None}
+    facts["tuoi_lai"] = next(iter(explicit)) if len(explicit)==1 else None
+    if facts["tuoi_lai"] is None and not explicit and hits(r"tuoi (?:lai|chay|dieu khien)|du tuoi lai",text):
+        facts["tuoi_lai"] = quantity(r"\b" + NUMBER + r"\s*tuoi\b", raw)
     height_m = quantity(r"\b(?:cao|chieu cao) " + NUMBER + r"\s*(?:met|m)\b", raw)
     height_cm = quantity(r"\b(?:cao|chieu cao) " + NUMBER + r"\s*cm\b", raw)
     if height_cm is not None:
@@ -244,6 +282,26 @@ def extract(query: str) -> dict:
             if int(hour) < 24
         }
     facts["gio"] = next(iter(times)) if len(times) == 1 else None
+    # Không suy GPLX hết hạn từ ngày cấp hoặc một con số ngoài phạm vi.
+    facts["qua_han_thang"] = expiry_months(raw, r"gplx")
+    facts["qua_kiem_thang"] = expiry_months(raw, r"dang kiem|tem kiem dinh|giay kiem dinh|chung nhan kiem dinh")
+    if hits(r"cho (?:ba|3) (?:hanh khach|nguoi khong (?:ke|tinh) (?:nguoi lai|tai xe))", text):
+        facts["so_khach"] = Decimal(3)
+    role_facts = evidence(text)
+    if "chu_phuong_tien" in role_facts and facts.get("chu_phuong_tien") is not None:
+        if facts["chu_phuong_tien"] != role_facts["chu_phuong_tien"]:
+            role_facts["chu_phuong_tien"] = None
+    facts.update(role_facts)
+    facts.update(scope(raw))
+    # A matched pattern inside a hypothetical clause is not evidence.
+    for clause in re.split(r"[,.;!?](?!\d)|\bnhung\b", raw):
+        phrase = words(clause)
+        cue = DOUBT.search(phrase)
+        if cue:
+            tail = phrase[cue.end():].strip()
+            for key, fact in FACTS.items():
+                if facts.get(key) is not None and (hits(fact.yes, tail) or hits(fact.no, tail)):
+                    facts[key] = None
     return facts
 
 
@@ -264,7 +322,8 @@ def money(amount: int) -> str:
 
 
 class Engine:
-    def __init__(self, workbook: Path = WORKBOOK):
+    def __init__(self, workbook: Path = WORKBOOK, *, embedding=True):
+        self.embedding = embedding
         self.cases, self.urls, history = read_workbook(workbook)
         self.rules, self.facts = compile_rules(self.cases)
         self.graph = build_graph(self.cases, self.urls, history, self.rules, self.facts)
@@ -273,6 +332,14 @@ class Engine:
             for node, data in self.graph.nodes(data=True)
             if data["kind"] == "Cách diễn đạt"
         ]
+
+    def semantic_search(self, query, top_k=5):
+        from semantic_search import build_index
+        if not hasattr(self, "_search"):
+            corpus = tuple((k, f"{c.label} {c.label} {self.rules[k].terms} {c.condition}")
+                           for k, c in self.cases.items())
+            self._search = build_index(corpus)
+        return self._search(normalize_query(query), top_k)
 
     def candidates(self, query: str) -> dict[str, set[str]]:
         code = query.strip().upper()
@@ -292,11 +359,45 @@ class Engine:
                 continue
             for action in self.graph.successors(node):
                 result.setdefault(self.graph.nodes[action]["case_id"], set()).add(term)
+        # Dữ kiện định lượng cũng có thể xác định nhóm luật khi thiếu alias.
+        extracted = extract(query)
+        # The same event can give rise to different questions about different people.
+        for topic, keys in (("belt", ("dai_tai_xe", "dai_khach")),
+                            ("helmet", ("mu_nguoi_lai", "khach_mu")),
+                            ("umbrella", ("dung_o", "khach_o"))):
+            group = TOPICS[topic]
+            if result.keys() & group or any(extracted.get(x) is True for x in keys):
+                for code in group:
+                    result.setdefault(code, set()).add("hành vi và vai trò")
+        if (not result and extracted["tuoi_lai"] is not None
+                and extracted["dang_van_hanh"] is True and extracted["tuoi_lai"] < 18):
+            result={k:{"tuổi người điều khiển"} for k in AGE_RULES}
+        if extracted.get("an_uong") is True and extracted["di_via_he"] is None:
+            # "vỉa hè" alone is a location, not evidence of driving on it.
+            result.pop("OT15", None)
+        if not result and extracted["vuot_toc_do"] is not None:
+            result = {code: {"chênh lệch tốc độ từ số đo"} for code in SPEED_CASES}
+        driver_belt = hits(r"(?:lai|dieu khien) (?:xe )?(?:o to|xe hoi)|tai xe|nguoi lai", text)
+        if (driver_belt and hits(r"day dai|day an toan", text)
+                and not re.search(r"\b(?:hanh khach|nguoi ngoi|ghe phu|cho|ban toi|con toi)\b",text)
+                and not result and scope(normalize_query(query)).get("dai_tai_xe") is False):
+            result["OT01"] = {"vai trò người lái và dây an toàn"}
+        if self.embedding:
+            options = extracted["vehicle_options"] | {"general"}
+        if self.embedding and not any(options & self.vehicle_codes(k) for k in result):
+            ranked = [(k, score) for k, score in self.semantic_search(query, 12)
+                      if options.intersection(self.vehicle_codes(k))]
+            if ranked and ranked[0][1] >= 0.57:
+                result = {}
+            for k, score in ranked[:4]:
+                if score >= max(0.57, ranked[0][1] - 0.07):
+                    result[k] = {f"LSA cosine={score:.3f}"}
+        # Keep the full retrieval log. Responsibility is decided after clarification.
         return self.expand_candidates(result)
 
     def expand_candidates(self, result: dict[str, set[str]]) -> dict[str, set[str]]:
         result = {code: set(terms) for code, terms in result.items()}
-        for group in (SIGNAL_CASES.keys(), SPEED_CASES.keys() | SPEED_CRASH_CASES,
+        for group in (AGE_RULES, SIGNAL_CASES.keys(), SPEED_CASES.keys() | SPEED_CRASH_CASES,
                       ALCOHOL_CASES.keys(), ALCOHOL_REFUSAL_CASES):
             matched = result.keys() & group
             if matched:
@@ -384,8 +485,20 @@ class Engine:
             return Answer("no_data", "Không có dữ liệu về hành vi được hỏi trong bộ 300 trường hợp.")
 
         facts = extract(query)
+        uncertain_signal = facts["nguoi_dieu_khien_cho_di"] is None
         if interpreted is not None:
+            if DOUBT.search(words(normalize_query(query))):
+                interpreted = {k:v for k,v in interpreted.items() if facts.get(k) is not None}
+            role_values = evidence(words(normalize_query(query)))
+            extract_before = {k:facts[k] for k in role_values}
             facts.update(interpreted)
+            # Scope and conflicts resolved from local evidence take precedence over guesses.
+            facts.update(extract_before)
+            facts.update(scope(normalize_query(query)))
+        if facts["toc_do_phu_dinh"]:
+            facts["vuot_toc_do"] = None
+        if uncertain_signal:
+            facts["nguoi_dieu_khien_cho_di"] = None
         supplied = supplied or {}
         for key, value in supplied.items():
             if value is None:
@@ -401,7 +514,7 @@ class Engine:
                     number = Decimal(str(value).replace(",", "."))
                 except InvalidOperation:
                     continue
-                if number.is_finite() and (self.facts[key].unit not in {"xe", "người"} or number == int(number)):
+                if number.is_finite() and number >= 0 and (self.facts[key].unit not in {"xe", "người"} or number == int(number)):
                     facts[key] = number
 
         vehicle = facts["vehicle"]
@@ -413,6 +526,31 @@ class Engine:
         if not available:
             return Answer("no_data", "Không có dữ liệu cho hành vi với loại phương tiện đã nêu.", tuple(sorted(found)))
 
+        if (set(available) <= {"GT-6-12","GT-6-13","GT-6-14"} and vehicle=="oto"
+                and facts.get("lang_lach") is True and facts.get("tai_nan") is True
+                and facts.get("tai_pham") is True):
+            # A lookup by code or a single LLM candidate must not hide a second applicable rule.
+            available=("GT-6-13","GT-6-14")
+        if query.strip().upper() not in self.cases:
+            if (facts["hoi_khach"] is True
+                    and all(self.cases[k].subject == "Người điều khiển" for k in available)):
+                return Answer("no_data", "Những quy tắc tìm được áp dụng cho người điều khiển, "
+                              "chưa có căn cứ áp dụng cho hành khách.",available,
+                              trace=("Không chuyển trách nhiệm của người lái sang hành khách.",))
+            # An age adjacent to "lái xe" is contextual when the question
+            # mentions a separate offence. Do not substitute an age sanction.
+            if AGE_RULES.intersection(available) and set(available) - AGE_RULES:
+                if not hits(r"du tuoi|do tuoi|chua du tuoi|tuoi toi thieu",words(normalize_query(query))):
+                    available = tuple(k for k in available if k not in AGE_RULES)
+            narrowed = select_role(available, facts)
+            if facts["hoi_khach"] is False:
+                narrowed -= PASS_CODES
+            if not narrowed:
+                return Answer("no_data", "Không có quy tắc phù hợp với người được hỏi.", available)
+            available = tuple(sorted(narrowed))
+            if facts["hoi_khach"] is None and set(available) & PASS_CODES and set(available) - PASS_CODES:
+                return Answer("clarify", "Bạn hỏi cho người lái hay người được chở?", available,
+                              ("hoi_khach",),trace=("Cần phân biệt trách nhiệm của hai chủ thể.",))
         event_date = facts["event_date"]
         alcohol_family = ALCOHOL_CASES.keys() | ALCOHOL_REFUSAL_CASES
         if set(available) <= alcohol_family:
@@ -440,6 +578,10 @@ class Engine:
                                   matching or bands, tuple(needed),
                                   vehicle_options=tuple(code for code in VEHICLE_NAMES if code in choices & possible))
                 available = matching or bands
+        if all(code in SIGNAL_CASES for code in available) and facts["nguoi_dieu_khien_cho_di"] is None:
+            return Answer("clarify", "Cần xác nhận hướng áp dụng của hiệu lệnh.",
+                          available, ("nguoi_dieu_khien_cho_di",),
+                          trace=("Có hiệu lệnh nhưng chưa rõ xe đang hỏi được phép đi hay không.",))
         if all(code in SIGNAL_CASES for code in available) and facts["nguoi_dieu_khien_cho_di"]:
             if event_date is not None and date(2025, 1, 1) <= event_date <= SNAPSHOT:
                 ref = Evidence("Điểm a và điểm b khoản 2 Điều 11 Luật Trật tự, an toàn giao thông đường bộ",
@@ -475,6 +617,44 @@ class Engine:
                     choices = set().union(*(self.vehicle_codes(code) for code in available))
                     return Answer("clarify", "Cần bổ sung dữ kiện để chọn khung vượt tốc độ.", available, missing,
                                   vehicle_options=tuple(code for code in VEHICLE_NAMES if code in choices & possible))
+        # Các nhánh cùng hành vi phải được phân biệt bằng tiền đề, không bằng điểm truy xuất.
+        for family in (AGE_RULES, {"GT-6-12", "GT-6-13", "GT-6-14"}, {"XM11","GT-7-11-C"},
+                       {"GT-18-8-A","GT-18-9-A"}, {"XM02","GT-7-3-B"},
+                       {"GT-13-5-A","GT-13-6-B"}, {"GT-16-1-Đ","GT-16-2-B"}):
+            if len(available) < 2 or not set(available) <= family:
+                continue
+            viable = []
+            needed = set()
+            for code in available:
+                # Keep exceptions for the final exclusion branch, even if the owner is known.
+                states = [(c.key, compare(c, facts.get(c.key))) for c in self.rules[code].checks
+                          if not c.exception]
+                if not any(v is False for _, v in states):
+                    viable.append(code)
+                    needed.update(k for k, v in states if v is None)
+            if not viable:
+                return Answer("no_data", "Không có nhánh thỏa các tiền đề đã nêu.", available)
+            if len(viable) > 1:
+                if (set(viable)=={"GT-6-13","GT-6-14"} and not needed and vehicle=="oto"
+                        and event_date and all(self.rule_at(code,event_date) for code in viable)):
+                    nodes=[self.rule_at(code,event_date) for code in viable]
+                    refs=tuple(dict.fromkeys(ref for node in nodes for sanction in self.graph.successors(node)
+                        if self.graph.edges[node,sanction]["relation"]=="KẾT_LUẬN" for ref in self.citations(sanction)))
+                    return Answer("no_data","Không có dữ liệu xác định cách áp dụng đồng thời hai nhánh. "
+                                  "Cần thẩm định khoản 13, khoản 14 và điểm c khoản 15 Điều 6 NĐ168. "
+                                  "Hệ thống chưa kết luận chế tài.",tuple(viable), evidence=refs,
+                                  trace=("GT-6-13 — có tình tiết gây tai nạn.",
+                                         "GT-6-14 — có tình tiết tái phạm.",
+                                         "Chưa có quy tắc phối hợp hoặc ưu tiên. Không cộng hai chế tài."))
+                if not vehicle:
+                    needed.add("vehicle")
+                if not event_date:
+                    needed.add("event_date")
+                return Answer("clarify", "Cần phân biệt các khung còn phù hợp." if needed
+                              else "Nhiều quy tắc cùng thỏa. Cần kiểm tra riêng từng hành vi.",
+                              tuple(viable),tuple(sorted(needed)),trace=("Chưa có kết luận duy nhất.",),
+                              vehicle_options=tuple(sorted(possible)))
+            available = tuple(viable)
         if set(available) == CHILD_CASES:
             if event_date is None:
                 return Answer("clarify", "Cần ngày xảy ra để phân biệt hai phiên bản quy định về chở trẻ em.",
@@ -499,7 +679,12 @@ class Engine:
         case = self.cases[case_id]
         if "general" in self.vehicle_codes(case_id):
             vehicle = "general"
-        trace = [f"Đối sánh từ khóa {', '.join(sorted(found[case_id]))} → {case_id} → dòng Excel {case.row}."]
+        trace = [f"Đối sánh {', '.join(sorted(found[case_id]))} → {case_id} → dòng Excel {case.row}."]
+        if facts["hoi_khach"] is not None and case_id in PASS_CODES | {"OT01","OT02","XM01","XM10"}:
+            trace.append("Vai trò được hỏi — " + ("người được chở" if facts["hoi_khach"] else "người lái"))
+        for key, val in scope(normalize_query(query)).items():
+            if key not in supplied:
+                trace.append(f"Phạm vi phủ định / bất định — {key} = {val}")
         rule = self.rule_at(case_id, event_date) if event_date is not None else None
         if event_date is not None and rule is None:
             trace.append(f"Phiên bản chính trong bảng từ {case.starts:%d/%m/%Y} đến {SNAPSHOT:%d/%m/%Y}.")
@@ -547,5 +732,11 @@ class Engine:
             return Answer("clarify", "Cần bổ sung dữ kiện trước khi xác định chế tài.", available,
                           tuple(dict.fromkeys(missing)), trace=tuple(trace),
                           vehicle_options=tuple(code for code in VEHICLE_NAMES if code in possible))
+        if (all(term.startswith("LSA cosine=") for term in found[case_id])
+                and case_id not in candidate_ids and not supplied
+                and not any(isinstance(c, Check) and c.expected is True
+                            and facts.get(c.key) is True for c in self.rules[case_id].checks)):
+            return Answer("clarify", f"Bạn có đang hỏi về {case.label}? Hãy xác nhận bằng mã {case_id}.",
+                          available, trace=tuple(trace))
         return self._result(case_id, rule, event_date, vehicle, trace, facts["report_date"])
 

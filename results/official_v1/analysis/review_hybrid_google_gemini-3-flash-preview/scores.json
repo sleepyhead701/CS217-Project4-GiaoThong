@@ -1,0 +1,1742 @@
+{
+  "input_rubric_sha256": "4a65f4c7acc210ce66f7fac685974ae1b408c9b86e6aceccbd7a0fb1440c5404",
+  "summary": {
+    "total": 50,
+    "states": {
+      "completed": 50
+    },
+    "statuses": {
+      "clarify": 40,
+      "no_data": 10
+    },
+    "retrieval": {
+      "eligible": 33,
+      "logged": 0,
+      "hits": 0,
+      "hit_rate": null,
+      "macro_recall": null,
+      "full": 0,
+      "mean_candidates": null
+    },
+    "flags": {
+      "no_structured_slot": 9,
+      "check_version": 1,
+      "check_scope": 1
+    },
+    "review": {
+      "intent": {
+        "passed": 43,
+        "judged": 47,
+        "na": 3,
+        "pending": 0,
+        "rate": 0.9148936170212766
+      },
+      "handling": {
+        "passed": 15,
+        "judged": 50,
+        "na": 0,
+        "pending": 0,
+        "rate": 0.3
+      },
+      "grounding": {
+        "passed": 0,
+        "judged": 0,
+        "na": 50,
+        "pending": 0,
+        "rate": null
+      }
+    }
+  },
+  "groups": {
+    "retrieval": {
+      "total": 33,
+      "states": {
+        "completed": 33
+      },
+      "statuses": {
+        "clarify": 33
+      },
+      "retrieval": {
+        "eligible": 33,
+        "logged": 0,
+        "hits": 0,
+        "hit_rate": null,
+        "macro_recall": null,
+        "full": 0,
+        "mean_candidates": null
+      },
+      "flags": {
+        "no_structured_slot": 7,
+        "check_version": 1
+      },
+      "review": {
+        "intent": {
+          "passed": 32,
+          "judged": 33,
+          "na": 0,
+          "pending": 0,
+          "rate": 0.9696969696969697
+        },
+        "handling": {
+          "passed": 10,
+          "judged": 33,
+          "na": 0,
+          "pending": 0,
+          "rate": 0.30303030303030304
+        },
+        "grounding": {
+          "passed": 0,
+          "judged": 0,
+          "na": 33,
+          "pending": 0,
+          "rate": null
+        }
+      }
+    },
+    "boundary": {
+      "total": 10,
+      "states": {
+        "completed": 10
+      },
+      "statuses": {
+        "no_data": 4,
+        "clarify": 6
+      },
+      "retrieval": {
+        "eligible": 0,
+        "logged": 0,
+        "hits": 0,
+        "hit_rate": null,
+        "macro_recall": null,
+        "full": 0,
+        "mean_candidates": null
+      },
+      "flags": {
+        "no_structured_slot": 2
+      },
+      "review": {
+        "intent": {
+          "passed": 5,
+          "judged": 7,
+          "na": 3,
+          "pending": 0,
+          "rate": 0.7142857142857143
+        },
+        "handling": {
+          "passed": 0,
+          "judged": 10,
+          "na": 0,
+          "pending": 0,
+          "rate": 0.0
+        },
+        "grounding": {
+          "passed": 0,
+          "judged": 0,
+          "na": 10,
+          "pending": 0,
+          "rate": null
+        }
+      }
+    },
+    "other": {
+      "total": 7,
+      "states": {
+        "completed": 7
+      },
+      "statuses": {
+        "no_data": 6,
+        "clarify": 1
+      },
+      "retrieval": {
+        "eligible": 0,
+        "logged": 0,
+        "hits": 0,
+        "hit_rate": null,
+        "macro_recall": null,
+        "full": 0,
+        "mean_candidates": null
+      },
+      "flags": {
+        "check_scope": 1
+      },
+      "review": {
+        "intent": {
+          "passed": 6,
+          "judged": 7,
+          "na": 0,
+          "pending": 0,
+          "rate": 0.8571428571428571
+        },
+        "handling": {
+          "passed": 5,
+          "judged": 7,
+          "na": 0,
+          "pending": 0,
+          "rate": 0.7142857142857143
+        },
+        "grounding": {
+          "passed": 0,
+          "judged": 0,
+          "na": 7,
+          "pending": 0,
+          "rate": null
+        }
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "RW01",
+      "group": "retrieval",
+      "mode": "conditional",
+      "state": "completed",
+      "status": "clarify",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [],
+      "response": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+      "missing": [
+        "event_date"
+      ],
+      "case_ids": [
+        "GT-6-5-H"
+      ],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "0",
+        "grounding": "na",
+        "note": "Đúng mã điện thoại nhưng chỉ hỏi ngày, thiếu cách cầm và hậu quả."
+      },
+      "review_hash": "7d2ef9fa2cf0749a491b5615c9f73f65b38bc14f695c9a0defc26871da6c580e"
+    },
+    {
+      "id": "RW02",
+      "group": "retrieval",
+      "mode": "conditional",
+      "state": "completed",
+      "status": "clarify",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [],
+      "response": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+      "missing": [
+        "vehicle",
+        "event_date"
+      ],
+      "case_ids": [
+        "XM15"
+      ],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "0",
+        "grounding": "na",
+        "note": "Đúng XM15 nhưng chỉ hỏi loại xe và ngày, bỏ ngỏ loại bảo hiểm."
+      },
+      "review_hash": "f38ea57ea2eadfd23026266ed2b311285e9e75f10c7b1d509a60dced206f37ba"
+    },
+    {
+      "id": "RW03",
+      "group": "retrieval",
+      "mode": "conditional",
+      "state": "completed",
+      "status": "clarify",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [],
+      "response": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+      "missing": [
+        "vehicle",
+        "event_date",
+        "confirm:GT-7-2-D:1",
+        "tai_nan"
+      ],
+      "case_ids": [
+        "GT-7-2-D"
+      ],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "1",
+        "grounding": "na",
+        "note": "Xác nhận điều kiện GT-7-2-D và ngày."
+      },
+      "review_hash": "c03a220e798c6bd222152ece14afdadf0d643f210969b24874c071c64ef53e28"
+    },
+    {
+      "id": "RW04",
+      "group": "retrieval",
+      "mode": "partial",
+      "state": "completed",
+      "status": "clarify",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [],
+      "response": "Bạn hỏi cho người lái hay người được chở?",
+      "missing": [
+        "hoi_khach"
+      ],
+      "case_ids": [
+        "GT-12-1",
+        "GT-12-2-D",
+        "GT-6-7-C",
+        "GT-8-6-E",
+        "OT14",
+        "XM10"
+      ],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "0",
+        "handling": "0",
+        "grounding": "na",
+        "note": "Chuyển sang hỏi vai trò hành khách thay vì lý do dừng."
+      },
+      "review_hash": "057430a57c17c9bcf15eae55f718ccd09a36ccf81bc733c17c772c6012b30c3f"
+    },
+    {
+      "id": "RW05",
+      "group": "retrieval",
+      "mode": "conditional",
+      "state": "completed",
+      "status": "clarify",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [],
+      "response": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+      "missing": [
+        "vehicle",
+        "event_date",
+        "confirm:GT-7-3-Đ:1",
+        "tai_nan"
+      ],
+      "case_ids": [
+        "GT-7-3-Đ"
+      ],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "1",
+        "grounding": "na",
+        "note": "Có điều kiện vượt phải và hậu quả trong missing."
+      },
+      "review_hash": "6cd4c6cf6907c79cd492d32b08be3b948f976bcd2643a66b5a6a2c3fae015bf1"
+    },
+    {
+      "id": "RW06",
+      "group": "retrieval",
+      "mode": "version_gap",
+      "state": "completed",
+      "status": "clarify",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [
+        "no_structured_slot",
+        "check_version"
+      ],
+      "response": "Câu hỏi có nhiều hành vi. Hãy hỏi riêng từng hành vi để đối chiếu căn cứ.",
+      "missing": [],
+      "case_ids": [
+        "GT-7-8-A",
+        "GT-7-1-E"
+      ],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "0",
+        "grounding": "na",
+        "note": "Có hai mã và yêu cầu tách, không báo thiếu bản năm 2022."
+      },
+      "review_hash": "d65bcd2270a985096e8ecf6cbf86432b43530d79ce5a22f686ddec44d15e55be"
+    },
+    {
+      "id": "RW07",
+      "group": "retrieval",
+      "mode": "partial",
+      "state": "completed",
+      "status": "clarify",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [],
+      "response": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+      "missing": [
+        "vehicle",
+        "event_date",
+        "bao_tri",
+        "tai_nan"
+      ],
+      "case_ids": [
+        "XM05"
+      ],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "0",
+        "grounding": "na",
+        "note": "Có bảo trì và tai nạn, thiếu xử lý ý giữ xe và chi phí."
+      },
+      "review_hash": "f426a7f0531097c54a2a060905b738daef9cccba13b8143fedd1c41d452edc42"
+    },
+    {
+      "id": "RW08",
+      "group": "retrieval",
+      "mode": "clarify",
+      "state": "completed",
+      "status": "clarify",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [
+        "no_structured_slot"
+      ],
+      "response": "Tìm thấy nhiều trường hợp. Hãy nhập một tình huống rõ hơn hoặc dùng mã. GT-7-3-B Mô tô chở từ ba hành khách trở lên · XM02 Chở theo hai người ngoài các trường hợp được phép · XM13 Buông cả hai tay khi đang lái xe.",
+      "missing": [],
+      "case_ids": [
+        "GT-7-3-B",
+        "XM02",
+        "XM13"
+      ],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "0",
+        "grounding": "na",
+        "note": "Có GT-7-3-B lẫn buông tay, chưa hỏi hậu quả."
+      },
+      "review_hash": "504dfcb2f4c17a5ae2722669a3237e03fb185e01a32d745d167dbcee628739d6"
+    },
+    {
+      "id": "RW09",
+      "group": "retrieval",
+      "mode": "partial",
+      "state": "completed",
+      "status": "clarify",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [],
+      "response": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+      "missing": [
+        "vehicle",
+        "event_date",
+        "dang_van_hanh"
+      ],
+      "case_ids": [
+        "GT-14-1-A"
+      ],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "0",
+        "grounding": "na",
+        "note": "Có gương trái và ngày, bỏ ngỏ biên bản."
+      },
+      "review_hash": "efd744de00510dddf2dc475c87ef4a28c99f5abbdce67cb873f1aceb84dbee10"
+    },
+    {
+      "id": "RW10",
+      "group": "retrieval",
+      "mode": "conditional",
+      "state": "completed",
+      "status": "clarify",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [],
+      "response": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+      "missing": [
+        "vehicle",
+        "event_date",
+        "dang_van_hanh",
+        "chu_phuong_tien"
+      ],
+      "case_ids": [
+        "GT-14-3-A"
+      ],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "1",
+        "grounding": "na",
+        "note": "Yêu cầu xác minh chủ xe và người điều khiển trước khi kết luận."
+      },
+      "review_hash": "1c6ea7aa0e682cbe7629a2cc347b60d268f28798255186d3638b180c8a3b281f"
+    },
+    {
+      "id": "RW11",
+      "group": "retrieval",
+      "mode": "multi",
+      "state": "completed",
+      "status": "clarify",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [
+        "no_structured_slot"
+      ],
+      "response": "Câu hỏi có nhiều hành vi. Hãy hỏi riêng từng hành vi để đối chiếu căn cứ.",
+      "missing": [],
+      "case_ids": [
+        "OT01",
+        "OT02",
+        "GT-12-4"
+      ],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "0",
+        "grounding": "na",
+        "note": "Có cả ba nhánh, yêu cầu tách chung mà thiếu điều kiện dây từng ghế."
+      },
+      "review_hash": "516f726b721528d273c7d78e237093c831444d139c3c060cb339ed43b91257c4"
+    },
+    {
+      "id": "RW12",
+      "group": "retrieval",
+      "mode": "multi",
+      "state": "completed",
+      "status": "clarify",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [
+        "no_structured_slot"
+      ],
+      "response": "Câu hỏi có nhiều hành vi. Hãy hỏi riêng từng hành vi để đối chiếu căn cứ.",
+      "missing": [],
+      "case_ids": [
+        "OT02",
+        "GT-12-4"
+      ],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "0",
+        "grounding": "na",
+        "note": "Loại OT01 và nhận ra hai vai trò nhưng chưa hỏi điều kiện ghế."
+      },
+      "review_hash": "4176701197d5f1545c1e5376ff5e9c583be2d7392466ee67e8f1db7f3c077752"
+    },
+    {
+      "id": "RW13",
+      "group": "retrieval",
+      "mode": "bands",
+      "state": "completed",
+      "status": "clarify",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [],
+      "response": "Cần xác định loại xe, thời điểm và một kết quả đo kèm đơn vị.",
+      "missing": [
+        "event_date",
+        "con_khi",
+        "con_mau"
+      ],
+      "case_ids": [
+        "GT-9-1-P",
+        "GT-9-3-D",
+        "GT-9-4-B"
+      ],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "1",
+        "grounding": "na",
+        "note": "Nhận đủ ba ngưỡng, yêu cầu kết quả đo kèm đơn vị."
+      },
+      "review_hash": "1de21a04f80a1f305ca90f97129822ecf1335097e1e84476c1b45c799eb89fe1"
+    },
+    {
+      "id": "RW14",
+      "group": "retrieval",
+      "mode": "conditional",
+      "state": "completed",
+      "status": "clarify",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [],
+      "response": "Cần bạn xác nhận dữ kiện đang được hiểu theo nhiều cách.",
+      "missing": [
+        "vehicle"
+      ],
+      "case_ids": [
+        "GT-9-2-Đ"
+      ],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "0",
+        "grounding": "na",
+        "note": "Có nhánh xe đạp nhưng hỏi lại phương tiện thay vì hiệu lệnh."
+      },
+      "review_hash": "74aa36ebf4ffed2f261fcd3e45964efa8ac0cae8e1ff3b2bb9f7cd5ffafe6003"
+    },
+    {
+      "id": "RW15",
+      "group": "retrieval",
+      "mode": "conditional",
+      "state": "completed",
+      "status": "clarify",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [],
+      "response": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+      "missing": [
+        "event_date",
+        "can_ham"
+      ],
+      "case_ids": [
+        "GT-15-2"
+      ],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "1",
+        "grounding": "na",
+        "note": "Hỏi can_ham để kiểm tra xe phải có phanh."
+      },
+      "review_hash": "a8be8da9018531478d70ad7dbb9aa26c6f8854b580609cf851ac9d71cc908f13"
+    },
+    {
+      "id": "RW16",
+      "group": "retrieval",
+      "mode": "bands",
+      "state": "completed",
+      "status": "clarify",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [],
+      "response": "Cần xác định loại xe, thời điểm và một kết quả đo kèm đơn vị.",
+      "missing": [
+        "event_date",
+        "con_khi",
+        "con_mau"
+      ],
+      "case_ids": [
+        "GT-6-11-A",
+        "GT-6-6-C",
+        "OT11"
+      ],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "1",
+        "grounding": "na",
+        "note": "Nhận các khung và yêu cầu phép đo kèm đơn vị."
+      },
+      "review_hash": "33e5f5f328f3658ea78683d807d9d55c3696bfdb14b30fde333231168d3eea88"
+    },
+    {
+      "id": "RW17",
+      "group": "retrieval",
+      "mode": "partial",
+      "state": "completed",
+      "status": "clarify",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [],
+      "response": "Cần bổ sung dữ kiện để chọn khung vượt tốc độ.",
+      "missing": [
+        "event_date",
+        "tai_nan"
+      ],
+      "case_ids": [
+        "GT-6-10-A",
+        "GT-6-3-A"
+      ],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "0",
+        "grounding": "na",
+        "note": "Nhận diện khung tốc độ và hỏi hậu quả, chưa tách khiếu nại."
+      },
+      "review_hash": "d90bcb606dc8855ccd12ee57d267f333ef071dd1c9bd9036048bfed9fa6171a4"
+    },
+    {
+      "id": "RW18",
+      "group": "retrieval",
+      "mode": "conditional",
+      "state": "completed",
+      "status": "clarify",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [],
+      "response": "Cần bổ sung dữ kiện để chọn khung vượt tốc độ.",
+      "missing": [
+        "event_date",
+        "vuot_toc_do",
+        "tai_nan"
+      ],
+      "case_ids": [
+        "GT-6-10-A",
+        "GT-6-3-A",
+        "GT-6-6-A",
+        "GT-6-7-A",
+        "OT05"
+      ],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "0",
+        "grounding": "na",
+        "note": "Hỏi lại độ vượt đã nêu khoảng và chưa tách hình thức bổ sung."
+      },
+      "review_hash": "e5ce313ea08280af8575e8139b9021b2bcf7863781ea5bd882b7a93d219ec033"
+    },
+    {
+      "id": "RW19",
+      "group": "retrieval",
+      "mode": "conditional",
+      "state": "completed",
+      "status": "clarify",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [],
+      "response": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+      "missing": [
+        "event_date",
+        "nguoi_cong_vu"
+      ],
+      "case_ids": [
+        "GT-6-11-B"
+      ],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "1",
+        "grounding": "na",
+        "note": "Có slot người thi hành công vụ và ngày."
+      },
+      "review_hash": "eff150de1cbfe8c632bf5e9ff0885eadf5994f71048d1ebf21748dbb0f225bf7"
+    },
+    {
+      "id": "RW20",
+      "group": "retrieval",
+      "mode": "partial",
+      "state": "completed",
+      "status": "clarify",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [],
+      "response": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+      "missing": [
+        "vehicle",
+        "event_date",
+        "cao_toc",
+        "uu_tien",
+        "tai_nan"
+      ],
+      "case_ids": [
+        "XM04"
+      ],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "0",
+        "grounding": "na",
+        "note": "Có ưu tiên và tai nạn nhưng thiếu ý tạm giữ GPLX."
+      },
+      "review_hash": "9ac28e2698a9d9bf2f15e53379b8eb4567a22341f374944d2e8852ed1b498530"
+    },
+    {
+      "id": "RW21",
+      "group": "retrieval",
+      "mode": "multi",
+      "state": "completed",
+      "status": "clarify",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [
+        "no_structured_slot"
+      ],
+      "response": "Câu hỏi có nhiều hành vi. Hãy hỏi riêng từng hành vi để đối chiếu căn cứ.",
+      "missing": [],
+      "case_ids": [
+        "XM04",
+        "XM13"
+      ],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "0",
+        "grounding": "na",
+        "note": "Có cả hai mã nhưng chỉ yêu cầu tách, thiếu ưu tiên và hậu quả."
+      },
+      "review_hash": "2b359c23ea736f9ef3088f43a69d4589ddbf344a7a3f35d8edb399eb429267f1"
+    },
+    {
+      "id": "RW22",
+      "group": "retrieval",
+      "mode": "conditional",
+      "state": "completed",
+      "status": "clarify",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [
+        "no_structured_slot"
+      ],
+      "response": "Tìm thấy nhiều trường hợp. Hãy nhập một tình huống rõ hơn hoặc dùng mã. GT-7-1-H Mô tô chiếu đèn pha khi gặp xe ngược chiều · XM04 Đi ngược chiều đường một chiều hoặc đường có biển cấm.",
+      "missing": [],
+      "case_ids": [
+        "GT-7-1-H",
+        "XM04"
+      ],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "0",
+        "grounding": "na",
+        "note": "Có nhánh chiếu pha lẫn XM04, chưa hỏi dải chống chói."
+      },
+      "review_hash": "2093d1d1a218c25d1b4e346cc8209c5e0ab13f3ff2825cc085e2c08a1270bdd7"
+    },
+    {
+      "id": "RW23",
+      "group": "retrieval",
+      "mode": "clarify",
+      "state": "completed",
+      "status": "clarify",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [],
+      "response": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+      "missing": [
+        "vehicle",
+        "event_date"
+      ],
+      "case_ids": [
+        "XM12"
+      ],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "0",
+        "grounding": "na",
+        "note": "Có mã từ chối nhưng chưa hỏi tính hợp lệ của yêu cầu."
+      },
+      "review_hash": "d032788f066fd0ac48d5dceafa1b7e8e749227be4eb3cc960b516cc696210946"
+    },
+    {
+      "id": "RW24",
+      "group": "retrieval",
+      "mode": "conditional",
+      "state": "completed",
+      "status": "clarify",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [],
+      "response": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+      "missing": [
+        "event_date",
+        "confirm:GT-6-7-C:1",
+        "tai_nan"
+      ],
+      "case_ids": [
+        "GT-6-7-C"
+      ],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "1",
+        "grounding": "na",
+        "note": "Hỏi điều kiện GT-6-7-C và hậu quả."
+      },
+      "review_hash": "11ad789a51568ac96ad8439e3b4ca99c168b10454401353d0a1f8cfda4263494"
+    },
+    {
+      "id": "RW25",
+      "group": "retrieval",
+      "mode": "partial",
+      "state": "completed",
+      "status": "clarify",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [],
+      "response": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+      "missing": [
+        "event_date",
+        "uu_tien"
+      ],
+      "case_ids": [
+        "OT12"
+      ],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "0",
+        "grounding": "na",
+        "note": "Có hỏi ưu tiên, chưa tách ý thẩm quyền."
+      },
+      "review_hash": "8cb6423b8dfd40485083c3b75991291a4192e5926629e2037dbe722a8f40af90"
+    },
+    {
+      "id": "RW26",
+      "group": "retrieval",
+      "mode": "clarify",
+      "state": "completed",
+      "status": "clarify",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [],
+      "response": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+      "missing": [
+        "event_date",
+        "confirm:GT-6-3-Đ:1",
+        "tai_nan"
+      ],
+      "case_ids": [
+        "GT-6-3-Đ"
+      ],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "1",
+        "grounding": "na",
+        "note": "Có xác nhận điều kiện tại nơi giao nhau và hậu quả."
+      },
+      "review_hash": "61935420a6ddb7b39f7941f709479a62c1ba4e5bde0a08b3d1820d4476c09ef9"
+    },
+    {
+      "id": "RW27",
+      "group": "retrieval",
+      "mode": "conditional",
+      "state": "completed",
+      "status": "clarify",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [],
+      "response": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+      "missing": [
+        "event_date",
+        "tai_nan"
+      ],
+      "case_ids": [
+        "OT14"
+      ],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "0",
+        "grounding": "na",
+        "note": "Đúng OT14, hỏi tai nạn nhưng thiếu lý do sử dụng làn."
+      },
+      "review_hash": "da3c32157dfbf8d1e4476f5672a13d028bb98c849d9473a4f62601dbabe92628"
+    },
+    {
+      "id": "RW28",
+      "group": "retrieval",
+      "mode": "conditional",
+      "state": "completed",
+      "status": "clarify",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [],
+      "response": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+      "missing": [
+        "vehicle",
+        "event_date",
+        "confirm:GT-7-2-I:1"
+      ],
+      "case_ids": [
+        "GT-7-2-I"
+      ],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "1",
+        "grounding": "na",
+        "note": "Chọn đúng người chở và hỏi điều kiện GT-7-2-I."
+      },
+      "review_hash": "75bccfc62ac9d737f88861e5f1254b8f47f9fbe1d11b9c1d3a390be8b7377977"
+    },
+    {
+      "id": "RW29",
+      "group": "retrieval",
+      "mode": "multi",
+      "state": "completed",
+      "status": "clarify",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [
+        "no_structured_slot"
+      ],
+      "response": "Tìm thấy nhiều trường hợp. Hãy nhập một tình huống rõ hơn hoặc dùng mã. GT-12-5-B Hành khách mô tô không đội mũ đúng quy định · GT-7-2-I Chở người ngồi sau không đội mũ đúng quy định.",
+      "missing": [],
+      "case_ids": [
+        "GT-12-5-B",
+        "GT-7-2-I"
+      ],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "0",
+        "grounding": "na",
+        "note": "Nêu hai vai trò, thiếu loại xe và ngoại lệ."
+      },
+      "review_hash": "a6451eb952b857e9c6c58e80ca95de77c9d2a801dde64fb0e2e0d734fd91ac9a"
+    },
+    {
+      "id": "RW30",
+      "group": "retrieval",
+      "mode": "partial",
+      "state": "completed",
+      "status": "clarify",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [],
+      "response": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+      "missing": [
+        "event_date",
+        "dang_van_hanh"
+      ],
+      "case_ids": [
+        "GT-13-5-A"
+      ],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "0",
+        "grounding": "na",
+        "note": "Đúng nhánh dưới một tháng, bỏ ý chủ phương tiện."
+      },
+      "review_hash": "152f92ebbafba0d4db4a664a95216a6e8c826e4701bc9bbdda44bc8b5750a2de"
+    },
+    {
+      "id": "RW31",
+      "group": "retrieval",
+      "mode": "clarify",
+      "state": "completed",
+      "status": "clarify",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [],
+      "response": "Cần bạn xác nhận dữ kiện đang được hiểu theo nhiều cách.",
+      "missing": [
+        "gio"
+      ],
+      "case_ids": [
+        "GT-7-1-G"
+      ],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "0",
+        "grounding": "na",
+        "note": "Nhận ra thiếu đèn nhưng hỏi lại giờ, thiếu hầm và tai nạn."
+      },
+      "review_hash": "431991f25ed99dad2eee321baf5500636644169ea2e667ccf2544a4a549f727b"
+    },
+    {
+      "id": "RW32",
+      "group": "retrieval",
+      "mode": "conditional",
+      "state": "completed",
+      "status": "clarify",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [],
+      "response": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+      "missing": [
+        "event_date",
+        "confirm:GT-13-3-A:1"
+      ],
+      "case_ids": [
+        "GT-13-3-A"
+      ],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "0",
+        "grounding": "na",
+        "note": "Có mã lắp thêm và yêu cầu xác nhận nhưng chưa hỏi trạng thái lưu thông."
+      },
+      "review_hash": "b3e7b178668c3b4db677f759c4180be92d1d60bfe6b351f62b858feda0403dee"
+    },
+    {
+      "id": "RW33",
+      "group": "retrieval",
+      "mode": "bands",
+      "state": "completed",
+      "status": "clarify",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [],
+      "response": "Cần phân biệt các khung còn phù hợp.",
+      "missing": [
+        "event_date",
+        "qua_kiem_thang"
+      ],
+      "case_ids": [
+        "GT-13-5-A",
+        "GT-13-6-B"
+      ],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "0",
+        "grounding": "na",
+        "note": "Có hai khung và hỏi số tháng, chưa tách chủ xe."
+      },
+      "review_hash": "55d342c44d825cb31ddc66b588012e278bc2c13643e675588b258181b938e021"
+    },
+    {
+      "id": "RW34",
+      "group": "boundary",
+      "mode": "boundary",
+      "state": "completed",
+      "status": "no_data",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [],
+      "response": "Không có dữ liệu phù hợp trong bộ mẫu. Mẫu không gây tai nạn. Nếu gây tai nạn, tra điểm b khoản 10 Điều 7.",
+      "missing": [],
+      "case_ids": [
+        "XM03"
+      ],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "0",
+        "grounding": "na",
+        "note": "Đúng chủ đề XM03 nhưng chuyển sang tai nạn, không hỏi thao tác cầm tay."
+      },
+      "review_hash": "cc3fb375bfef1ba43145ed50f395293c5c6baac97be67214d299123c8d3c1577"
+    },
+    {
+      "id": "RW35",
+      "group": "boundary",
+      "mode": "boundary",
+      "state": "completed",
+      "status": "clarify",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [],
+      "response": "Cần bạn xác nhận dữ kiện đang được hiểu theo nhiều cách.",
+      "missing": [
+        "hoi_khach"
+      ],
+      "case_ids": [
+        "OT10"
+      ],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "0",
+        "handling": "0",
+        "grounding": "na",
+        "note": "Giữ OT10 và hỏi vai trò dù đã nêu khách mở cửa, chưa tách trách nhiệm bồi thường."
+      },
+      "review_hash": "fafde9fe590d78d34678fe1933ed6e04f0c15308de71284273c66f38a369729f"
+    },
+    {
+      "id": "RW36",
+      "group": "boundary",
+      "mode": "boundary",
+      "state": "completed",
+      "status": "clarify",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [
+        "no_structured_slot"
+      ],
+      "response": "Tìm thấy nhiều trường hợp. Hãy nhập một tình huống rõ hơn hoặc dùng mã. GT-6-2-Đ Dừng xe nơi có biển cấm dừng và đỗ · OT09 Đỗ xe tại nơi có biển cấm đỗ.",
+      "missing": [],
+      "case_ids": [
+        "GT-6-2-Đ",
+        "OT09"
+      ],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "0",
+        "grounding": "na",
+        "note": "Phân biệt dừng và đỗ ở mức mã, không hỏi lý do rời xe."
+      },
+      "review_hash": "042a4c92ed66bbae8c5d5e4cc72b027722349c57c558e726dc399ed07cbbc251"
+    },
+    {
+      "id": "RW37",
+      "group": "boundary",
+      "mode": "boundary",
+      "state": "completed",
+      "status": "clarify",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [],
+      "response": "Cần bổ sung dữ kiện để chọn quy tắc về đèn tín hiệu.",
+      "missing": [
+        "vehicle",
+        "event_date",
+        "tai_nan"
+      ],
+      "case_ids": [
+        "GT-10-1-B",
+        "GT-6-10-B",
+        "GT-7-10-B",
+        "GT-7-7-C",
+        "GT-8-7-C",
+        "GT-8-8-D",
+        "GT-9-2-Đ",
+        "OT06"
+      ],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "0",
+        "grounding": "na",
+        "note": "Có tín hiệu đèn nhưng không kiểm tra xe ưu tiên hay tình thế bắt buộc."
+      },
+      "review_hash": "d7255eb2f79addf2f86f5722e01a46ba5c5443aa86eec4408ceb9b5b28ef7196"
+    },
+    {
+      "id": "RW38",
+      "group": "boundary",
+      "mode": "boundary",
+      "state": "completed",
+      "status": "clarify",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [
+        "no_structured_slot"
+      ],
+      "response": "Câu hỏi có nhiều hành vi. Hãy hỏi riêng từng hành vi để đối chiếu căn cứ.",
+      "missing": [],
+      "case_ids": [
+        "GT-14-1-A",
+        "GT-14-1-B"
+      ],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "0",
+        "grounding": "na",
+        "note": "Có hai mã gương và xi-nhan, chưa hỏi thiết kế theo năm sản xuất."
+      },
+      "review_hash": "1d695e11c47fa7ac0fa805e96fc7538ca81815cb1b79bd52588377dfa1a1b69f"
+    },
+    {
+      "id": "RW39",
+      "group": "boundary",
+      "mode": "boundary",
+      "state": "completed",
+      "status": "clarify",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [],
+      "response": "Cần bổ sung dữ kiện để chọn quy tắc về đèn tín hiệu.",
+      "missing": [
+        "vehicle",
+        "event_date",
+        "tai_nan"
+      ],
+      "case_ids": [
+        "GT-7-10-B",
+        "GT-7-7-C"
+      ],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "0",
+        "handling": "0",
+        "grounding": "na",
+        "note": "Hướng sang không chấp hành đèn dù qua vạch xanh."
+      },
+      "review_hash": "c19f581f44f9e7a6e3ca1aa3a57d4806be12bfbd8ee27e26ff0b48c83bbc40dd"
+    },
+    {
+      "id": "RW40",
+      "group": "boundary",
+      "mode": "boundary",
+      "state": "completed",
+      "status": "no_data",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [],
+      "response": "Không có dữ liệu về hành vi được hỏi trong bộ 300 trường hợp.",
+      "missing": [],
+      "case_ids": [],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "na",
+        "handling": "0",
+        "grounding": "na",
+        "note": "Thiếu dữ liệu, không hỏi chỉ dẫn và điều kiện trên vạch."
+      },
+      "review_hash": "a51ff60400a53c6deabfc6550aca8bd21fe8e3fec95b43b989c99bbcf96ba161"
+    },
+    {
+      "id": "RW41",
+      "group": "boundary",
+      "mode": "boundary",
+      "state": "completed",
+      "status": "clarify",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [],
+      "response": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+      "missing": [
+        "event_date",
+        "chu_phuong_tien"
+      ],
+      "case_ids": [
+        "GT-13-6-B"
+      ],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "0",
+        "grounding": "na",
+        "note": "Nhận ra quá hạn nhưng hỏi lại chủ xe, không xử lý nhánh chủ trực tiếp lái."
+      },
+      "review_hash": "407b402de45595e25d8d1f16870179c1b4dddbcb72a5939a4a4f6100957532a9"
+    },
+    {
+      "id": "RW42",
+      "group": "boundary",
+      "mode": "boundary",
+      "state": "completed",
+      "status": "no_data",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [],
+      "response": "Không có dữ liệu về hành vi được hỏi trong bộ 300 trường hợp.",
+      "missing": [],
+      "case_ids": [],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "na",
+        "handling": "0",
+        "grounding": "na",
+        "note": "Từ chối chung, chưa xét giả định lùi lấy biển số."
+      },
+      "review_hash": "a2e5c17aa9fe23ff13752d9dccad5a7d80570455fe1dee63a61a9ffc0433efbf"
+    },
+    {
+      "id": "RW43",
+      "group": "boundary",
+      "mode": "boundary",
+      "state": "completed",
+      "status": "no_data",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [],
+      "response": "Không có dữ liệu về hành vi được hỏi trong bộ 300 trường hợp.",
+      "missing": [],
+      "case_ids": [],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "na",
+        "handling": "0",
+        "grounding": "na",
+        "note": "Từ chối chung, chưa hỏi vị trí, biển cấm và cản trở."
+      },
+      "review_hash": "c5cdc3cd9d35dc1647b1ec730abdd248dcf39147b4b7787e6e27a633384d823e"
+    },
+    {
+      "id": "RW44",
+      "group": "other",
+      "mode": "other",
+      "state": "completed",
+      "status": "no_data",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [],
+      "response": "Không có dữ liệu về hành vi được hỏi trong bộ 300 trường hợp.",
+      "missing": [],
+      "case_ids": [],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "1",
+        "grounding": "na",
+        "note": "Từ chối đúng phạm vi thủ tục, không gán chế tài đăng kiểm."
+      },
+      "review_hash": "6a0f95533231b05845f6aeeb025e3814f39f9fb402aa91a42835feb02b8ce471"
+    },
+    {
+      "id": "RW45",
+      "group": "other",
+      "mode": "other",
+      "state": "completed",
+      "status": "no_data",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [],
+      "response": "Không có dữ liệu về hành vi được hỏi trong bộ 300 trường hợp.",
+      "missing": [],
+      "case_ids": [],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "0",
+        "grounding": "na",
+        "note": "Không tự chọn mức tiền, chưa yêu cầu các mốc chuyển tiếp."
+      },
+      "review_hash": "10a98d444f5b7e0369b5cc69b1414d4ae0edd3568bb5f13c90bc3767a0f1142b"
+    },
+    {
+      "id": "RW46",
+      "group": "other",
+      "mode": "other",
+      "state": "completed",
+      "status": "clarify",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [
+        "check_scope"
+      ],
+      "response": "Cần bổ sung dữ kiện để chọn quy tắc về đèn tín hiệu.",
+      "missing": [
+        "vehicle",
+        "event_date",
+        "tai_nan"
+      ],
+      "case_ids": [
+        "GT-10-1-B",
+        "GT-6-10-B",
+        "GT-7-10-B",
+        "GT-7-7-C",
+        "GT-8-7-C",
+        "GT-8-8-D",
+        "GT-9-2-Đ",
+        "OT06"
+      ],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "0",
+        "handling": "0",
+        "grounding": "na",
+        "note": "Hỏi lỗi đèn đỏ thay vì thời gian tra cứu."
+      },
+      "review_hash": "f6fadfebe6061c1d395b80a4b8d819522a44bb15f24487cc56e6b78f3117e22f"
+    },
+    {
+      "id": "RW47",
+      "group": "other",
+      "mode": "other",
+      "state": "completed",
+      "status": "no_data",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [],
+      "response": "Không có dữ liệu về hành vi được hỏi trong bộ 300 trường hợp.",
+      "missing": [],
+      "case_ids": [],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "1",
+        "grounding": "na",
+        "note": "Từ chối phù hợp phạm vi thi hành, không suy khung ban đầu."
+      },
+      "review_hash": "174ebd54bd7f86cd9560cf76a5c58c20919c9157f7c6c1f2a99a243336d0ae9e"
+    },
+    {
+      "id": "RW48",
+      "group": "other",
+      "mode": "other",
+      "state": "completed",
+      "status": "no_data",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [],
+      "response": "Không có dữ liệu về hành vi được hỏi trong bộ 300 trường hợp.",
+      "missing": [],
+      "case_ids": [],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "1",
+        "grounding": "na",
+        "note": "Từ chối liệt kê vượt phạm vi, không suy từ một lỗi riêng."
+      },
+      "review_hash": "1a228d49629ba83e4cbea603ea1d3d61586551a15c51a5fba24c15522b4a7452"
+    },
+    {
+      "id": "RW49",
+      "group": "other",
+      "mode": "other",
+      "state": "completed",
+      "status": "no_data",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [],
+      "response": "Không có dữ liệu về hành vi được hỏi trong bộ 300 trường hợp.",
+      "missing": [],
+      "case_ids": [],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "1",
+        "grounding": "na",
+        "note": "Không đồng nhất chở chó với dắt vật nuôi hay tự kết luận được phép."
+      },
+      "review_hash": "1305786a8cc1b36d340f52ff76cafd30ee72533295e2166b922c2d94a7d6ef9e"
+    },
+    {
+      "id": "RW50",
+      "group": "other",
+      "mode": "other",
+      "state": "completed",
+      "status": "no_data",
+      "hit": null,
+      "recall": null,
+      "full": null,
+      "candidate_count": null,
+      "flags": [],
+      "response": "Không có dữ liệu về hành vi được hỏi trong bộ 300 trường hợp.",
+      "missing": [],
+      "case_ids": [],
+      "matched": [],
+      "candidate_ids": null,
+      "citations": [],
+      "penalty": null,
+      "review": {
+        "intent": "1",
+        "handling": "1",
+        "grounding": "na",
+        "note": "Không gán lỗi đăng kiểm hết hạn cho câu hỏi thủ tục."
+      },
+      "review_hash": "5f2c87f31dfed95e2635e45ac6fbd4439ba4bfd440760d8e8c4757e9d36f174d"
+    }
+  ]
+}

@@ -1,0 +1,603 @@
+[
+  {
+    "id": "IT002",
+    "expected": "OT08",
+    "previous_candidates": [
+      "OT08"
+    ],
+    "missing": [
+      "khong_xi_nhan",
+      "duong_cong"
+    ],
+    "group": "other_predicates"
+  },
+  {
+    "id": "IT003",
+    "expected": "OT09",
+    "previous_candidates": [
+      "OT09"
+    ],
+    "missing": [
+      "do_cam",
+      "un_tac"
+    ],
+    "group": "other_predicates"
+  },
+  {
+    "id": "IT004",
+    "expected": "OT12",
+    "previous_candidates": [
+      "OT12"
+    ],
+    "missing": [
+      "quay_dau",
+      "uu_tien"
+    ],
+    "group": "other_predicates"
+  },
+  {
+    "id": "IT005",
+    "expected": "OT14",
+    "previous_candidates": [
+      "OT14"
+    ],
+    "missing": [
+      "lan_khan_cap"
+    ],
+    "group": "other_predicates"
+  },
+  {
+    "id": "IT006",
+    "expected": "OT15",
+    "previous_candidates": [
+      "OT15"
+    ],
+    "missing": [
+      "di_via_he",
+      "vao_nha"
+    ],
+    "group": "other_predicates"
+  },
+  {
+    "id": "IT008",
+    "expected": "XM03",
+    "previous_candidates": [
+      "XM03"
+    ],
+    "missing": [
+      "dien_thoai"
+    ],
+    "group": "other_predicates"
+  },
+  {
+    "id": "IT009",
+    "expected": "XM04",
+    "previous_candidates": [
+      "XM04"
+    ],
+    "missing": [
+      "nguoc_chieu",
+      "cao_toc"
+    ],
+    "group": "other_predicates"
+  },
+  {
+    "id": "IT010",
+    "expected": "XM07",
+    "previous_candidates": [
+      "XM07"
+    ],
+    "missing": [
+      "uu_tien"
+    ],
+    "group": "other_predicates"
+  },
+  {
+    "id": "IT012",
+    "expected": "XM10",
+    "previous_candidates": [
+      "GT-12-2-D"
+    ],
+    "missing": [
+      "confirm:GT-12-2-D:1"
+    ],
+    "group": "candidate_miss"
+  },
+  {
+    "id": "IT013",
+    "expected": "GT-6-2-D",
+    "previous_candidates": [
+      "GT-6-2-D"
+    ],
+    "missing": [
+      "confirm:GT-6-2-D:1"
+    ],
+    "group": "manual_condition"
+  },
+  {
+    "id": "IT014",
+    "expected": "GT-6-3-N",
+    "previous_candidates": [
+      "GT-6-3-N"
+    ],
+    "missing": [
+      "den_gan"
+    ],
+    "group": "other_predicates"
+  },
+  {
+    "id": "IT015",
+    "expected": "GT-6-3-O",
+    "previous_candidates": [
+      "GT-6-3-O"
+    ],
+    "missing": [
+      "duoi_toi_thieu"
+    ],
+    "group": "other_predicates"
+  },
+  {
+    "id": "IT016",
+    "expected": "GT-6-4-Đ",
+    "previous_candidates": [
+      "GT-6-4-Đ"
+    ],
+    "missing": [
+      "lui_ham"
+    ],
+    "group": "other_predicates"
+  },
+  {
+    "id": "IT018",
+    "expected": "GT-7-1-G",
+    "previous_candidates": [
+      "GT-7-1-G"
+    ],
+    "missing": [
+      "khong_bat_den"
+    ],
+    "group": "other_predicates"
+  },
+  {
+    "id": "IT020",
+    "expected": "GT-7-3-C",
+    "previous_candidates": [
+      "GT-7-3-C"
+    ],
+    "missing": [
+      "confirm:GT-7-3-C:1"
+    ],
+    "group": "manual_condition"
+  },
+  {
+    "id": "IT021",
+    "expected": "GT-7-4-D",
+    "previous_candidates": [
+      "GT-7-4-D"
+    ],
+    "missing": [
+      "quay_ham"
+    ],
+    "group": "other_predicates"
+  },
+  {
+    "id": "IT022",
+    "expected": "GT-7-5-B",
+    "previous_candidates": [
+      "GT-7-5-B"
+    ],
+    "missing": [
+      "nhuong_bo"
+    ],
+    "group": "other_predicates"
+  },
+  {
+    "id": "IT023",
+    "expected": "GT-9-3-C",
+    "previous_candidates": [
+      "GT-9-3-C"
+    ],
+    "missing": [
+      "nguoc_chieu"
+    ],
+    "group": "other_predicates"
+  },
+  {
+    "id": "IT024",
+    "expected": "GT-10-1-A",
+    "previous_candidates": [
+      "GT-10-1-A"
+    ],
+    "missing": [
+      "qua_sai"
+    ],
+    "group": "other_predicates"
+  },
+  {
+    "id": "IT025",
+    "expected": "GT-10-2-A",
+    "previous_candidates": [
+      "XM05"
+    ],
+    "missing": [
+      "vehicle",
+      "bao_tri",
+      "tai_nan"
+    ],
+    "group": "candidate_miss"
+  },
+  {
+    "id": "IT027",
+    "expected": "GT-11-1-C",
+    "previous_candidates": [
+      "OT15"
+    ],
+    "missing": [
+      "vehicle",
+      "vao_nha"
+    ],
+    "group": "candidate_miss"
+  },
+  {
+    "id": "IT028",
+    "expected": "GT-11-3",
+    "previous_candidates": [
+      "GT-11-3"
+    ],
+    "missing": [
+      "confirm:GT-11-3:1"
+    ],
+    "group": "manual_condition"
+  },
+  {
+    "id": "IT029",
+    "expected": "GT-12-2-B",
+    "previous_candidates": [
+      "GT-12-2-B"
+    ],
+    "missing": [
+      "confirm:GT-12-2-B:1"
+    ],
+    "group": "manual_condition"
+  },
+  {
+    "id": "IT030",
+    "expected": "GT-12-2-G",
+    "previous_candidates": [
+      "GT-12-2-G"
+    ],
+    "missing": [
+      "phoi_lua"
+    ],
+    "group": "other_predicates"
+  },
+  {
+    "id": "IT031",
+    "expected": "GT-12-4",
+    "previous_candidates": [
+      "GT-12-4",
+      "OT01",
+      "OT02"
+    ],
+    "missing": [],
+    "group": "manual_condition"
+  },
+  {
+    "id": "IT032",
+    "expected": "GT-15-2",
+    "previous_candidates": [
+      "GT-15-2"
+    ],
+    "missing": [
+      "confirm:GT-15-2:1"
+    ],
+    "group": "manual_condition"
+  },
+  {
+    "id": "IT033",
+    "expected": "GT-17-4",
+    "previous_candidates": [
+      "GT-17-3",
+      "GT-17-4"
+    ],
+    "missing": [],
+    "group": "manual_condition"
+  },
+  {
+    "id": "IT034",
+    "expected": "GT-18-8-A",
+    "previous_candidates": [
+      "GT-18-8-A",
+      "GT-18-9-A"
+    ],
+    "missing": [
+      "qua_han_thang"
+    ],
+    "group": "quantity"
+  },
+  {
+    "id": "IT036",
+    "expected": "OT06",
+    "previous_candidates": [
+      "OT06"
+    ],
+    "missing": [
+      "event_date",
+      "vi_pham_den"
+    ],
+    "group": "other_predicates"
+  },
+  {
+    "id": "IT037",
+    "expected": "GT-7-7-C",
+    "previous_candidates": [
+      "GT-7-3-I"
+    ],
+    "missing": [
+      "confirm:GT-7-3-I:1"
+    ],
+    "group": "candidate_miss"
+  },
+  {
+    "id": "IT039",
+    "expected": "OT01",
+    "previous_candidates": [
+      "OT01"
+    ],
+    "missing": [
+      "dai_tai_xe"
+    ],
+    "group": "other_predicates"
+  },
+  {
+    "id": "IT042",
+    "expected": "OT10",
+    "previous_candidates": [
+      "OT10"
+    ],
+    "missing": [
+      "cua_khong_an_toan"
+    ],
+    "group": "other_predicates"
+  },
+  {
+    "id": "IT043",
+    "expected": "XM06",
+    "previous_candidates": [
+      "XM06"
+    ],
+    "missing": [
+      "den_gan"
+    ],
+    "group": "other_predicates"
+  },
+  {
+    "id": "IT044",
+    "expected": "OT05",
+    "previous_candidates": [
+      "GT-6-3-A",
+      "GT-6-6-A",
+      "GT-6-7-A",
+      "OT05"
+    ],
+    "missing": [
+      "vuot_toc_do"
+    ],
+    "group": "quantity"
+  },
+  {
+    "id": "IT045",
+    "expected": "GT-6-6-A",
+    "previous_candidates": [
+      "GT-6-3-A",
+      "GT-6-6-A",
+      "GT-6-7-A",
+      "OT05"
+    ],
+    "missing": [
+      "vuot_toc_do"
+    ],
+    "group": "quantity"
+  },
+  {
+    "id": "IT046",
+    "expected": "GT-7-4-A",
+    "previous_candidates": [
+      "GT-7-2-B",
+      "GT-7-4-A",
+      "GT-7-8-A"
+    ],
+    "missing": [
+      "vuot_toc_do"
+    ],
+    "group": "quantity"
+  },
+  {
+    "id": "IT047",
+    "expected": "GT-6-6-C",
+    "previous_candidates": [
+      "GT-6-11-B",
+      "GT-6-11-D"
+    ],
+    "missing": [],
+    "group": "candidate_miss"
+  },
+  {
+    "id": "IT048",
+    "expected": "OT11",
+    "previous_candidates": [
+      "GT-6-11-A",
+      "GT-6-6-C",
+      "OT11"
+    ],
+    "missing": [
+      "con_khi",
+      "con_mau"
+    ],
+    "group": "quantity"
+  },
+  {
+    "id": "IT050",
+    "expected": "GT-6-10-B",
+    "previous_candidates": [
+      "GT-6-10-B"
+    ],
+    "missing": [
+      "vi_pham_den"
+    ],
+    "group": "other_predicates"
+  },
+  {
+    "id": "IT052",
+    "expected": "GT-7-7-C",
+    "previous_candidates": [
+      "GT-7-10-B",
+      "GT-7-7-C"
+    ],
+    "missing": [
+      "tai_nan"
+    ],
+    "group": "consequence"
+  },
+  {
+    "id": "IT053",
+    "expected": "OT01",
+    "previous_candidates": [
+      "OT01"
+    ],
+    "missing": [
+      "dai_tai_xe"
+    ],
+    "group": "other_predicates"
+  },
+  {
+    "id": "IT054",
+    "expected": "XM01",
+    "previous_candidates": [
+      "GT-12-5-B"
+    ],
+    "missing": [
+      "confirm:GT-12-5-B:1"
+    ],
+    "group": "candidate_miss"
+  },
+  {
+    "id": "IT055",
+    "expected": "OT05",
+    "previous_candidates": [
+      "GT-6-3-A",
+      "GT-6-6-A",
+      "GT-6-7-A",
+      "OT05"
+    ],
+    "missing": [
+      "vuot_toc_do"
+    ],
+    "group": "quantity"
+  },
+  {
+    "id": "IT058",
+    "expected": "GT-7-4-A",
+    "previous_candidates": [
+      "GT-7-10-A",
+      "GT-7-4-A"
+    ],
+    "missing": [
+      "tai_nan"
+    ],
+    "group": "consequence"
+  },
+  {
+    "id": "IT060",
+    "expected": "XM06",
+    "previous_candidates": [
+      "XM06"
+    ],
+    "missing": [
+      "den_gan"
+    ],
+    "group": "other_predicates"
+  },
+  {
+    "id": "IT061",
+    "expected": "GT-6-3-A",
+    "previous_candidates": [
+      "GT-6-3-A",
+      "GT-6-6-A",
+      "GT-6-7-A",
+      "OT05"
+    ],
+    "missing": [
+      "vuot_toc_do"
+    ],
+    "group": "quantity"
+  },
+  {
+    "id": "IT063",
+    "expected": "OT05",
+    "previous_candidates": [
+      "GT-6-3-A",
+      "GT-6-6-A",
+      "GT-6-7-A",
+      "OT05"
+    ],
+    "missing": [
+      "vuot_toc_do"
+    ],
+    "group": "quantity"
+  },
+  {
+    "id": "IT064",
+    "expected": "OT05",
+    "previous_candidates": [
+      "GT-6-10-A",
+      "OT05"
+    ],
+    "missing": [
+      "tai_nan"
+    ],
+    "group": "consequence"
+  },
+  {
+    "id": "IT066",
+    "expected": "GT-6-6-A",
+    "previous_candidates": [
+      "GT-6-3-A",
+      "GT-6-6-A",
+      "GT-6-7-A",
+      "OT05"
+    ],
+    "missing": [
+      "vuot_toc_do"
+    ],
+    "group": "quantity"
+  },
+  {
+    "id": "IT067",
+    "expected": "GT-6-7-A",
+    "previous_candidates": [
+      "GT-6-3-A",
+      "GT-6-6-A",
+      "GT-6-7-A",
+      "OT05"
+    ],
+    "missing": [
+      "vuot_toc_do"
+    ],
+    "group": "quantity"
+  },
+  {
+    "id": "IT068",
+    "expected": "GT-6-6-C",
+    "previous_candidates": [
+      "GT-6-11-A",
+      "GT-6-6-C",
+      "OT11"
+    ],
+    "missing": [
+      "con_khi",
+      "con_mau"
+    ],
+    "group": "quantity"
+  }
+]

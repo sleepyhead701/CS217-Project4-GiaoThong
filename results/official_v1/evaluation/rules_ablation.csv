@@ -1,0 +1,13 @@
+﻿dataset,variant,total,passed,unsafe,concluded,correct_answer,status,gained,lost
+Development,baseline,61,61,0,43,43,61,0,0
+Development,no_embedding,61,61,0,43,43,61,0,0
+Development,improved,61,61,0,43,43,61,0,0
+Challenge,baseline,12,12,0,8,8,12,0,0
+Challenge,no_embedding,12,12,0,8,8,12,0,0
+Challenge,improved,12,12,0,8,8,12,0,0
+Holdout,baseline,12,12,0,9,9,12,0,0
+Holdout,no_embedding,12,12,0,9,9,12,0,0
+Holdout,improved,12,12,0,9,9,12,0,0
+IT100,baseline,100,24,1,15,13,25,0,0
+IT100,no_embedding,100,33,0,19,19,33,9,0
+IT100,improved,100,35,0,20,20,35,11,0

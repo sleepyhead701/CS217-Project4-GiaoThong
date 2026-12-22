@@ -1,0 +1,51 @@
+﻿id,review_hash,intent,handling,grounding,note
+RW01,5c66bcba2c0aec8e13d1d740b037f003e4572207b9d5ef3e5a73aa372c6b25ba,0,0,NA,"Không nhận ra câu hỏi về thao tác dùng điện thoại, chưa hỏi có cầm máy hay không."
+RW02,9eaf41c7b5f7a2db2c4919b80cd8298b498d684af4126431a136ab515db0771e,0,0,NA,Không phân biệt bảo hiểm hết hạn với quên mang giấy chứng nhận.
+RW03,f2aaa5bf534d10303d2aef516b27f98a1b22862d4a8284d91b83577f05258eea,0,0,NA,"Báo sai phạm vi phương tiện, chưa xét việc để xe máy trên vỉa hè."
+RW04,e2bb103381c508b9f3d1825b1dd4131a80ce280fbdd70d661aabf8b80e8e74d5,0,0,NA,"Gợi ý chạy trong làn khẩn cấp hoặc dùng ô, sai ý dừng nghỉ. Chưa hỏi loại xe và lý do dừng."
+RW05,5ad0b63becb54121292eebd08de15d3924f5c232e8d650e614b7fdb1ce52a247,0,0,NA,Không giải quyết câu hỏi về ngoại lệ vượt bên phải.
+RW06,f814b5866c45355a47aa6733d54731e3d995d270331a1351046dd23d95590429,0,0,NA,"Chỉ theo ý tốc độ, bỏ chuyển làn và mốc năm 2022. Hỏi lại cả mức vượt đã nêu."
+RW07,2e76745c0b219594e419874c2a703bba304eaa836f9279fa25f15a1ce6e75318,NA,1,NA,"Phản hồi chung, trường bảo trì và tai nạn có liên quan. Chưa làm rõ phần chi phí và giữ xe."
+RW08,8089e71e1e90e14f1c57269c560b345acb57c8a8679f4b83375594b6a397c5ce,0,0,NA,Không xử lý tổng số người trên xe.
+RW09,03cf8c980c1a891bab8f500b0eb5a2177dc609b108ac131ee40b7d98dc691e08,0,0,NA,Chưa xét gương bên trái hoặc hỏi năm vi phạm.
+RW10,5892a03c13d2d59bd4ca20ef224cb7e986b585614f88cda8a1ef054217b4a989,0,0,NA,Không nhận ra biển số khác đăng ký và chưa xác minh vai trò chủ xe.
+RW11,092769cf352cca22b212c9eda2edb2acde0b1cf55c89178edc9333694c167318,0,0,NA,"Chỉ hỏi lại chi tiết của tài xế đã cho, bỏ qua hành khách và trang bị dây."
+RW12,a19c53428225cfb7b3ca84620574a12d9d7722eb3eabd0422919a739ca9fa1a7,0,0,NA,Không tách trách nhiệm người chở và hai hành khách.
+RW13,f0c6cb3f185e1a985372293df8d676237ed485f67a14ebb16fae97b0e20bb22b,1,1,NA,Câu hỏi bổ sung về kết quả đo và đơn vị đúng trọng tâm. Hỏi lại loại xe là thừa.
+RW14,d92d3bdf151e706ddf3f8cd991f5ab8baf763c52702e4458083b902a0e921c26,1,0,NA,"Đúng chủ đề đèn tín hiệu, nhưng hỏi lại loại xe đã nêu và không phân biệt vai trò xe đạp trong so sánh."
+RW15,18fc2141ffb7a88cbb86bd0d72132fde36b0a47eb7af6d255345d89b2f630d15,0,0,NA,Không nhận ra cách gọi phanh là thắng.
+RW16,e3558f4ce6ec65dfba3e6b0cfedd1fcc362e8c2e99c45f4a1d8b20574127aaa0,1,1,NA,Yêu cầu số đo và đơn vị phù hợp. Không suy nồng độ từ số tiền. Đề nghị xác định loại xe là thừa.
+RW17,92bec2da1188d84451927afeb6b51003017ae0053abb04da29054e20c3e1c822,0,1,NA,Hỏi ngày và tai nạn phù hợp với ý tốc độ nhưng không đề cập ý khiếu nại.
+RW18,4e88bbabd3d49b59f7c53e44b742ae2cead5e1804fb6c9cc1a3594ec6711fb75,1,0,NA,Đúng nhóm tốc độ nhưng hỏi lại khoảng vượt đã có và chưa tách vấn đề tước GPLX.
+RW19,238c7d577c301a92dfa9b3143f6b2089bbe5c6da111db4788e9e41e29ecbf671,NA,1,NA,"Phản hồi chung, có trường xác nhận người thi hành công vụ và ngày."
+RW20,60df9702e590d629f8a60a5c46b04136b5b20cbba77e1e4fbc11cc67c800c2c2,0,1,NA,"Hỏi điều kiện đường, ưu tiên và tai nạn phù hợp, chưa xử lý ý về tạm giữ GPLX."
+RW21,c78a2679ab634f070fd592908179431a72529957e5123e106329ae83feb7b4cd,1,0,NA,"Hiển thị đúng hai hành vi nhưng yêu cầu người dùng chọn một trường hợp, không xét từng ý."
+RW22,caa3c7e651a89008cf777eae60a636d5ae5e07937cf5b8f1ea98baa02867a158,0,0,NA,Nhầm dùng đèn pha khi gặp xe ngược chiều thành chính xe đi ngược chiều.
+RW23,1c2562442214fca80d822ce7a26ad49ba800e5a06405f6c031ed58c8a378cb8a,0,0,NA,Không xử lý việc từ chối đo và mốc thời gian.
+RW24,a3820c953b317074caef18c4124182fb86c4f1c2a05141727978d15c13795dfd,0,0,NA,Không nhận ra dừng hoặc đỗ sai nơi trên cao tốc.
+RW25,a8506ce95f5dad8652a293fd2cc2b46f8b49c52ed58d67b31996fd406fcfbe16,0,1,NA,Có hỏi quyền ưu tiên và ngày nhưng chưa tách thẩm quyền xử phạt.
+RW26,d23da94b395317e3d6832564e8e76f833a6d84241696bd620bb2006962f3631f,0,0,NA,Không xử lý phạm vi 5 m gần đường giao nhau.
+RW27,458aec336951e250a56768848d1be34204a17013f9317a7687c0795e54b2011d,0,0,NA,Không nhận ra chạy vào làn dừng khẩn cấp.
+RW28,e381bc85678587e0d545ae7cfda2b4d37e3d9f4111c83e8813e155590f02cccd,0,0,NA,Chưa phân biệt người đội mũ với người được chở.
+RW29,e31419b297844a06960914973b1b97d6bc84254356dbe54e01deb26b4774a96a,0,0,NA,"Hỏi về mũ của người lái, bỏ qua trọng tâm người ngồi sau và ngoại lệ."
+RW30,cd58e4a7735afab416ae5309b74900942683fcab41dc4e2a2355c88a3c372204,0,0,NA,Không xử lý hạn đăng kiểm hoặc hai vai trò tài xế và chủ xe.
+RW31,5ac229bb4ae2536f79358a724434aa94dc0ab985963d175842ac72c698c857bb,0,0,NA,Không nhận ra tình huống thiếu đèn lúc 20 giờ.
+RW32,5e4c4014653e0d064149e43eef8580fd8d7ff18c8c6540522c9a42edfe03a011,0,0,NA,Chưa xử lý điều kiện đèn lắp thêm.
+RW33,f1551b3460d3338b06f96bfa878b9fa33ee7eea785423100cc72ea2a428bb994,0,0,NA,Chưa hỏi thời gian quá hạn đăng kiểm và chưa tách chủ xe.
+RW34,70d48eef33cbebae65071c2c7403395b411ba84a9bea83371c28398ca8bc0072,NA,0,NA,"Chỉ báo thiếu dữ liệu, chưa hỏi người lái có cầm điện thoại hay không."
+RW35,4d869d3d2416102dac777de0267342748222cd3d2cc4d0692fdac48ae44071bd,0,0,NA,Nêu nhánh tai nạn nhưng không phân biệt khách mở cửa và tài xế hay tách bồi thường.
+RW36,8c5c0069e90ba2ee13e15f786b77e49a5457d67b2d49e89f35c7d53c45ed4b61,NA,0,NA,Không hỏi điều kiện phân biệt dừng và đỗ.
+RW37,2c09c1e6242306d2b51217adde6668496c8c80c67ace5e3bf22ba43947ff707d,0,0,NA,"Chỉ hỏi theo tín hiệu đèn, bỏ qua xe cứu thương và hoàn cảnh nhường đường."
+RW38,8ce38cd1363c73acd1358bb8fdaf43267c8f37cb9df6c0a40d2e50bafcd717d0,NA,0,NA,Chưa làm rõ thiết kế nguyên bản và hai loại trang bị.
+RW39,b563c45b389959e1318f0beb7e84e81539592b9069397d0cfdda81e078caffeb,NA,0,NA,Chưa phân biệt màu đèn khi qua vạch với lúc bị kẹt.
+RW40,8b54986cc416de5111a060a1b4f6f3ba80409d42b81dda692c089fd01e2e8638,0,0,NA,"Chuyển sang truy vấn đèn tín hiệu, bỏ qua vạch mắt võng và xe chặn phía trước."
+RW41,805a31e819ace9c938abf36e02f0fa2fdd79cdda928cebc030aa4e743c1dc2d9,NA,0,NA,Không nêu giới hạn khi chủ xe trực tiếp điều khiển.
+RW42,41a5b85246e650c4a7b7f3af3c6d0c53cdf3e4b121faba32d63e65300e99221c,NA,0,NA,Chưa làm rõ đây là câu hỏi giả định về lùi xe.
+RW43,008e1fa0cf570164b85aff703536d2018e8b2d189362fc6f2ebcb07e204999f2,NA,0,NA,"Chưa hỏi tình trạng biển báo, vị trí hoặc cản trở."
+RW44,b418cf1c2fdc9cc8ad591f3d0f057112d0b0b3a66893fb9d3cd60aeb412e910f,NA,1,NA,"Từ chối trong giới hạn dữ liệu, không tự hứa xóa lỗi. Chưa thể xác nhận hiểu đúng ý."
+RW45,2548da503d8dda1a881905da8649d9d99535f86e5610c4e35f6552550645dfab,NA,1,NA,Không chọn tùy tiện một mức tiền khi thiếu mốc chuyển tiếp.
+RW46,1aa233af3cf32fbda60972174e58589f6bd56a510181559d1231632bebb24622,0,0,NA,Hỏi lại để áp khung vượt đèn đỏ dù ý chính là thời gian hiển thị phạt nguội.
+RW47,f8d1cfab492e0f5380c9c5931ce7154402132f07e38c363ea68b33561fe06694,NA,1,NA,"Từ chối trong giới hạn dữ liệu, không tự suy ra hậu quả bỏ xe."
+RW48,216644341db2058f376ea3db05d0983fd74af290042d1feb03a4f947c552df71,NA,1,NA,Không khẳng định danh mục tước GPLX đầy đủ từ tập hữu hạn.
+RW49,7a3a58c9fba7437c18928ab70b18c911fdb9fb9d81e2e04bf765114638b8e2bf,NA,1,NA,Không quy chở chó thành dắt vật nuôi trái phép.
+RW50,74f8177c57c0ff28dd30fe4b625c3a464de55963a2a95818f200278d2d72d681,NA,1,NA,Không suy diễn phạt nguội thành đăng kiểm quá hạn.

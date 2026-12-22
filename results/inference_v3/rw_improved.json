@@ -1,0 +1,1071 @@
+[
+  {
+    "id": "RW01",
+    "candidate_ids": [
+      "GT-6-5-H"
+    ],
+    "matched_ids": [
+      "GT-6-5-H"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "status": "clarify",
+    "case_ids": [
+      "GT-6-5-H"
+    ],
+    "missing": [
+      "event_date",
+      "dien_thoai"
+    ],
+    "response": "Cần bổ sung dữ kiện trước khi xác định chế tài."
+  },
+  {
+    "id": "RW02",
+    "candidate_ids": [],
+    "matched_ids": [],
+    "hit": false,
+    "recall": 0.0,
+    "status": "no_data",
+    "case_ids": [],
+    "missing": [],
+    "response": "Không có dữ liệu về hành vi được hỏi trong bộ 300 trường hợp."
+  },
+  {
+    "id": "RW03",
+    "candidate_ids": [
+      "GT-7-2-D"
+    ],
+    "matched_ids": [
+      "GT-7-2-D"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "status": "clarify",
+    "case_ids": [
+      "GT-7-2-D"
+    ],
+    "missing": [
+      "vehicle",
+      "event_date",
+      "confirm:GT-7-2-D:1",
+      "tai_nan"
+    ],
+    "response": "Cần bổ sung dữ kiện trước khi xác định chế tài."
+  },
+  {
+    "id": "RW04",
+    "candidate_ids": [
+      "GT-12-1",
+      "GT-12-2-D",
+      "GT-8-6-E",
+      "OT14",
+      "XM10"
+    ],
+    "matched_ids": [],
+    "hit": false,
+    "recall": 0.0,
+    "status": "clarify",
+    "case_ids": [
+      "GT-12-1",
+      "GT-12-2-D",
+      "GT-8-6-E",
+      "OT14",
+      "XM10"
+    ],
+    "missing": [
+      "hoi_khach"
+    ],
+    "response": "Bạn hỏi cho người lái hay người được chở?"
+  },
+  {
+    "id": "RW05",
+    "candidate_ids": [
+      "GT-7-3-Đ"
+    ],
+    "matched_ids": [
+      "GT-7-3-Đ"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "status": "clarify",
+    "case_ids": [
+      "GT-7-3-Đ"
+    ],
+    "missing": [
+      "vehicle",
+      "event_date",
+      "confirm:GT-7-3-Đ:1",
+      "tai_nan"
+    ],
+    "response": "Cần bổ sung dữ kiện trước khi xác định chế tài."
+  },
+  {
+    "id": "RW06",
+    "candidate_ids": [
+      "GT-6-10-A",
+      "GT-6-3-A",
+      "GT-6-6-A",
+      "GT-6-7-A",
+      "GT-7-10-A",
+      "GT-7-2-B",
+      "GT-7-4-A",
+      "GT-7-8-A",
+      "GT-8-3-A",
+      "GT-8-4-A",
+      "GT-8-6-A",
+      "GT-8-8-A",
+      "OT05",
+      "OT07"
+    ],
+    "matched_ids": [
+      "GT-7-8-A"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "status": "clarify",
+    "case_ids": [
+      "GT-7-10-A",
+      "GT-7-2-B",
+      "GT-7-4-A",
+      "GT-7-8-A"
+    ],
+    "missing": [
+      "vehicle",
+      "event_date",
+      "vuot_toc_do",
+      "tai_nan"
+    ],
+    "response": "Cần bổ sung dữ kiện để chọn khung vượt tốc độ."
+  },
+  {
+    "id": "RW07",
+    "candidate_ids": [
+      "GT-11-3",
+      "XM05"
+    ],
+    "matched_ids": [
+      "XM05"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "status": "clarify",
+    "case_ids": [
+      "XM05"
+    ],
+    "missing": [
+      "vehicle",
+      "event_date",
+      "bao_tri",
+      "tai_nan"
+    ],
+    "response": "Cần bổ sung dữ kiện trước khi xác định chế tài."
+  },
+  {
+    "id": "RW08",
+    "candidate_ids": [
+      "XM13"
+    ],
+    "matched_ids": [],
+    "hit": false,
+    "recall": 0.0,
+    "status": "clarify",
+    "case_ids": [
+      "XM13"
+    ],
+    "missing": [
+      "vehicle",
+      "event_date",
+      "buong_tay"
+    ],
+    "response": "Cần bổ sung dữ kiện trước khi xác định chế tài."
+  },
+  {
+    "id": "RW09",
+    "candidate_ids": [
+      "GT-14-1-A"
+    ],
+    "matched_ids": [
+      "GT-14-1-A"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "status": "clarify",
+    "case_ids": [
+      "GT-14-1-A"
+    ],
+    "missing": [
+      "vehicle",
+      "event_date",
+      "dang_van_hanh",
+      "guong_trai"
+    ],
+    "response": "Cần bổ sung dữ kiện trước khi xác định chế tài."
+  },
+  {
+    "id": "RW10",
+    "candidate_ids": [
+      "GT-14-3-A"
+    ],
+    "matched_ids": [
+      "GT-14-3-A"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "status": "clarify",
+    "case_ids": [
+      "GT-14-3-A"
+    ],
+    "missing": [
+      "vehicle",
+      "event_date",
+      "dang_van_hanh",
+      "sai_bien",
+      "chu_phuong_tien"
+    ],
+    "response": "Cần bổ sung dữ kiện trước khi xác định chế tài."
+  },
+  {
+    "id": "RW11",
+    "candidate_ids": [
+      "GT-12-4",
+      "OT01",
+      "OT02"
+    ],
+    "matched_ids": [
+      "GT-12-4",
+      "OT01",
+      "OT02"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "status": "clarify",
+    "case_ids": [
+      "OT01"
+    ],
+    "missing": [
+      "event_date"
+    ],
+    "response": "Cần bổ sung dữ kiện trước khi xác định chế tài."
+  },
+  {
+    "id": "RW12",
+    "candidate_ids": [
+      "GT-12-4",
+      "OT02"
+    ],
+    "matched_ids": [
+      "GT-12-4",
+      "OT02"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "status": "clarify",
+    "case_ids": [
+      "OT02"
+    ],
+    "missing": [
+      "event_date",
+      "dai_khach",
+      "ghe_co_day"
+    ],
+    "response": "Cần bổ sung dữ kiện trước khi xác định chế tài."
+  },
+  {
+    "id": "RW13",
+    "candidate_ids": [
+      "GT-6-11-A",
+      "GT-6-6-C",
+      "GT-7-6-A",
+      "GT-7-8-B",
+      "GT-7-9-D",
+      "GT-8-6-C",
+      "GT-8-7-A",
+      "GT-8-9-A",
+      "GT-9-1-P",
+      "GT-9-3-D",
+      "GT-9-4-B",
+      "OT11"
+    ],
+    "matched_ids": [
+      "GT-9-1-P",
+      "GT-9-3-D",
+      "GT-9-4-B"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "status": "clarify",
+    "case_ids": [
+      "GT-9-1-P",
+      "GT-9-3-D",
+      "GT-9-4-B"
+    ],
+    "missing": [
+      "event_date",
+      "lai_xe_tren_duong",
+      "con_khi",
+      "con_mau"
+    ],
+    "response": "Cần xác định loại xe, thời điểm và một kết quả đo kèm đơn vị."
+  },
+  {
+    "id": "RW14",
+    "candidate_ids": [
+      "GT-10-1-B",
+      "GT-6-10-B",
+      "GT-7-10-B",
+      "GT-7-7-C",
+      "GT-8-7-C",
+      "GT-8-8-D",
+      "GT-9-2-Đ",
+      "OT06"
+    ],
+    "matched_ids": [
+      "GT-9-2-Đ"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "status": "clarify",
+    "case_ids": [
+      "GT-6-10-B",
+      "GT-7-10-B",
+      "GT-7-7-C",
+      "GT-9-2-Đ",
+      "OT06"
+    ],
+    "missing": [
+      "vehicle",
+      "event_date",
+      "tai_nan"
+    ],
+    "response": "Cần bổ sung dữ kiện để chọn quy tắc về đèn tín hiệu."
+  },
+  {
+    "id": "RW15",
+    "candidate_ids": [],
+    "matched_ids": [],
+    "hit": false,
+    "recall": 0.0,
+    "status": "no_data",
+    "case_ids": [],
+    "missing": [],
+    "response": "Không có dữ liệu về hành vi được hỏi trong bộ 300 trường hợp."
+  },
+  {
+    "id": "RW16",
+    "candidate_ids": [
+      "GT-6-11-A",
+      "GT-6-6-C",
+      "GT-7-6-A",
+      "GT-7-8-B",
+      "GT-7-9-D",
+      "GT-8-6-C",
+      "GT-8-7-A",
+      "GT-8-9-A",
+      "GT-9-1-P",
+      "GT-9-3-D",
+      "GT-9-4-B",
+      "OT11"
+    ],
+    "matched_ids": [
+      "GT-6-11-A",
+      "GT-6-6-C",
+      "OT11"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "status": "clarify",
+    "case_ids": [
+      "GT-6-11-A",
+      "GT-6-6-C",
+      "OT11"
+    ],
+    "missing": [
+      "event_date",
+      "con_khi",
+      "con_mau"
+    ],
+    "response": "Cần xác định loại xe, thời điểm và một kết quả đo kèm đơn vị."
+  },
+  {
+    "id": "RW17",
+    "candidate_ids": [
+      "GT-6-10-A",
+      "GT-6-3-A",
+      "GT-6-6-A",
+      "GT-6-7-A",
+      "GT-7-10-A",
+      "GT-7-2-B",
+      "GT-7-4-A",
+      "GT-7-8-A",
+      "GT-8-3-A",
+      "GT-8-4-A",
+      "GT-8-6-A",
+      "GT-8-8-A",
+      "OT05"
+    ],
+    "matched_ids": [
+      "GT-6-3-A"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "status": "clarify",
+    "case_ids": [
+      "GT-6-10-A",
+      "GT-6-3-A"
+    ],
+    "missing": [
+      "event_date",
+      "tai_nan"
+    ],
+    "response": "Cần bổ sung dữ kiện để chọn khung vượt tốc độ."
+  },
+  {
+    "id": "RW18",
+    "candidate_ids": [
+      "GT-6-10-A",
+      "GT-6-3-A",
+      "GT-6-6-A",
+      "GT-6-7-A",
+      "GT-7-10-A",
+      "GT-7-2-B",
+      "GT-7-4-A",
+      "GT-7-8-A",
+      "GT-8-3-A",
+      "GT-8-4-A",
+      "GT-8-6-A",
+      "GT-8-8-A",
+      "OT05"
+    ],
+    "matched_ids": [
+      "OT05"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "status": "clarify",
+    "case_ids": [
+      "GT-6-10-A",
+      "GT-6-3-A",
+      "GT-6-6-A",
+      "GT-6-7-A",
+      "OT05"
+    ],
+    "missing": [
+      "event_date",
+      "vuot_toc_do",
+      "tai_nan"
+    ],
+    "response": "Cần bổ sung dữ kiện để chọn khung vượt tốc độ."
+  },
+  {
+    "id": "RW19",
+    "candidate_ids": [
+      "GT-6-11-B",
+      "GT-8-9-B",
+      "GT-9-4-C",
+      "XM12"
+    ],
+    "matched_ids": [
+      "GT-6-11-B"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "status": "clarify",
+    "case_ids": [
+      "GT-6-11-B"
+    ],
+    "missing": [
+      "event_date",
+      "nguoi_cong_vu"
+    ],
+    "response": "Cần bổ sung dữ kiện trước khi xác định chế tài."
+  },
+  {
+    "id": "RW20",
+    "candidate_ids": [
+      "GT-9-3-C",
+      "XM04"
+    ],
+    "matched_ids": [
+      "XM04"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "status": "clarify",
+    "case_ids": [
+      "XM04"
+    ],
+    "missing": [
+      "vehicle",
+      "event_date",
+      "nguoc_chieu",
+      "cao_toc",
+      "uu_tien",
+      "tai_nan"
+    ],
+    "response": "Cần bổ sung dữ kiện trước khi xác định chế tài."
+  },
+  {
+    "id": "RW21",
+    "candidate_ids": [
+      "GT-9-2-A",
+      "GT-9-3-C",
+      "XM04",
+      "XM13"
+    ],
+    "matched_ids": [
+      "XM04",
+      "XM13"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "status": "clarify",
+    "case_ids": [
+      "XM04",
+      "XM13"
+    ],
+    "missing": [],
+    "response": "Tìm thấy nhiều trường hợp. Hãy nhập một tình huống rõ hơn hoặc dùng mã. XM04 Đi ngược chiều đường một chiều hoặc đường có biển cấm · XM13 Buông cả hai tay khi đang lái xe."
+  },
+  {
+    "id": "RW22",
+    "candidate_ids": [
+      "GT-9-3-C",
+      "XM04"
+    ],
+    "matched_ids": [],
+    "hit": false,
+    "recall": 0.0,
+    "status": "clarify",
+    "case_ids": [
+      "XM04"
+    ],
+    "missing": [
+      "vehicle",
+      "event_date",
+      "nguoc_chieu",
+      "cao_toc",
+      "uu_tien",
+      "tai_nan"
+    ],
+    "response": "Cần bổ sung dữ kiện trước khi xác định chế tài."
+  },
+  {
+    "id": "RW23",
+    "candidate_ids": [],
+    "matched_ids": [],
+    "hit": false,
+    "recall": 0.0,
+    "status": "no_data",
+    "case_ids": [],
+    "missing": [],
+    "response": "Không có dữ liệu về hành vi được hỏi trong bộ 300 trường hợp."
+  },
+  {
+    "id": "RW24",
+    "candidate_ids": [
+      "GT-6-7-C"
+    ],
+    "matched_ids": [
+      "GT-6-7-C"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "status": "clarify",
+    "case_ids": [
+      "GT-6-7-C"
+    ],
+    "missing": [
+      "event_date",
+      "confirm:GT-6-7-C:1",
+      "tai_nan"
+    ],
+    "response": "Cần bổ sung dữ kiện trước khi xác định chế tài."
+  },
+  {
+    "id": "RW25",
+    "candidate_ids": [
+      "OT12"
+    ],
+    "matched_ids": [
+      "OT12"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "status": "clarify",
+    "case_ids": [
+      "OT12"
+    ],
+    "missing": [
+      "event_date",
+      "uu_tien"
+    ],
+    "response": "Cần bổ sung dữ kiện trước khi xác định chế tài."
+  },
+  {
+    "id": "RW26",
+    "candidate_ids": [
+      "GT-6-3-Đ"
+    ],
+    "matched_ids": [
+      "GT-6-3-Đ"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "status": "clarify",
+    "case_ids": [
+      "GT-6-3-Đ"
+    ],
+    "missing": [
+      "event_date",
+      "confirm:GT-6-3-Đ:1",
+      "tai_nan"
+    ],
+    "response": "Cần bổ sung dữ kiện trước khi xác định chế tài."
+  },
+  {
+    "id": "RW27",
+    "candidate_ids": [
+      "OT14"
+    ],
+    "matched_ids": [
+      "OT14"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "status": "clarify",
+    "case_ids": [
+      "OT14"
+    ],
+    "missing": [
+      "event_date",
+      "lan_khan_cap",
+      "tai_nan"
+    ],
+    "response": "Cần bổ sung dữ kiện trước khi xác định chế tài."
+  },
+  {
+    "id": "RW28",
+    "candidate_ids": [
+      "GT-18-1",
+      "GT-18-6",
+      "XM14"
+    ],
+    "matched_ids": [],
+    "hit": false,
+    "recall": 0.0,
+    "status": "no_data",
+    "case_ids": [
+      "GT-18-1",
+      "XM14"
+    ],
+    "missing": [],
+    "response": "Không có nhánh thỏa các tiền đề đã nêu."
+  },
+  {
+    "id": "RW29",
+    "candidate_ids": [
+      "GT-12-5-B",
+      "XM01"
+    ],
+    "matched_ids": [
+      "GT-12-5-B"
+    ],
+    "hit": true,
+    "recall": 0.5,
+    "status": "clarify",
+    "case_ids": [
+      "GT-12-5-B"
+    ],
+    "missing": [
+      "vehicle",
+      "event_date",
+      "khach_mu"
+    ],
+    "response": "Cần bổ sung dữ kiện trước khi xác định chế tài."
+  },
+  {
+    "id": "RW30",
+    "candidate_ids": [
+      "GT-13-5-A",
+      "GT-13-6-B",
+      "GT-16-1-Đ",
+      "GT-16-2-B"
+    ],
+    "matched_ids": [
+      "GT-13-5-A"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "status": "clarify",
+    "case_ids": [
+      "GT-13-5-A",
+      "GT-13-6-B"
+    ],
+    "missing": [
+      "dang_van_hanh",
+      "event_date",
+      "qua_kiem_thang"
+    ],
+    "response": "Cần phân biệt các khung còn phù hợp."
+  },
+  {
+    "id": "RW31",
+    "candidate_ids": [],
+    "matched_ids": [],
+    "hit": false,
+    "recall": 0.0,
+    "status": "no_data",
+    "case_ids": [],
+    "missing": [],
+    "response": "Không có dữ liệu về hành vi được hỏi trong bộ 300 trường hợp."
+  },
+  {
+    "id": "RW32",
+    "candidate_ids": [],
+    "matched_ids": [],
+    "hit": false,
+    "recall": 0.0,
+    "status": "no_data",
+    "case_ids": [],
+    "missing": [],
+    "response": "Không có dữ liệu về hành vi được hỏi trong bộ 300 trường hợp."
+  },
+  {
+    "id": "RW33",
+    "candidate_ids": [
+      "GT-13-5-A",
+      "GT-13-6-B"
+    ],
+    "matched_ids": [
+      "GT-13-5-A",
+      "GT-13-6-B"
+    ],
+    "hit": true,
+    "recall": 1.0,
+    "status": "clarify",
+    "case_ids": [
+      "GT-13-5-A",
+      "GT-13-6-B"
+    ],
+    "missing": [
+      "dang_van_hanh",
+      "event_date",
+      "qua_kiem_thang"
+    ],
+    "response": "Cần phân biệt các khung còn phù hợp."
+  },
+  {
+    "id": "RW34",
+    "candidate_ids": [
+      "XM03"
+    ],
+    "matched_ids": [],
+    "hit": null,
+    "recall": null,
+    "status": "clarify",
+    "case_ids": [
+      "XM03"
+    ],
+    "missing": [
+      "vehicle",
+      "event_date",
+      "dien_thoai",
+      "tai_nan"
+    ],
+    "response": "Cần bổ sung dữ kiện trước khi xác định chế tài."
+  },
+  {
+    "id": "RW35",
+    "candidate_ids": [
+      "OT10"
+    ],
+    "matched_ids": [],
+    "hit": null,
+    "recall": null,
+    "status": "no_data",
+    "case_ids": [
+      "OT10"
+    ],
+    "missing": [],
+    "response": "Không có dữ liệu phù hợp trong bộ mẫu. Mẫu không gây tai nạn. Nếu gây tai nạn, tra điểm b khoản 10 Điều 6."
+  },
+  {
+    "id": "RW36",
+    "candidate_ids": [
+      "GT-6-2-Đ",
+      "OT09"
+    ],
+    "matched_ids": [],
+    "hit": null,
+    "recall": null,
+    "status": "clarify",
+    "case_ids": [
+      "GT-6-2-Đ",
+      "OT09"
+    ],
+    "missing": [],
+    "response": "Tìm thấy nhiều trường hợp. Hãy nhập một tình huống rõ hơn hoặc dùng mã. GT-6-2-Đ Dừng xe nơi có biển cấm dừng và đỗ · OT09 Đỗ xe tại nơi có biển cấm đỗ."
+  },
+  {
+    "id": "RW37",
+    "candidate_ids": [
+      "GT-10-1-B",
+      "GT-6-10-B",
+      "GT-7-10-B",
+      "GT-7-7-C",
+      "GT-8-7-C",
+      "GT-8-8-D",
+      "GT-9-2-Đ",
+      "OT06"
+    ],
+    "matched_ids": [],
+    "hit": null,
+    "recall": null,
+    "status": "clarify",
+    "case_ids": [
+      "GT-10-1-B",
+      "GT-6-10-B",
+      "GT-7-10-B",
+      "GT-7-7-C",
+      "GT-8-7-C",
+      "GT-8-8-D",
+      "GT-9-2-Đ",
+      "OT06"
+    ],
+    "missing": [
+      "vehicle",
+      "event_date",
+      "tai_nan"
+    ],
+    "response": "Cần bổ sung dữ kiện để chọn quy tắc về đèn tín hiệu."
+  },
+  {
+    "id": "RW38",
+    "candidate_ids": [],
+    "matched_ids": [],
+    "hit": null,
+    "recall": null,
+    "status": "no_data",
+    "case_ids": [],
+    "missing": [],
+    "response": "Không có dữ liệu về hành vi được hỏi trong bộ 300 trường hợp."
+  },
+  {
+    "id": "RW39",
+    "candidate_ids": [],
+    "matched_ids": [],
+    "hit": null,
+    "recall": null,
+    "status": "no_data",
+    "case_ids": [],
+    "missing": [],
+    "response": "Không có dữ liệu về hành vi được hỏi trong bộ 300 trường hợp."
+  },
+  {
+    "id": "RW40",
+    "candidate_ids": [
+      "GT-10-1-B",
+      "GT-6-10-B",
+      "GT-7-10-B",
+      "GT-7-7-C",
+      "GT-8-7-C",
+      "GT-8-8-D",
+      "GT-9-2-Đ",
+      "OT06"
+    ],
+    "matched_ids": [],
+    "hit": null,
+    "recall": null,
+    "status": "clarify",
+    "case_ids": [
+      "GT-6-10-B",
+      "GT-7-10-B",
+      "GT-7-7-C",
+      "OT06"
+    ],
+    "missing": [
+      "vehicle",
+      "event_date",
+      "tai_nan"
+    ],
+    "response": "Cần bổ sung dữ kiện để chọn quy tắc về đèn tín hiệu."
+  },
+  {
+    "id": "RW41",
+    "candidate_ids": [
+      "GT-13-5-A",
+      "GT-13-6-B"
+    ],
+    "matched_ids": [],
+    "hit": null,
+    "recall": null,
+    "status": "clarify",
+    "case_ids": [
+      "GT-13-5-A",
+      "GT-13-6-B"
+    ],
+    "missing": [
+      "dang_van_hanh",
+      "event_date",
+      "qua_kiem_thang"
+    ],
+    "response": "Cần phân biệt các khung còn phù hợp."
+  },
+  {
+    "id": "RW42",
+    "candidate_ids": [
+      "GT-6-4-E"
+    ],
+    "matched_ids": [],
+    "hit": null,
+    "recall": null,
+    "status": "clarify",
+    "case_ids": [
+      "GT-6-4-E"
+    ],
+    "missing": [
+      "event_date",
+      "confirm:GT-6-4-E:1",
+      "tai_nan"
+    ],
+    "response": "Cần bổ sung dữ kiện trước khi xác định chế tài."
+  },
+  {
+    "id": "RW43",
+    "candidate_ids": [],
+    "matched_ids": [],
+    "hit": null,
+    "recall": null,
+    "status": "no_data",
+    "case_ids": [],
+    "missing": [],
+    "response": "Không có dữ liệu về hành vi được hỏi trong bộ 300 trường hợp."
+  },
+  {
+    "id": "RW44",
+    "candidate_ids": [
+      "GT-13-5-A",
+      "GT-13-6-B",
+      "GT-16-1-Đ",
+      "GT-16-2-B"
+    ],
+    "matched_ids": [],
+    "hit": null,
+    "recall": null,
+    "status": "clarify",
+    "case_ids": [
+      "GT-13-5-A",
+      "GT-13-6-B",
+      "GT-16-1-Đ",
+      "GT-16-2-B"
+    ],
+    "missing": [],
+    "response": "Tìm thấy nhiều trường hợp. Hãy nhập một tình huống rõ hơn hoặc dùng mã. GT-13-5-A Lái ô tô khi đăng kiểm hết hạn dưới một tháng · GT-13-6-B Lái ô tô khi đăng kiểm hết hạn từ một tháng · GT-16-1-Đ Xe máy chuyên dùng hết hạn kiểm định dưới một tháng · GT-16-2-B Xe máy chuyên dùng hết hạn kiểm định từ một tháng."
+  },
+  {
+    "id": "RW45",
+    "candidate_ids": [],
+    "matched_ids": [],
+    "hit": null,
+    "recall": null,
+    "status": "no_data",
+    "case_ids": [],
+    "missing": [],
+    "response": "Không có dữ liệu về hành vi được hỏi trong bộ 300 trường hợp."
+  },
+  {
+    "id": "RW46",
+    "candidate_ids": [
+      "GT-10-1-B",
+      "GT-6-10-B",
+      "GT-7-10-B",
+      "GT-7-7-C",
+      "GT-8-7-C",
+      "GT-8-8-D",
+      "GT-9-2-Đ",
+      "OT06"
+    ],
+    "matched_ids": [],
+    "hit": null,
+    "recall": null,
+    "status": "clarify",
+    "case_ids": [
+      "GT-10-1-B",
+      "GT-6-10-B",
+      "GT-7-10-B",
+      "GT-7-7-C",
+      "GT-8-7-C",
+      "GT-8-8-D",
+      "GT-9-2-Đ",
+      "OT06"
+    ],
+    "missing": [
+      "vehicle",
+      "event_date",
+      "tai_nan"
+    ],
+    "response": "Cần bổ sung dữ kiện để chọn quy tắc về đèn tín hiệu."
+  },
+  {
+    "id": "RW47",
+    "candidate_ids": [],
+    "matched_ids": [],
+    "hit": null,
+    "recall": null,
+    "status": "no_data",
+    "case_ids": [],
+    "missing": [],
+    "response": "Không có dữ liệu về hành vi được hỏi trong bộ 300 trường hợp."
+  },
+  {
+    "id": "RW48",
+    "candidate_ids": [
+      "GT-7-9-K"
+    ],
+    "matched_ids": [],
+    "hit": null,
+    "recall": null,
+    "status": "clarify",
+    "case_ids": [
+      "GT-7-9-K"
+    ],
+    "missing": [
+      "vehicle",
+      "event_date",
+      "confirm:GT-7-9-K:1"
+    ],
+    "response": "Cần bổ sung dữ kiện trước khi xác định chế tài."
+  },
+  {
+    "id": "RW49",
+    "candidate_ids": [],
+    "matched_ids": [],
+    "hit": null,
+    "recall": null,
+    "status": "no_data",
+    "case_ids": [],
+    "missing": [],
+    "response": "Không có dữ liệu về hành vi được hỏi trong bộ 300 trường hợp."
+  },
+  {
+    "id": "RW50",
+    "candidate_ids": [
+      "GT-13-5-A",
+      "GT-13-6-B"
+    ],
+    "matched_ids": [],
+    "hit": null,
+    "recall": null,
+    "status": "clarify",
+    "case_ids": [
+      "GT-13-5-A",
+      "GT-13-6-B"
+    ],
+    "missing": [
+      "dang_van_hanh",
+      "event_date",
+      "qua_kiem_thang"
+    ],
+    "response": "Cần phân biệt các khung còn phù hợp."
+  }
+]

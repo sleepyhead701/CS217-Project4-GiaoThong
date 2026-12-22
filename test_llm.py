@@ -250,7 +250,7 @@ class LLMTests(unittest.TestCase):
                 next(item for item in app.selectbox if item.label == "Loại phương tiện").select("oto")
                 next(item for item in app.selectbox if "gây tai nạn" in item.label).select(False)
                 app.date_input[0].set_value(date(2025, 1, 1))
-                next(button for button in app.button if button.label == "Tiếp tục suy diễn").click().run()
+                next(button for button in app.button if button.label == "Xem kết quả").click().run()
                 self.assertFalse(app.exception)
                 request.assert_called_once()
                 self.assertTrue(any("18.000.000 đến 20.000.000" in item.value for item in app.tabs[0].get("markdown")))

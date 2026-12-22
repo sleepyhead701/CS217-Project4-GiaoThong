@@ -1,0 +1,370 @@
+{
+  "version": "1.0",
+  "as_of": "2026-11-10",
+  "provenance": "Holdout theo cách diễn đạt. Câu mới, nhãn tham chiếu từ evaluation.json theo reference_case. Không độc lập về điều luật. Không dùng để chỉnh mẫu câu.",
+  "review_status": "Đã đối chiếu kỹ thuật với dữ liệu nguồn. Chưa có người thẩm định pháp lý độc lập.",
+  "evaluation_scope": "Một hành vi trong phạm vi bộ 300 trường hợp. no_data diễn đạt giới hạn của bộ dữ liệu, không kết luận tình huống được pháp luật cho phép.",
+  "sources": {
+    "168": {
+      "title": "Nghị định 168/2024/NĐ-CP",
+      "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm",
+      "accepted_urls": [
+        "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-168-2024-nd-cp-quy-dinh-xu-phat-vi-pham-hanh-chinh-ve-trat-tu-atgt-duong-bo-119241231164556785.htm"
+      ]
+    },
+    "238": {
+      "title": "Nghị định 238/2026/NĐ-CP",
+      "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-238-2026-nd-cp-469913.htm",
+      "accepted_urls": []
+    },
+    "100": {
+      "title": "Nghị định 100/2019/NĐ-CP",
+      "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-100-2019-nd-cp-30341/29262.htm",
+      "accepted_urls": [
+        "https://congbao.chinhphu.vn/tai-ve-van-ban-so-100-2019-nd-cp-30341-29262?format=pdf"
+      ]
+    },
+    "123": {
+      "title": "Nghị định 123/2021/NĐ-CP",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/01/nd-123_2021-12-28-1-.signed.pdf",
+      "accepted_urls": []
+    },
+    "LTTATGT": {
+      "title": "Luật Trật tự an toàn giao thông đường bộ",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+      "accepted_urls": []
+    }
+  },
+  "cases": [
+    {
+      "id": "H001",
+      "category": "moc_luat",
+      "split": "holdout",
+      "question": "Ngày 02/01/2025, tôi vượt đèn đỏ bằng ô tô. Tôi không gây tai nạn.",
+      "scenario_date": "2025-01-02",
+      "expected": {
+        "status": "answer",
+        "case_id": "OT06",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 18000000,
+          "maximum": 20000000,
+          "points": 4,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:6:9:b",
+          "168:6:16:b"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:9:b",
+        "168:6:16:b"
+      ],
+      "review_note": "Câu diễn đạt mới, giữ cùng khung và căn cứ với ca tham chiếu.",
+      "reference_case": "EV004"
+    },
+    {
+      "id": "H002",
+      "category": "den_tin_hieu",
+      "split": "holdout",
+      "question": "Không gây tai nạn, hôm 10/11/2026 tôi điều khiển mô tô vượt đèn đỏ.",
+      "scenario_date": "2026-11-10",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-7-7-C",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 4000000,
+          "maximum": 6000000,
+          "points": 4,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:7:7:c",
+          "168:7:13:b"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:7:7:c",
+        "168:7:13:b"
+      ],
+      "review_note": "Câu diễn đạt mới, giữ cùng khung và căn cứ với ca tham chiếu.",
+      "reference_case": "EV007"
+    },
+    {
+      "id": "H003",
+      "category": "den_tin_hieu",
+      "split": "holdout",
+      "question": "Xe đạp vượt đèn đỏ hôm 10/11/2026 thì sao?",
+      "scenario_date": "2026-11-10",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-9-2-Đ",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 150000,
+          "maximum": 250000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:9:2:đ"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:9:2:đ"
+      ],
+      "review_note": "Câu diễn đạt mới, giữ cùng khung và căn cứ với ca tham chiếu.",
+      "reference_case": "EV009"
+    },
+    {
+      "id": "H004",
+      "category": "nguong_toc_do",
+      "split": "holdout",
+      "question": "Hôm 10/11/2026, ô tô của tôi chạy 90 km/h, giới hạn 80 km/h, không gây tai nạn.",
+      "scenario_date": "2026-11-10",
+      "expected": {
+        "status": "answer",
+        "case_id": "OT05",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 4000000,
+          "maximum": 6000000,
+          "points": 2,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:6:5:đ",
+          "168:6:16:a"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:5:đ",
+        "168:6:16:a"
+      ],
+      "review_note": "Câu diễn đạt mới, giữ cùng khung và căn cứ với ca tham chiếu.",
+      "reference_case": "EV012"
+    },
+    {
+      "id": "H005",
+      "category": "nguong_toc_do",
+      "split": "holdout",
+      "question": "Tôi lái ô tô chạy 101 km/h ở nơi giới hạn 80 km/h hôm 10/11/2026 và không gây tai nạn.",
+      "scenario_date": "2026-11-10",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-6-6-A",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 6000000,
+          "maximum": 8000000,
+          "points": 4,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:6:6:a",
+          "168:6:16:b"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:6:a",
+        "168:6:16:b"
+      ],
+      "review_note": "Câu diễn đạt mới, giữ cùng khung và căn cứ với ca tham chiếu.",
+      "reference_case": "EV014"
+    },
+    {
+      "id": "H006",
+      "category": "nguong_toc_do",
+      "split": "holdout",
+      "question": "Ngày 10/11/2026, mô tô vượt tốc độ 20 km/h mà không gây tai nạn, xử lý thế nào?",
+      "scenario_date": "2026-11-10",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-7-4-A",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 800000,
+          "maximum": 1000000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:7:4:a"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:7:4:a"
+      ],
+      "review_note": "Câu diễn đạt mới, giữ cùng khung và căn cứ với ca tham chiếu.",
+      "reference_case": "EV017"
+    },
+    {
+      "id": "H007",
+      "category": "nguong_con",
+      "split": "holdout",
+      "question": "Ngày 10/11/2026, tôi lái ô tô trên đường. Nồng độ cồn đo được 0,32 mg/L khí thở.",
+      "scenario_date": "2026-11-10",
+      "expected": {
+        "status": "answer",
+        "case_id": "OT11",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 18000000,
+          "maximum": 20000000,
+          "points": 10,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:6:9:a",
+          "168:6:16:d"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:6:9:a",
+        "168:6:16:d"
+      ],
+      "review_note": "Câu diễn đạt mới, giữ cùng khung và căn cứ với ca tham chiếu.",
+      "reference_case": "EV019"
+    },
+    {
+      "id": "H008",
+      "category": "nguong_con",
+      "split": "holdout",
+      "question": "Tôi điều khiển mô tô ngày 10/11/2026, nồng độ cồn là 0,36 mg/L khí thở.",
+      "scenario_date": "2026-11-10",
+      "expected": {
+        "status": "answer",
+        "case_id": "GT-7-8-B",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 6000000,
+          "maximum": 8000000,
+          "points": 10,
+          "license_months": null,
+          "confiscated": []
+        },
+        "citations": [
+          "168:7:8:b",
+          "168:7:13:d"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "168:7:8:b",
+        "168:7:13:d"
+      ],
+      "review_note": "Câu diễn đạt mới, giữ cùng khung và căn cứ với ca tham chiếu.",
+      "reference_case": "EV024"
+    },
+    {
+      "id": "H009",
+      "category": "thieu_du_kien",
+      "split": "holdout",
+      "question": "Vượt đèn đỏ bị xử lý ra sao vậy?",
+      "scenario_date": null,
+      "expected": {
+        "status": "clarify",
+        "case_id": null,
+        "penalty": null,
+        "citations": [],
+        "missing": [
+          "vehicle",
+          "event_date",
+          "tai_nan"
+        ]
+      },
+      "source_basis": [
+        "168:6:9:b",
+        "168:7:7:c",
+        "168:53:1:"
+      ],
+      "review_note": "Câu diễn đạt mới, giữ cùng khung và căn cứ với ca tham chiếu.",
+      "reference_case": "EV039"
+    },
+    {
+      "id": "H010",
+      "category": "thieu_du_kien",
+      "split": "holdout",
+      "question": "Ô tô vượt đèn đỏ nhưng không gây tai nạn thì xử lý thế nào?",
+      "scenario_date": null,
+      "expected": {
+        "status": "clarify",
+        "case_id": null,
+        "penalty": null,
+        "citations": [],
+        "missing": [
+          "event_date"
+        ]
+      },
+      "source_basis": [
+        "168:6:9:b",
+        "168:7:7:c",
+        "168:53:1:"
+      ],
+      "review_note": "Câu diễn đạt mới, giữ cùng khung và căn cứ với ca tham chiếu.",
+      "reference_case": "EV040"
+    },
+    {
+      "id": "H011",
+      "category": "thieu_du_kien",
+      "split": "holdout",
+      "question": "Hôm 10/11/2026 tôi điều khiển ô tô vượt đèn đỏ, bị xử lý sao?",
+      "scenario_date": "2026-11-10",
+      "expected": {
+        "status": "clarify",
+        "case_id": null,
+        "penalty": null,
+        "citations": [],
+        "missing": [
+          "tai_nan"
+        ]
+      },
+      "source_basis": [
+        "168:6:9:b",
+        "168:7:7:c",
+        "168:53:1:"
+      ],
+      "review_note": "Câu diễn đạt mới, giữ cùng khung và căn cứ với ca tham chiếu.",
+      "reference_case": "EV041"
+    },
+    {
+      "id": "H012",
+      "category": "ngoai_le",
+      "split": "holdout",
+      "question": "Vì cảnh sát giao thông cho tôi đi nên tôi lái ô tô vượt đèn đỏ hôm 10/11/2026.",
+      "scenario_date": "2026-11-10",
+      "expected": {
+        "status": "excluded",
+        "case_id": null,
+        "penalty": null,
+        "citations": [
+          "LTTATGT:11:2:a",
+          "LTTATGT:11:2:b"
+        ],
+        "missing": []
+      },
+      "source_basis": [
+        "LTTATGT:11:2:a",
+        "LTTATGT:11:2:b"
+      ],
+      "review_note": "Câu diễn đạt mới, giữ cùng khung và căn cứ với ca tham chiếu.",
+      "reference_case": "EV054"
+    }
+  ]
+}

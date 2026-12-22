@@ -1,12 +1,12 @@
 {
-  "checked_at_utc": "2026-11-11T14:21:03.398801+00:00",
+  "checked_at_utc": "2026-12-22T01:38:23.096248+00:00",
   "as_of": "2026-11-10",
   "workbook_sha256": "9c4ef0d6d8430747f06f03a6da6d062f2145f3db2773e98082278db21d3dae12",
   "current_cases": 300,
-  "graph_nodes": 2374,
-  "graph_edges": 3872,
+  "graph_nodes": 2377,
+  "graph_edges": 3879,
   "rule_versions": 306,
-  "rules_with_manual_confirmation": 238,
+  "rules_with_manual_confirmation": 234,
   "hyperlinks": 322,
   "gold": {
     "questions": 61,
@@ -75,12 +75,11 @@
     "review_status": "Đã đối chiếu kỹ thuật với dữ liệu nguồn. Chưa có người thẩm định pháp lý độc lập."
   },
   "official_source_check": {
-    "state": "completed",
-    "log": "Đã tải từ Chính phủ và đối chiếu 300 trường hợp, gồm 23 trường hợp dẫn NĐ238.\nĐã đối chiếu thêm 6 phiên bản lịch sử theo NĐ100, NĐ123 và NĐ168."
+    "state": "not_run"
   },
   "tests": {
-    "run": 57,
-    "passed": 56,
+    "run": 66,
+    "passed": 65,
     "failures": 0,
     "errors": 0,
     "skipped": [

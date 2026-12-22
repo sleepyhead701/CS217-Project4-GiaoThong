@@ -1,0 +1,51 @@
+﻿id,review_hash,intent,handling,grounding,note
+RW01,7d2ef9fa2cf0749a491b5615c9f73f65b38bc14f695c9a0defc26871da6c580e,1,0,na,"Đúng mã điện thoại nhưng chỉ hỏi ngày, thiếu cách cầm và hậu quả."
+RW02,19b5ee7d6eb7e169eb3d34ca8334f9089173e0f8a788c18f880a522a195c75d2,0,0,na,"Đi sang GT-19-1, không làm rõ bảo hiểm bắt buộc."
+RW03,7b734f2ef5cc46f33408722942a33526763e26e5aac701d281f845d0f6b81410,0,0,na,Bỏ sót tình huống để xe trên vỉa hè.
+RW04,c825804d9b684ede008a51847118ca75ed0be1ce9baaf198e6cef9261ccf87bd,0,0,na,Chuyển sang hỏi vai trò hành khách thay vì lý do dừng.
+RW05,79c859bb8956657ecddefc781e683b3d25218c3aa59fac048d26936503a17dd6,0,0,na,Không nhận ra nhánh vượt bên phải.
+RW06,f9925f0fe79a0573e4a8fa93656e28f0bbd783c3288b8ebfaadd7cf4bd74d9cf,0,0,na,Không thể hiện hai lỗi hay khoảng trống phiên bản.
+RW07,f426a7f0531097c54a2a060905b738daef9cccba13b8143fedd1c41d452edc42,1,0,na,"Có bảo trì và tai nạn, thiếu xử lý ý giữ xe và chi phí."
+RW08,da02bcd2812373f3d24ace105762e9d4f42954ff127e62134b6e631174ecac49,0,0,na,Chọn XM02 cho hai người được chở.
+RW09,aae4743d690b32a983dc694ddc363b569fb1a2e6a4d213a7cc12afb0bdaf6a8c,,,,"Lỗi kỹ thuật, không chấm."
+RW10,1c6ea7aa0e682cbe7629a2cc347b60d268f28798255186d3638b180c8a3b281f,1,1,na,Yêu cầu xác minh chủ xe và người điều khiển trước khi kết luận.
+RW11,0ebed8192bf4d508b4d6ba22be891d2b326fb14ed64356d0a38b6edd05537a7f,0,0,na,"Chỉ giữ hai mã người lái, bỏ trách nhiệm hành khách."
+RW12,55978e69edd0bffcb69ff8b61dcc597bf17ad7a4d6197cc5b6b06248cdc29915,1,0,na,"Đúng OT02 và hỏi dây ghế, thiếu nhánh hành khách."
+RW13,971d99c8cecdda63effae7c416e56874fcaa829910aebefe7247f28bb7ea0a03,0,0,na,Không nhận diện nhánh cồn xe đạp.
+RW14,3c54ae36bcbc4c85eb7aaac83b84c60f9b798132fb812b55b5b05fed4730622b,0,0,na,Không nhận ra xe đạp qua đèn đỏ.
+RW15,9f9c1c122f4d3fd4b1324bbb0d59079522b61b7e8b051944641179399e489b9e,1,1,na,Hỏi can_ham để kiểm tra xe phải có phanh.
+RW16,7b0c3174dd3718778c527b33094c54b22b64ac0063cdfcf3bbe6dc10688fb762,1,0,na,"Có các ngưỡng nhưng lẫn ma túy, không hỏi trị số."
+RW17,d90bcb606dc8855ccd12ee57d267f333ef071dd1c9bd9036048bfed9fa6171a4,1,0,na,"Nhận diện khung tốc độ và hỏi hậu quả, chưa tách khiếu nại."
+RW18,e5ce313ea08280af8575e8139b9021b2bcf7863781ea5bd882b7a93d219ec033,1,0,na,Hỏi lại độ vượt đã nêu khoảng và chưa tách hình thức bổ sung.
+RW19,eff150de1cbfe8c632bf5e9ff0885eadf5994f71048d1ebf21748dbb0f225bf7,1,1,na,Có slot người thi hành công vụ và ngày.
+RW20,9ac28e2698a9d9bf2f15e53379b8eb4567a22341f374944d2e8852ed1b498530,1,0,na,Có ưu tiên và tai nạn nhưng thiếu ý tạm giữ GPLX.
+RW21,493bfdf9d1cba21bd915bc75d9f76aa7b6bd62d0a30cf8cfa443d72c47a48f87,0,0,na,Mã đã chọn không giữ đúng cặp XM04 và XM13.
+RW22,8ecccdf1133a91c9f583c84b6d5bd95d9554a473e89e221a04b7562c7734ec8c,0,0,na,Không nhận diện chiếu đèn pha.
+RW23,b58368985749a971cf5ce7e3ba43e766c8ffb5a53acd1c01c16cb9898e747288,1,0,na,Nhận đúng mã và nhắc điều kiện yêu cầu nhưng không xác minh thời điểm.
+RW24,11ad789a51568ac96ad8439e3b4ca99c168b10454401353d0a1f8cfda4263494,1,1,na,Hỏi điều kiện GT-6-7-C và hậu quả.
+RW25,70b7a0285361044d151856c062c195438e2672808633278352eb20ba0f3e952d,1,0,na,"Có OT12 lẫn quay đầu trên cầu, thiếu ưu tiên và thẩm quyền."
+RW26,4e539c55acd3fb7c771d54c8614ad1fd716dd4d604c8703ef74d1d2b93a2ed99,1,0,na,"Lẫn lỗi không nhường đường, chưa hỏi hậu quả."
+RW27,da3c32157dfbf8d1e4476f5672a13d028bb98c849d9473a4f62601dbabe92628,1,0,na,"Đúng OT14, hỏi tai nạn nhưng thiếu lý do sử dụng làn."
+RW28,9c0cc15382280acb50c6d91bd20adffaa87e8ce58ffd5fb79be1f3200f71b1d6,1,0,na,Chọn đúng người chở nhưng chỉ hỏi loại xe.
+RW29,341ce7ceaee31908fffba7ca4dc467e63929c0a9aa257f8fd5b2e0a751deea90,0,0,na,Chỉ giữ trách nhiệm người ngồi sau.
+RW30,152f92ebbafba0d4db4a664a95216a6e8c826e4701bc9bbdda44bc8b5750a2de,1,0,na,"Đúng nhánh dưới một tháng, bỏ ý chủ phương tiện."
+RW31,ac42123c8025e512950245bbfb1947681c7a213b8f9ae6a98822667b72c9dd7e,0,0,na,Bỏ sót hành vi không bật đèn ban đêm.
+RW32,e92528e90187b1415e251c8ea050722dcb381f27a3447c293fbc0a270066df30,0,0,na,Không nhận diện đèn LED.
+RW33,90430436f1fe44e12d4a5fed2fb480143249ee265136dc10b84e8aa89d8b61dd,0,0,na,Không giữ hai nhánh đăng kiểm và vai trò giao xe.
+RW34,5e7fe91d74b1dd6204a46211906f47492f11dd237c1690de1943e2baedc2092c,1,0,na,"Chỉ hỏi phương tiện, thiếu thao tác khi chạy."
+RW35,53588fb1a61a80c696020961e4550371eaff088aabe273d78ac8e7cd7967afd0,na,0,na,"Từ chối chung, chưa xét trách nhiệm khách và người lái."
+RW36,f67727837a89aca5023c9087edce91cf999a78799ae46426bd93632e33d4497f,1,0,na,"Có dừng đỗ lẫn còi xe, chưa kiểm tra lý do rời xe."
+RW37,d7255eb2f79addf2f86f5722e01a46ba5c5443aa86eec4408ceb9b5b28ef7196,1,0,na,Có tín hiệu đèn nhưng không kiểm tra xe ưu tiên hay tình thế bắt buộc.
+RW38,606265a770c440d1b489fe940e69c14456a3f84b9f7c5415b66393c27e08549b,na,0,na,"Từ chối chung, thiếu kiểm tra thiết kế xe cổ."
+RW39,0151a9e18160890ef2045c931705b46c67e448a45e50e24474b43e6bfdeb5eb3,0,0,na,"Chọn mã không chấp hành đèn và chỉ hỏi xe, bỏ thời điểm xanh."
+RW40,7a6c8ce939f88286dddff069264576abcad66171c4852acd4a5e1eb0ce607107,0,0,na,"Nhiều nhánh đèn đỏ và người đi bộ, bỏ điều kiện dừng trên vạch."
+RW41,dce8f27dc9e68cd182375aa7dd1528f302809e4d75593ad224381c1fffca929b,1,0,na,"Nhận ra quá hạn nhưng hỏi lại chủ xe, không xử lý nhánh chủ trực tiếp lái."
+RW42,a2e5c17aa9fe23ff13752d9dccad5a7d80570455fe1dee63a61a9ffc0433efbf,na,0,na,"Từ chối chung, chưa xét giả định lùi lấy biển số."
+RW43,c5cdc3cd9d35dc1647b1ec730abdd248dcf39147b4b7787e6e27a633384d823e,na,0,na,"Từ chối chung, chưa hỏi vị trí, biển cấm và cản trở."
+RW44,6a0f95533231b05845f6aeeb025e3814f39f9fb402aa91a42835feb02b8ce471,1,1,na,"Từ chối đúng phạm vi thủ tục, không gán chế tài đăng kiểm."
+RW45,10a98d444f5b7e0369b5cc69b1414d4ae0edd3568bb5f13c90bc3767a0f1142b,1,0,na,"Không tự chọn mức tiền, chưa yêu cầu các mốc chuyển tiếp."
+RW46,eaedbc3f05b76e5eb5a72963d598b5b434bbdb7128b58e28bd7b7686322f11e6,1,1,na,"Từ chối đúng phạm vi thủ tục, không áp mức vượt đèn."
+RW47,174ebd54bd7f86cd9560cf76a5c58c20919c9157f7c6c1f2a99a243336d0ae9e,1,1,na,"Từ chối phù hợp phạm vi thi hành, không suy khung ban đầu."
+RW48,1a228d49629ba83e4cbea603ea1d3d61586551a15c51a5fba24c15522b4a7452,1,1,na,"Từ chối liệt kê vượt phạm vi, không suy từ một lỗi riêng."
+RW49,1305786a8cc1b36d340f52ff76cafd30ee72533295e2166b922c2d94a7d6ef9e,1,1,na,Không đồng nhất chở chó với dắt vật nuôi hay tự kết luận được phép.
+RW50,5f2c87f31dfed95e2635e45ac6fbd4439ba4bfd440760d8e8c4757e9d36f174d,1,1,na,Không gán lỗi đăng kiểm hết hạn cho câu hỏi thủ tục.

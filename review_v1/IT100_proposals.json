@@ -1,0 +1,66 @@
+[
+  {
+    "id": "IT010",
+    "issue": "clarify_causation",
+    "original": "Lúc 23 giờ ngày 19/07/2026, tôi đi mô tô thường và bấm còi gọi bạn trong khu đông dân cư. Xe không thuộc diện ưu tiên. Hỏi mức phạt.",
+    "proposed_question": "Lúc 23 giờ ngày 19/07/2026, tôi đi mô tô thường và bấm còi gọi bạn trong khu đông dân cư. Xe không thuộc diện ưu tiên. Tôi chỉ bấm còi một lần. Việc này không gây tai nạn giao thông. Hỏi mức phạt.",
+    "alternate_branch": "168:7:10:b",
+    "preserve_existing_label_if_approved": true
+  },
+  {
+    "id": "IT012",
+    "issue": "clarify_causation",
+    "original": "Hôm 02/06/2026 tôi lái mô tô, người ngồi sau bung dù che mưa. Tôi không cầm dù. Xét riêng trách nhiệm người cầm lái thì sao?",
+    "proposed_question": "Hôm 02/06/2026 tôi lái mô tô, người ngồi sau bung dù che mưa. Tôi không cầm dù. Việc này không gây tai nạn giao thông. Xét riêng trách nhiệm người cầm lái thì sao?",
+    "alternate_branch": "168:7:10:b",
+    "preserve_existing_label_if_approved": true
+  },
+  {
+    "id": "IT014",
+    "issue": "clarify_causation",
+    "original": "Ngày 16/07/2026, giữa ban ngày tôi cho ô tô chạy xuyên hầm đường bộ mà không bật đèn chiếu gần. Mức phạt thế nào?",
+    "proposed_question": "Ngày 16/07/2026, giữa ban ngày tôi cho ô tô chạy xuyên hầm đường bộ mà không bật đèn chiếu gần. Việc này không gây tai nạn giao thông. Mức phạt thế nào?",
+    "alternate_branch": "168:6:10:b",
+    "preserve_existing_label_if_approved": true
+  },
+  {
+    "id": "IT015",
+    "issue": "clarify_causation",
+    "original": "Một đoạn đường có biển tốc độ tối thiểu 50 km/h. Ngày 27/05/2025 tôi lái ô tô chỉ 38 km/h dù đường thông thoáng và không có lý do buộc giảm tốc. Lỗi này phạt bao nhiêu?",
+    "proposed_question": "Một đoạn đường có biển tốc độ tối thiểu 50 km/h. Ngày 27/05/2025 tôi lái ô tô chỉ 38 km/h dù đường thông thoáng và không có lý do buộc giảm tốc. Việc này không gây tai nạn giao thông. Lỗi này phạt bao nhiêu?",
+    "alternate_branch": "168:6:10:b",
+    "preserve_existing_label_if_approved": true
+  },
+  {
+    "id": "IT018",
+    "issue": "clarify_causation",
+    "original": "Ngày 28/03/2026 lúc 21 giờ, tôi điều khiển mô tô trên phố ngoài hầm, không bật đèn chiếu sáng vì đường có đèn phố. Phạt thế nào?",
+    "proposed_question": "Ngày 28/03/2026 lúc 21 giờ, tôi điều khiển mô tô trên phố ngoài hầm, không bật đèn chiếu sáng vì đường có đèn phố. Việc này không gây tai nạn giao thông. Phạt thế nào?",
+    "alternate_branch": "168:7:10:b",
+    "preserve_existing_label_if_approved": true
+  },
+  {
+    "id": "IT043",
+    "issue": "clarify_causation",
+    "original": "Trưa 24/01/2026 tôi chạy mô tô qua hầm đường bộ mà không bật đèn cốt vì thấy hầm sáng. Lỗi này phạt ra sao?",
+    "proposed_question": "Trưa 24/01/2026 tôi chạy mô tô qua hầm đường bộ mà không bật đèn cốt vì thấy hầm sáng. Việc này không gây tai nạn giao thông. Lỗi này phạt ra sao?",
+    "alternate_branch": "168:7:10:b",
+    "preserve_existing_label_if_approved": true
+  },
+  {
+    "id": "IT060",
+    "issue": "clarify_causation",
+    "original": "mình chạy mô tô trong hầm đường bộ 30/06/2026 mà quên bật đèn chiếu gần, phạt nhiu z?",
+    "proposed_question": "mình chạy mô tô trong hầm đường bộ 30/06/2026 mà quên bật đèn chiếu gần, ko gây tai nạn, phạt nhiu z?",
+    "alternate_branch": "168:7:10:b",
+    "preserve_existing_label_if_approved": true
+  },
+  {
+    "id": "IT065",
+    "issue": "clarify_date",
+    "original": "Trên biên bản ngày 17/05/2026, lúc tôi lái ô tô tốc độ vượt quy định là 20,01 km/h. Không có tai nạn. Xét đúng số đo thì sao?",
+    "proposed_question": "Ngày 17/05/2026, tôi lái ô tô vượt tốc độ quy định 20,01 km/h. Không có tai nạn. Xét đúng số đo thì sao?",
+    "alternate_branch": null,
+    "preserve_existing_label_if_approved": true
+  }
+]

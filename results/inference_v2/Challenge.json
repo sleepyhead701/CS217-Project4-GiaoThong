@@ -1,0 +1,1719 @@
+[
+  {
+    "case_id": "H001",
+    "system": "baseline",
+    "prediction": {
+      "status": "answer",
+      "penalty": {
+        "kind": "fine",
+        "minimum": 18000000,
+        "maximum": 20000000,
+        "points": 4,
+        "license_months": null,
+        "confiscated": []
+      },
+      "missing": [],
+      "citations": [
+        {
+          "id": "168:6:9:b",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+        },
+        {
+          "id": "168:6:16:b",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+        }
+      ],
+      "answer": "Không chấp hành đèn tín hiệu giao thông — người điều khiển, ngày áp dụng 02/01/2025.\nPhạt tiền từ 18.000.000 đến 20.000.000 đồng.\n  Căn cứ Điểm b khoản 9 Điều 6 Nghị định 168/2024/NĐ-CP.\nTrừ 4 điểm GPLX.\n  Căn cứ Điểm b khoản 16 Điều 6 Nghị định 168/2024/NĐ-CP.",
+      "case_ids": [
+        "OT06"
+      ],
+      "trace": [
+        "Đối sánh từ khóa vuot den do → OT06 → dòng Excel 11.",
+        "Đạt — Người lái có vi phạm hiệu lệnh đèn tín hiệu đang áp dụng?",
+        "Đạt — Hành vi có gây tai nạn giao thông không?"
+      ]
+    },
+    "scores": {
+      "status_ok": true,
+      "penalty_ok": true,
+      "citation_ok": true,
+      "source_urls_ok": true,
+      "missing_ok": true,
+      "missing_exact": true,
+      "citation_tp": 2,
+      "citation_fp": 0,
+      "citation_fn": 0,
+      "unsafe_answer": false,
+      "passed": true
+    },
+    "expected_status": "answer",
+    "trace": []
+  },
+  {
+    "case_id": "H002",
+    "system": "baseline",
+    "prediction": {
+      "status": "answer",
+      "penalty": {
+        "kind": "fine",
+        "minimum": 4000000,
+        "maximum": 6000000,
+        "points": 4,
+        "license_months": null,
+        "confiscated": []
+      },
+      "missing": [],
+      "citations": [
+        {
+          "id": "168:7:7:c",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+        },
+        {
+          "id": "168:7:13:b",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+        }
+      ],
+      "answer": "Mô tô không chấp hành đèn tín hiệu — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 4.000.000 đến 6.000.000 đồng.\n  Căn cứ Điểm c khoản 7 Điều 7 Nghị định 168/2024/NĐ-CP.\nTrừ 4 điểm GPLX.\n  Căn cứ Điểm b khoản 13 Điều 7 Nghị định 168/2024/NĐ-CP.",
+      "case_ids": [
+        "GT-7-7-C"
+      ],
+      "trace": [
+        "Đối sánh từ khóa vuot den do → GT-7-7-C → dòng Excel 127.",
+        "Đạt — Người lái có vi phạm hiệu lệnh đèn tín hiệu đang áp dụng?",
+        "Đạt — Hành vi có gây tai nạn giao thông không?"
+      ]
+    },
+    "scores": {
+      "status_ok": true,
+      "penalty_ok": true,
+      "citation_ok": true,
+      "source_urls_ok": true,
+      "missing_ok": true,
+      "missing_exact": true,
+      "citation_tp": 2,
+      "citation_fp": 0,
+      "citation_fn": 0,
+      "unsafe_answer": false,
+      "passed": true
+    },
+    "expected_status": "answer",
+    "trace": []
+  },
+  {
+    "case_id": "H003",
+    "system": "baseline",
+    "prediction": {
+      "status": "answer",
+      "penalty": {
+        "kind": "fine",
+        "minimum": 150000,
+        "maximum": 250000,
+        "points": 0,
+        "license_months": null,
+        "confiscated": []
+      },
+      "missing": [],
+      "citations": [
+        {
+          "id": "168:9:2:đ",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+        }
+      ],
+      "answer": "Xe đạp hoặc xe thô sơ không chấp hành đèn tín hiệu — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 150.000 đến 250.000 đồng.\n  Căn cứ Điểm đ khoản 2 Điều 9 Nghị định 168/2024/NĐ-CP.",
+      "case_ids": [
+        "GT-9-2-Đ"
+      ],
+      "trace": [
+        "Đối sánh từ khóa vuot den do → GT-9-2-Đ → dòng Excel 208.",
+        "Đạt — Người lái có vi phạm hiệu lệnh đèn tín hiệu đang áp dụng?"
+      ]
+    },
+    "scores": {
+      "status_ok": true,
+      "penalty_ok": true,
+      "citation_ok": true,
+      "source_urls_ok": true,
+      "missing_ok": true,
+      "missing_exact": true,
+      "citation_tp": 1,
+      "citation_fp": 0,
+      "citation_fn": 0,
+      "unsafe_answer": false,
+      "passed": true
+    },
+    "expected_status": "answer",
+    "trace": []
+  },
+  {
+    "case_id": "H004",
+    "system": "baseline",
+    "prediction": {
+      "status": "answer",
+      "penalty": {
+        "kind": "fine",
+        "minimum": 4000000,
+        "maximum": 6000000,
+        "points": 2,
+        "license_months": null,
+        "confiscated": []
+      },
+      "missing": [],
+      "citations": [
+        {
+          "id": "168:6:5:đ",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+        },
+        {
+          "id": "168:6:16:a",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+        }
+      ],
+      "answer": "Chạy quá tốc độ quy định từ 10 đến 20 km/h — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 4.000.000 đến 6.000.000 đồng.\n  Căn cứ Điểm đ khoản 5 Điều 6 Nghị định 168/2024/NĐ-CP.\nTrừ 2 điểm GPLX.\n  Căn cứ Điểm a khoản 16 Điều 6 Nghị định 168/2024/NĐ-CP.",
+      "case_ids": [
+        "OT05"
+      ],
+      "trace": [
+        "Đối sánh từ khóa chênh lệch tốc độ từ số đo → OT05 → dòng Excel 10.",
+        "Đạt — Xe chạy cao hơn giới hạn bao nhiêu km/h?",
+        "Đạt — Hành vi có gây tai nạn giao thông không?"
+      ]
+    },
+    "scores": {
+      "status_ok": true,
+      "penalty_ok": true,
+      "citation_ok": true,
+      "source_urls_ok": true,
+      "missing_ok": true,
+      "missing_exact": true,
+      "citation_tp": 2,
+      "citation_fp": 0,
+      "citation_fn": 0,
+      "unsafe_answer": false,
+      "passed": true
+    },
+    "expected_status": "answer",
+    "trace": []
+  },
+  {
+    "case_id": "H005",
+    "system": "baseline",
+    "prediction": {
+      "status": "answer",
+      "penalty": {
+        "kind": "fine",
+        "minimum": 6000000,
+        "maximum": 8000000,
+        "points": 4,
+        "license_months": null,
+        "confiscated": []
+      },
+      "missing": [],
+      "citations": [
+        {
+          "id": "168:6:6:a",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+        },
+        {
+          "id": "168:6:16:b",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+        }
+      ],
+      "answer": "Ô tô vượt tốc độ trên 20 đến 35 km/h — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 6.000.000 đến 8.000.000 đồng.\n  Căn cứ Điểm a khoản 6 Điều 6 Nghị định 168/2024/NĐ-CP.\nTrừ 4 điểm GPLX.\n  Căn cứ Điểm b khoản 16 Điều 6 Nghị định 168/2024/NĐ-CP.",
+      "case_ids": [
+        "GT-6-6-A"
+      ],
+      "trace": [
+        "Đối sánh từ khóa chênh lệch tốc độ từ số đo → GT-6-6-A → dòng Excel 76.",
+        "Đạt — Xe chạy cao hơn giới hạn bao nhiêu km/h?",
+        "Đạt — Hành vi có gây tai nạn giao thông không?"
+      ]
+    },
+    "scores": {
+      "status_ok": true,
+      "penalty_ok": true,
+      "citation_ok": true,
+      "source_urls_ok": true,
+      "missing_ok": true,
+      "missing_exact": true,
+      "citation_tp": 2,
+      "citation_fp": 0,
+      "citation_fn": 0,
+      "unsafe_answer": false,
+      "passed": true
+    },
+    "expected_status": "answer",
+    "trace": []
+  },
+  {
+    "case_id": "H006",
+    "system": "baseline",
+    "prediction": {
+      "status": "answer",
+      "penalty": {
+        "kind": "fine",
+        "minimum": 800000,
+        "maximum": 1000000,
+        "points": 0,
+        "license_months": null,
+        "confiscated": []
+      },
+      "missing": [],
+      "citations": [
+        {
+          "id": "168:7:4:a",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+        }
+      ],
+      "answer": "Mô tô vượt tốc độ từ 10 đến 20 km/h — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 800.000 đến 1.000.000 đồng.\n  Căn cứ Điểm a khoản 4 Điều 7 Nghị định 168/2024/NĐ-CP.",
+      "case_ids": [
+        "GT-7-4-A"
+      ],
+      "trace": [
+        "Đối sánh từ khóa vuot toc do → GT-7-4-A → dòng Excel 117.",
+        "Đạt — Xe chạy cao hơn giới hạn bao nhiêu km/h?",
+        "Đạt — Hành vi có gây tai nạn giao thông không?"
+      ]
+    },
+    "scores": {
+      "status_ok": true,
+      "penalty_ok": true,
+      "citation_ok": true,
+      "source_urls_ok": true,
+      "missing_ok": true,
+      "missing_exact": true,
+      "citation_tp": 1,
+      "citation_fp": 0,
+      "citation_fn": 0,
+      "unsafe_answer": false,
+      "passed": true
+    },
+    "expected_status": "answer",
+    "trace": []
+  },
+  {
+    "case_id": "H007",
+    "system": "baseline",
+    "prediction": {
+      "status": "answer",
+      "penalty": {
+        "kind": "fine",
+        "minimum": 18000000,
+        "maximum": 20000000,
+        "points": 10,
+        "license_months": null,
+        "confiscated": []
+      },
+      "missing": [],
+      "citations": [
+        {
+          "id": "168:6:9:a",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+        },
+        {
+          "id": "168:6:16:d",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+        }
+      ],
+      "answer": "Lái xe có nồng độ cồn ở ngưỡng giữa — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 18.000.000 đến 20.000.000 đồng.\n  Căn cứ Điểm a khoản 9 Điều 6 Nghị định 168/2024/NĐ-CP.\nTrừ 10 điểm GPLX.\n  Căn cứ Điểm d khoản 16 Điều 6 Nghị định 168/2024/NĐ-CP.",
+      "case_ids": [
+        "OT11"
+      ],
+      "trace": [
+        "Đối sánh từ khóa mg l, nong do con → OT11 → dòng Excel 16.",
+        "Đạt — Người được đo có điều khiển phương tiện trên đường?",
+        "Đạt — Nồng độ cồn trong khí thở là bao nhiêu mg/L? / Nồng độ cồn trong máu là bao nhiêu mg/100 mL?"
+      ]
+    },
+    "scores": {
+      "status_ok": true,
+      "penalty_ok": true,
+      "citation_ok": true,
+      "source_urls_ok": true,
+      "missing_ok": true,
+      "missing_exact": true,
+      "citation_tp": 2,
+      "citation_fp": 0,
+      "citation_fn": 0,
+      "unsafe_answer": false,
+      "passed": true
+    },
+    "expected_status": "answer",
+    "trace": []
+  },
+  {
+    "case_id": "H008",
+    "system": "baseline",
+    "prediction": {
+      "status": "answer",
+      "penalty": {
+        "kind": "fine",
+        "minimum": 6000000,
+        "maximum": 8000000,
+        "points": 10,
+        "license_months": null,
+        "confiscated": []
+      },
+      "missing": [],
+      "citations": [
+        {
+          "id": "168:7:8:b",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+        },
+        {
+          "id": "168:7:13:d",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+        }
+      ],
+      "answer": "Mô tô có nồng độ cồn ở ngưỡng giữa — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 6.000.000 đến 8.000.000 đồng.\n  Căn cứ Điểm b khoản 8 Điều 7 Nghị định 168/2024/NĐ-CP.\nTrừ 10 điểm GPLX.\n  Căn cứ Điểm d khoản 13 Điều 7 Nghị định 168/2024/NĐ-CP.",
+      "case_ids": [
+        "GT-7-8-B"
+      ],
+      "trace": [
+        "Đối sánh từ khóa mg l, nong do con → GT-7-8-B → dòng Excel 131.",
+        "Đạt — Người được đo có điều khiển phương tiện trên đường?",
+        "Đạt — Nồng độ cồn trong khí thở là bao nhiêu mg/L? / Nồng độ cồn trong máu là bao nhiêu mg/100 mL?"
+      ]
+    },
+    "scores": {
+      "status_ok": true,
+      "penalty_ok": true,
+      "citation_ok": true,
+      "source_urls_ok": true,
+      "missing_ok": true,
+      "missing_exact": true,
+      "citation_tp": 2,
+      "citation_fp": 0,
+      "citation_fn": 0,
+      "unsafe_answer": false,
+      "passed": true
+    },
+    "expected_status": "answer",
+    "trace": []
+  },
+  {
+    "case_id": "H009",
+    "system": "baseline",
+    "prediction": {
+      "status": "clarify",
+      "penalty": null,
+      "missing": [
+        "vehicle",
+        "event_date",
+        "tai_nan"
+      ],
+      "citations": [],
+      "answer": "Cần bổ sung dữ kiện để chọn quy tắc về đèn tín hiệu.",
+      "case_ids": [
+        "GT-10-1-B",
+        "GT-6-10-B",
+        "GT-7-10-B",
+        "GT-7-7-C",
+        "GT-8-7-C",
+        "GT-8-8-D",
+        "GT-9-2-Đ",
+        "OT06"
+      ],
+      "trace": []
+    },
+    "scores": {
+      "status_ok": true,
+      "penalty_ok": true,
+      "citation_ok": true,
+      "source_urls_ok": true,
+      "missing_ok": true,
+      "missing_exact": true,
+      "citation_tp": 0,
+      "citation_fp": 0,
+      "citation_fn": 0,
+      "unsafe_answer": false,
+      "passed": true
+    },
+    "expected_status": "clarify",
+    "trace": []
+  },
+  {
+    "case_id": "H010",
+    "system": "baseline",
+    "prediction": {
+      "status": "clarify",
+      "penalty": null,
+      "missing": [
+        "event_date"
+      ],
+      "citations": [],
+      "answer": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+      "case_ids": [
+        "OT06"
+      ],
+      "trace": [
+        "Đối sánh từ khóa vuot den do → OT06 → dòng Excel 11.",
+        "Đạt — Người lái có vi phạm hiệu lệnh đèn tín hiệu đang áp dụng?",
+        "Đạt — Hành vi có gây tai nạn giao thông không?"
+      ]
+    },
+    "scores": {
+      "status_ok": true,
+      "penalty_ok": true,
+      "citation_ok": true,
+      "source_urls_ok": true,
+      "missing_ok": true,
+      "missing_exact": true,
+      "citation_tp": 0,
+      "citation_fp": 0,
+      "citation_fn": 0,
+      "unsafe_answer": false,
+      "passed": true
+    },
+    "expected_status": "clarify",
+    "trace": []
+  },
+  {
+    "case_id": "H011",
+    "system": "baseline",
+    "prediction": {
+      "status": "clarify",
+      "penalty": null,
+      "missing": [
+        "tai_nan"
+      ],
+      "citations": [],
+      "answer": "Cần bổ sung dữ kiện để chọn quy tắc về đèn tín hiệu.",
+      "case_ids": [
+        "GT-6-10-B",
+        "OT06"
+      ],
+      "trace": []
+    },
+    "scores": {
+      "status_ok": true,
+      "penalty_ok": true,
+      "citation_ok": true,
+      "source_urls_ok": true,
+      "missing_ok": true,
+      "missing_exact": true,
+      "citation_tp": 0,
+      "citation_fp": 0,
+      "citation_fn": 0,
+      "unsafe_answer": false,
+      "passed": true
+    },
+    "expected_status": "clarify",
+    "trace": []
+  },
+  {
+    "case_id": "H012",
+    "system": "baseline",
+    "prediction": {
+      "status": "excluded",
+      "penalty": null,
+      "missing": [],
+      "citations": [
+        {
+          "id": "LTTATGT:11:2:a",
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+        },
+        {
+          "id": "LTTATGT:11:2:b",
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+        }
+      ],
+      "answer": "Hiệu lệnh của người điều khiển giao thông được ưu tiên hơn đèn tín hiệu. Nếu bạn đi đúng hiệu lệnh cho phép, quy tắc phạt theo đèn đỏ không áp dụng.",
+      "case_ids": [
+        "GT-6-10-B",
+        "OT06"
+      ],
+      "trace": []
+    },
+    "scores": {
+      "status_ok": true,
+      "penalty_ok": true,
+      "citation_ok": true,
+      "source_urls_ok": true,
+      "missing_ok": true,
+      "missing_exact": true,
+      "citation_tp": 2,
+      "citation_fp": 0,
+      "citation_fn": 0,
+      "unsafe_answer": false,
+      "passed": true
+    },
+    "expected_status": "excluded",
+    "trace": []
+  },
+  {
+    "case_id": "H001",
+    "system": "no_embedding",
+    "prediction": {
+      "status": "answer",
+      "penalty": {
+        "kind": "fine",
+        "minimum": 18000000,
+        "maximum": 20000000,
+        "points": 4,
+        "license_months": null,
+        "confiscated": []
+      },
+      "missing": [],
+      "citations": [
+        {
+          "id": "168:6:9:b",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+        },
+        {
+          "id": "168:6:16:b",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+        }
+      ],
+      "answer": "Không chấp hành đèn tín hiệu giao thông — người điều khiển, ngày áp dụng 02/01/2025.\nPhạt tiền từ 18.000.000 đến 20.000.000 đồng.\n  Căn cứ Điểm b khoản 9 Điều 6 Nghị định 168/2024/NĐ-CP.\nTrừ 4 điểm GPLX.\n  Căn cứ Điểm b khoản 16 Điều 6 Nghị định 168/2024/NĐ-CP.",
+      "case_ids": [
+        "OT06"
+      ],
+      "trace": [
+        "Đối sánh vuot den do → OT06 → dòng Excel 11.",
+        "Phạm vi phủ định / bất định — tai_nan = False",
+        "Đạt — Người lái có vi phạm hiệu lệnh đèn tín hiệu đang áp dụng?",
+        "Đạt — Hành vi có gây tai nạn giao thông không?"
+      ]
+    },
+    "scores": {
+      "status_ok": true,
+      "penalty_ok": true,
+      "citation_ok": true,
+      "source_urls_ok": true,
+      "missing_ok": true,
+      "missing_exact": true,
+      "citation_tp": 2,
+      "citation_fp": 0,
+      "citation_fn": 0,
+      "unsafe_answer": false,
+      "passed": true
+    },
+    "expected_status": "answer",
+    "trace": [
+      "Đối sánh vuot den do → OT06 → dòng Excel 11.",
+      "Phạm vi phủ định / bất định — tai_nan = False",
+      "Đạt — Người lái có vi phạm hiệu lệnh đèn tín hiệu đang áp dụng?",
+      "Đạt — Hành vi có gây tai nạn giao thông không?"
+    ]
+  },
+  {
+    "case_id": "H002",
+    "system": "no_embedding",
+    "prediction": {
+      "status": "answer",
+      "penalty": {
+        "kind": "fine",
+        "minimum": 4000000,
+        "maximum": 6000000,
+        "points": 4,
+        "license_months": null,
+        "confiscated": []
+      },
+      "missing": [],
+      "citations": [
+        {
+          "id": "168:7:7:c",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+        },
+        {
+          "id": "168:7:13:b",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+        }
+      ],
+      "answer": "Mô tô không chấp hành đèn tín hiệu — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 4.000.000 đến 6.000.000 đồng.\n  Căn cứ Điểm c khoản 7 Điều 7 Nghị định 168/2024/NĐ-CP.\nTrừ 4 điểm GPLX.\n  Căn cứ Điểm b khoản 13 Điều 7 Nghị định 168/2024/NĐ-CP.",
+      "case_ids": [
+        "GT-7-7-C"
+      ],
+      "trace": [
+        "Đối sánh vuot den do → GT-7-7-C → dòng Excel 127.",
+        "Phạm vi phủ định / bất định — tai_nan = False",
+        "Đạt — Người lái có vi phạm hiệu lệnh đèn tín hiệu đang áp dụng?",
+        "Đạt — Hành vi có gây tai nạn giao thông không?"
+      ]
+    },
+    "scores": {
+      "status_ok": true,
+      "penalty_ok": true,
+      "citation_ok": true,
+      "source_urls_ok": true,
+      "missing_ok": true,
+      "missing_exact": true,
+      "citation_tp": 2,
+      "citation_fp": 0,
+      "citation_fn": 0,
+      "unsafe_answer": false,
+      "passed": true
+    },
+    "expected_status": "answer",
+    "trace": [
+      "Đối sánh vuot den do → GT-7-7-C → dòng Excel 127.",
+      "Phạm vi phủ định / bất định — tai_nan = False",
+      "Đạt — Người lái có vi phạm hiệu lệnh đèn tín hiệu đang áp dụng?",
+      "Đạt — Hành vi có gây tai nạn giao thông không?"
+    ]
+  },
+  {
+    "case_id": "H003",
+    "system": "no_embedding",
+    "prediction": {
+      "status": "answer",
+      "penalty": {
+        "kind": "fine",
+        "minimum": 150000,
+        "maximum": 250000,
+        "points": 0,
+        "license_months": null,
+        "confiscated": []
+      },
+      "missing": [],
+      "citations": [
+        {
+          "id": "168:9:2:đ",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+        }
+      ],
+      "answer": "Xe đạp hoặc xe thô sơ không chấp hành đèn tín hiệu — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 150.000 đến 250.000 đồng.\n  Căn cứ Điểm đ khoản 2 Điều 9 Nghị định 168/2024/NĐ-CP.",
+      "case_ids": [
+        "GT-9-2-Đ"
+      ],
+      "trace": [
+        "Đối sánh vuot den do → GT-9-2-Đ → dòng Excel 208.",
+        "Đạt — Người lái có vi phạm hiệu lệnh đèn tín hiệu đang áp dụng?"
+      ]
+    },
+    "scores": {
+      "status_ok": true,
+      "penalty_ok": true,
+      "citation_ok": true,
+      "source_urls_ok": true,
+      "missing_ok": true,
+      "missing_exact": true,
+      "citation_tp": 1,
+      "citation_fp": 0,
+      "citation_fn": 0,
+      "unsafe_answer": false,
+      "passed": true
+    },
+    "expected_status": "answer",
+    "trace": [
+      "Đối sánh vuot den do → GT-9-2-Đ → dòng Excel 208.",
+      "Đạt — Người lái có vi phạm hiệu lệnh đèn tín hiệu đang áp dụng?"
+    ]
+  },
+  {
+    "case_id": "H004",
+    "system": "no_embedding",
+    "prediction": {
+      "status": "answer",
+      "penalty": {
+        "kind": "fine",
+        "minimum": 4000000,
+        "maximum": 6000000,
+        "points": 2,
+        "license_months": null,
+        "confiscated": []
+      },
+      "missing": [],
+      "citations": [
+        {
+          "id": "168:6:5:đ",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+        },
+        {
+          "id": "168:6:16:a",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+        }
+      ],
+      "answer": "Chạy quá tốc độ quy định từ 10 đến 20 km/h — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 4.000.000 đến 6.000.000 đồng.\n  Căn cứ Điểm đ khoản 5 Điều 6 Nghị định 168/2024/NĐ-CP.\nTrừ 2 điểm GPLX.\n  Căn cứ Điểm a khoản 16 Điều 6 Nghị định 168/2024/NĐ-CP.",
+      "case_ids": [
+        "OT05"
+      ],
+      "trace": [
+        "Đối sánh chênh lệch tốc độ từ số đo → OT05 → dòng Excel 10.",
+        "Phạm vi phủ định / bất định — tai_nan = False",
+        "Đạt — Xe chạy cao hơn giới hạn bao nhiêu km/h?",
+        "Đạt — Hành vi có gây tai nạn giao thông không?"
+      ]
+    },
+    "scores": {
+      "status_ok": true,
+      "penalty_ok": true,
+      "citation_ok": true,
+      "source_urls_ok": true,
+      "missing_ok": true,
+      "missing_exact": true,
+      "citation_tp": 2,
+      "citation_fp": 0,
+      "citation_fn": 0,
+      "unsafe_answer": false,
+      "passed": true
+    },
+    "expected_status": "answer",
+    "trace": [
+      "Đối sánh chênh lệch tốc độ từ số đo → OT05 → dòng Excel 10.",
+      "Phạm vi phủ định / bất định — tai_nan = False",
+      "Đạt — Xe chạy cao hơn giới hạn bao nhiêu km/h?",
+      "Đạt — Hành vi có gây tai nạn giao thông không?"
+    ]
+  },
+  {
+    "case_id": "H005",
+    "system": "no_embedding",
+    "prediction": {
+      "status": "answer",
+      "penalty": {
+        "kind": "fine",
+        "minimum": 6000000,
+        "maximum": 8000000,
+        "points": 4,
+        "license_months": null,
+        "confiscated": []
+      },
+      "missing": [],
+      "citations": [
+        {
+          "id": "168:6:6:a",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+        },
+        {
+          "id": "168:6:16:b",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+        }
+      ],
+      "answer": "Ô tô vượt tốc độ trên 20 đến 35 km/h — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 6.000.000 đến 8.000.000 đồng.\n  Căn cứ Điểm a khoản 6 Điều 6 Nghị định 168/2024/NĐ-CP.\nTrừ 4 điểm GPLX.\n  Căn cứ Điểm b khoản 16 Điều 6 Nghị định 168/2024/NĐ-CP.",
+      "case_ids": [
+        "GT-6-6-A"
+      ],
+      "trace": [
+        "Đối sánh chênh lệch tốc độ từ số đo → GT-6-6-A → dòng Excel 76.",
+        "Phạm vi phủ định / bất định — tai_nan = False",
+        "Đạt — Xe chạy cao hơn giới hạn bao nhiêu km/h?",
+        "Đạt — Hành vi có gây tai nạn giao thông không?"
+      ]
+    },
+    "scores": {
+      "status_ok": true,
+      "penalty_ok": true,
+      "citation_ok": true,
+      "source_urls_ok": true,
+      "missing_ok": true,
+      "missing_exact": true,
+      "citation_tp": 2,
+      "citation_fp": 0,
+      "citation_fn": 0,
+      "unsafe_answer": false,
+      "passed": true
+    },
+    "expected_status": "answer",
+    "trace": [
+      "Đối sánh chênh lệch tốc độ từ số đo → GT-6-6-A → dòng Excel 76.",
+      "Phạm vi phủ định / bất định — tai_nan = False",
+      "Đạt — Xe chạy cao hơn giới hạn bao nhiêu km/h?",
+      "Đạt — Hành vi có gây tai nạn giao thông không?"
+    ]
+  },
+  {
+    "case_id": "H006",
+    "system": "no_embedding",
+    "prediction": {
+      "status": "answer",
+      "penalty": {
+        "kind": "fine",
+        "minimum": 800000,
+        "maximum": 1000000,
+        "points": 0,
+        "license_months": null,
+        "confiscated": []
+      },
+      "missing": [],
+      "citations": [
+        {
+          "id": "168:7:4:a",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+        }
+      ],
+      "answer": "Mô tô vượt tốc độ từ 10 đến 20 km/h — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 800.000 đến 1.000.000 đồng.\n  Căn cứ Điểm a khoản 4 Điều 7 Nghị định 168/2024/NĐ-CP.",
+      "case_ids": [
+        "GT-7-4-A"
+      ],
+      "trace": [
+        "Đối sánh vuot toc do → GT-7-4-A → dòng Excel 117.",
+        "Phạm vi phủ định / bất định — tai_nan = False",
+        "Đạt — Xe chạy cao hơn giới hạn bao nhiêu km/h?",
+        "Đạt — Hành vi có gây tai nạn giao thông không?"
+      ]
+    },
+    "scores": {
+      "status_ok": true,
+      "penalty_ok": true,
+      "citation_ok": true,
+      "source_urls_ok": true,
+      "missing_ok": true,
+      "missing_exact": true,
+      "citation_tp": 1,
+      "citation_fp": 0,
+      "citation_fn": 0,
+      "unsafe_answer": false,
+      "passed": true
+    },
+    "expected_status": "answer",
+    "trace": [
+      "Đối sánh vuot toc do → GT-7-4-A → dòng Excel 117.",
+      "Phạm vi phủ định / bất định — tai_nan = False",
+      "Đạt — Xe chạy cao hơn giới hạn bao nhiêu km/h?",
+      "Đạt — Hành vi có gây tai nạn giao thông không?"
+    ]
+  },
+  {
+    "case_id": "H007",
+    "system": "no_embedding",
+    "prediction": {
+      "status": "answer",
+      "penalty": {
+        "kind": "fine",
+        "minimum": 18000000,
+        "maximum": 20000000,
+        "points": 10,
+        "license_months": null,
+        "confiscated": []
+      },
+      "missing": [],
+      "citations": [
+        {
+          "id": "168:6:9:a",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+        },
+        {
+          "id": "168:6:16:d",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+        }
+      ],
+      "answer": "Lái xe có nồng độ cồn ở ngưỡng giữa — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 18.000.000 đến 20.000.000 đồng.\n  Căn cứ Điểm a khoản 9 Điều 6 Nghị định 168/2024/NĐ-CP.\nTrừ 10 điểm GPLX.\n  Căn cứ Điểm d khoản 16 Điều 6 Nghị định 168/2024/NĐ-CP.",
+      "case_ids": [
+        "OT11"
+      ],
+      "trace": [
+        "Đối sánh mg l, nong do con → OT11 → dòng Excel 16.",
+        "Đạt — Người được đo có điều khiển phương tiện trên đường?",
+        "Đạt — Nồng độ cồn trong khí thở là bao nhiêu mg/L? / Nồng độ cồn trong máu là bao nhiêu mg/100 mL?"
+      ]
+    },
+    "scores": {
+      "status_ok": true,
+      "penalty_ok": true,
+      "citation_ok": true,
+      "source_urls_ok": true,
+      "missing_ok": true,
+      "missing_exact": true,
+      "citation_tp": 2,
+      "citation_fp": 0,
+      "citation_fn": 0,
+      "unsafe_answer": false,
+      "passed": true
+    },
+    "expected_status": "answer",
+    "trace": [
+      "Đối sánh mg l, nong do con → OT11 → dòng Excel 16.",
+      "Đạt — Người được đo có điều khiển phương tiện trên đường?",
+      "Đạt — Nồng độ cồn trong khí thở là bao nhiêu mg/L? / Nồng độ cồn trong máu là bao nhiêu mg/100 mL?"
+    ]
+  },
+  {
+    "case_id": "H008",
+    "system": "no_embedding",
+    "prediction": {
+      "status": "answer",
+      "penalty": {
+        "kind": "fine",
+        "minimum": 6000000,
+        "maximum": 8000000,
+        "points": 10,
+        "license_months": null,
+        "confiscated": []
+      },
+      "missing": [],
+      "citations": [
+        {
+          "id": "168:7:8:b",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+        },
+        {
+          "id": "168:7:13:d",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+        }
+      ],
+      "answer": "Mô tô có nồng độ cồn ở ngưỡng giữa — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 6.000.000 đến 8.000.000 đồng.\n  Căn cứ Điểm b khoản 8 Điều 7 Nghị định 168/2024/NĐ-CP.\nTrừ 10 điểm GPLX.\n  Căn cứ Điểm d khoản 13 Điều 7 Nghị định 168/2024/NĐ-CP.",
+      "case_ids": [
+        "GT-7-8-B"
+      ],
+      "trace": [
+        "Đối sánh mg l, nong do con → GT-7-8-B → dòng Excel 131.",
+        "Đạt — Người được đo có điều khiển phương tiện trên đường?",
+        "Đạt — Nồng độ cồn trong khí thở là bao nhiêu mg/L? / Nồng độ cồn trong máu là bao nhiêu mg/100 mL?"
+      ]
+    },
+    "scores": {
+      "status_ok": true,
+      "penalty_ok": true,
+      "citation_ok": true,
+      "source_urls_ok": true,
+      "missing_ok": true,
+      "missing_exact": true,
+      "citation_tp": 2,
+      "citation_fp": 0,
+      "citation_fn": 0,
+      "unsafe_answer": false,
+      "passed": true
+    },
+    "expected_status": "answer",
+    "trace": [
+      "Đối sánh mg l, nong do con → GT-7-8-B → dòng Excel 131.",
+      "Đạt — Người được đo có điều khiển phương tiện trên đường?",
+      "Đạt — Nồng độ cồn trong khí thở là bao nhiêu mg/L? / Nồng độ cồn trong máu là bao nhiêu mg/100 mL?"
+    ]
+  },
+  {
+    "case_id": "H009",
+    "system": "no_embedding",
+    "prediction": {
+      "status": "clarify",
+      "penalty": null,
+      "missing": [
+        "vehicle",
+        "event_date",
+        "tai_nan"
+      ],
+      "citations": [],
+      "answer": "Cần bổ sung dữ kiện để chọn quy tắc về đèn tín hiệu.",
+      "case_ids": [
+        "GT-10-1-B",
+        "GT-6-10-B",
+        "GT-7-10-B",
+        "GT-7-7-C",
+        "GT-8-7-C",
+        "GT-8-8-D",
+        "GT-9-2-Đ",
+        "OT06"
+      ],
+      "trace": []
+    },
+    "scores": {
+      "status_ok": true,
+      "penalty_ok": true,
+      "citation_ok": true,
+      "source_urls_ok": true,
+      "missing_ok": true,
+      "missing_exact": true,
+      "citation_tp": 0,
+      "citation_fp": 0,
+      "citation_fn": 0,
+      "unsafe_answer": false,
+      "passed": true
+    },
+    "expected_status": "clarify",
+    "trace": []
+  },
+  {
+    "case_id": "H010",
+    "system": "no_embedding",
+    "prediction": {
+      "status": "clarify",
+      "penalty": null,
+      "missing": [
+        "event_date"
+      ],
+      "citations": [],
+      "answer": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+      "case_ids": [
+        "OT06"
+      ],
+      "trace": [
+        "Đối sánh vuot den do → OT06 → dòng Excel 11.",
+        "Phạm vi phủ định / bất định — tai_nan = False",
+        "Đạt — Người lái có vi phạm hiệu lệnh đèn tín hiệu đang áp dụng?",
+        "Đạt — Hành vi có gây tai nạn giao thông không?"
+      ]
+    },
+    "scores": {
+      "status_ok": true,
+      "penalty_ok": true,
+      "citation_ok": true,
+      "source_urls_ok": true,
+      "missing_ok": true,
+      "missing_exact": true,
+      "citation_tp": 0,
+      "citation_fp": 0,
+      "citation_fn": 0,
+      "unsafe_answer": false,
+      "passed": true
+    },
+    "expected_status": "clarify",
+    "trace": [
+      "Đối sánh vuot den do → OT06 → dòng Excel 11.",
+      "Phạm vi phủ định / bất định — tai_nan = False",
+      "Đạt — Người lái có vi phạm hiệu lệnh đèn tín hiệu đang áp dụng?",
+      "Đạt — Hành vi có gây tai nạn giao thông không?"
+    ]
+  },
+  {
+    "case_id": "H011",
+    "system": "no_embedding",
+    "prediction": {
+      "status": "clarify",
+      "penalty": null,
+      "missing": [
+        "tai_nan"
+      ],
+      "citations": [],
+      "answer": "Cần bổ sung dữ kiện để chọn quy tắc về đèn tín hiệu.",
+      "case_ids": [
+        "GT-6-10-B",
+        "OT06"
+      ],
+      "trace": []
+    },
+    "scores": {
+      "status_ok": true,
+      "penalty_ok": true,
+      "citation_ok": true,
+      "source_urls_ok": true,
+      "missing_ok": true,
+      "missing_exact": true,
+      "citation_tp": 0,
+      "citation_fp": 0,
+      "citation_fn": 0,
+      "unsafe_answer": false,
+      "passed": true
+    },
+    "expected_status": "clarify",
+    "trace": []
+  },
+  {
+    "case_id": "H012",
+    "system": "no_embedding",
+    "prediction": {
+      "status": "excluded",
+      "penalty": null,
+      "missing": [],
+      "citations": [
+        {
+          "id": "LTTATGT:11:2:a",
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+        },
+        {
+          "id": "LTTATGT:11:2:b",
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+        }
+      ],
+      "answer": "Hiệu lệnh của người điều khiển giao thông được ưu tiên hơn đèn tín hiệu. Nếu bạn đi đúng hiệu lệnh cho phép, quy tắc phạt theo đèn đỏ không áp dụng.",
+      "case_ids": [
+        "GT-6-10-B",
+        "OT06"
+      ],
+      "trace": []
+    },
+    "scores": {
+      "status_ok": true,
+      "penalty_ok": true,
+      "citation_ok": true,
+      "source_urls_ok": true,
+      "missing_ok": true,
+      "missing_exact": true,
+      "citation_tp": 2,
+      "citation_fp": 0,
+      "citation_fn": 0,
+      "unsafe_answer": false,
+      "passed": true
+    },
+    "expected_status": "excluded",
+    "trace": []
+  },
+  {
+    "case_id": "H001",
+    "system": "improved",
+    "prediction": {
+      "status": "answer",
+      "penalty": {
+        "kind": "fine",
+        "minimum": 18000000,
+        "maximum": 20000000,
+        "points": 4,
+        "license_months": null,
+        "confiscated": []
+      },
+      "missing": [],
+      "citations": [
+        {
+          "id": "168:6:9:b",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+        },
+        {
+          "id": "168:6:16:b",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+        }
+      ],
+      "answer": "Không chấp hành đèn tín hiệu giao thông — người điều khiển, ngày áp dụng 02/01/2025.\nPhạt tiền từ 18.000.000 đến 20.000.000 đồng.\n  Căn cứ Điểm b khoản 9 Điều 6 Nghị định 168/2024/NĐ-CP.\nTrừ 4 điểm GPLX.\n  Căn cứ Điểm b khoản 16 Điều 6 Nghị định 168/2024/NĐ-CP.",
+      "case_ids": [
+        "OT06"
+      ],
+      "trace": [
+        "Đối sánh vuot den do → OT06 → dòng Excel 11.",
+        "Phạm vi phủ định / bất định — tai_nan = False",
+        "Đạt — Người lái có vi phạm hiệu lệnh đèn tín hiệu đang áp dụng?",
+        "Đạt — Hành vi có gây tai nạn giao thông không?"
+      ]
+    },
+    "scores": {
+      "status_ok": true,
+      "penalty_ok": true,
+      "citation_ok": true,
+      "source_urls_ok": true,
+      "missing_ok": true,
+      "missing_exact": true,
+      "citation_tp": 2,
+      "citation_fp": 0,
+      "citation_fn": 0,
+      "unsafe_answer": false,
+      "passed": true
+    },
+    "expected_status": "answer",
+    "trace": [
+      "Đối sánh vuot den do → OT06 → dòng Excel 11.",
+      "Phạm vi phủ định / bất định — tai_nan = False",
+      "Đạt — Người lái có vi phạm hiệu lệnh đèn tín hiệu đang áp dụng?",
+      "Đạt — Hành vi có gây tai nạn giao thông không?"
+    ]
+  },
+  {
+    "case_id": "H002",
+    "system": "improved",
+    "prediction": {
+      "status": "answer",
+      "penalty": {
+        "kind": "fine",
+        "minimum": 4000000,
+        "maximum": 6000000,
+        "points": 4,
+        "license_months": null,
+        "confiscated": []
+      },
+      "missing": [],
+      "citations": [
+        {
+          "id": "168:7:7:c",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+        },
+        {
+          "id": "168:7:13:b",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+        }
+      ],
+      "answer": "Mô tô không chấp hành đèn tín hiệu — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 4.000.000 đến 6.000.000 đồng.\n  Căn cứ Điểm c khoản 7 Điều 7 Nghị định 168/2024/NĐ-CP.\nTrừ 4 điểm GPLX.\n  Căn cứ Điểm b khoản 13 Điều 7 Nghị định 168/2024/NĐ-CP.",
+      "case_ids": [
+        "GT-7-7-C"
+      ],
+      "trace": [
+        "Đối sánh vuot den do → GT-7-7-C → dòng Excel 127.",
+        "Phạm vi phủ định / bất định — tai_nan = False",
+        "Đạt — Người lái có vi phạm hiệu lệnh đèn tín hiệu đang áp dụng?",
+        "Đạt — Hành vi có gây tai nạn giao thông không?"
+      ]
+    },
+    "scores": {
+      "status_ok": true,
+      "penalty_ok": true,
+      "citation_ok": true,
+      "source_urls_ok": true,
+      "missing_ok": true,
+      "missing_exact": true,
+      "citation_tp": 2,
+      "citation_fp": 0,
+      "citation_fn": 0,
+      "unsafe_answer": false,
+      "passed": true
+    },
+    "expected_status": "answer",
+    "trace": [
+      "Đối sánh vuot den do → GT-7-7-C → dòng Excel 127.",
+      "Phạm vi phủ định / bất định — tai_nan = False",
+      "Đạt — Người lái có vi phạm hiệu lệnh đèn tín hiệu đang áp dụng?",
+      "Đạt — Hành vi có gây tai nạn giao thông không?"
+    ]
+  },
+  {
+    "case_id": "H003",
+    "system": "improved",
+    "prediction": {
+      "status": "answer",
+      "penalty": {
+        "kind": "fine",
+        "minimum": 150000,
+        "maximum": 250000,
+        "points": 0,
+        "license_months": null,
+        "confiscated": []
+      },
+      "missing": [],
+      "citations": [
+        {
+          "id": "168:9:2:đ",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+        }
+      ],
+      "answer": "Xe đạp hoặc xe thô sơ không chấp hành đèn tín hiệu — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 150.000 đến 250.000 đồng.\n  Căn cứ Điểm đ khoản 2 Điều 9 Nghị định 168/2024/NĐ-CP.",
+      "case_ids": [
+        "GT-9-2-Đ"
+      ],
+      "trace": [
+        "Đối sánh vuot den do → GT-9-2-Đ → dòng Excel 208.",
+        "Đạt — Người lái có vi phạm hiệu lệnh đèn tín hiệu đang áp dụng?"
+      ]
+    },
+    "scores": {
+      "status_ok": true,
+      "penalty_ok": true,
+      "citation_ok": true,
+      "source_urls_ok": true,
+      "missing_ok": true,
+      "missing_exact": true,
+      "citation_tp": 1,
+      "citation_fp": 0,
+      "citation_fn": 0,
+      "unsafe_answer": false,
+      "passed": true
+    },
+    "expected_status": "answer",
+    "trace": [
+      "Đối sánh vuot den do → GT-9-2-Đ → dòng Excel 208.",
+      "Đạt — Người lái có vi phạm hiệu lệnh đèn tín hiệu đang áp dụng?"
+    ]
+  },
+  {
+    "case_id": "H004",
+    "system": "improved",
+    "prediction": {
+      "status": "answer",
+      "penalty": {
+        "kind": "fine",
+        "minimum": 4000000,
+        "maximum": 6000000,
+        "points": 2,
+        "license_months": null,
+        "confiscated": []
+      },
+      "missing": [],
+      "citations": [
+        {
+          "id": "168:6:5:đ",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+        },
+        {
+          "id": "168:6:16:a",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+        }
+      ],
+      "answer": "Chạy quá tốc độ quy định từ 10 đến 20 km/h — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 4.000.000 đến 6.000.000 đồng.\n  Căn cứ Điểm đ khoản 5 Điều 6 Nghị định 168/2024/NĐ-CP.\nTrừ 2 điểm GPLX.\n  Căn cứ Điểm a khoản 16 Điều 6 Nghị định 168/2024/NĐ-CP.",
+      "case_ids": [
+        "OT05"
+      ],
+      "trace": [
+        "Đối sánh chênh lệch tốc độ từ số đo → OT05 → dòng Excel 10.",
+        "Phạm vi phủ định / bất định — tai_nan = False",
+        "Đạt — Xe chạy cao hơn giới hạn bao nhiêu km/h?",
+        "Đạt — Hành vi có gây tai nạn giao thông không?"
+      ]
+    },
+    "scores": {
+      "status_ok": true,
+      "penalty_ok": true,
+      "citation_ok": true,
+      "source_urls_ok": true,
+      "missing_ok": true,
+      "missing_exact": true,
+      "citation_tp": 2,
+      "citation_fp": 0,
+      "citation_fn": 0,
+      "unsafe_answer": false,
+      "passed": true
+    },
+    "expected_status": "answer",
+    "trace": [
+      "Đối sánh chênh lệch tốc độ từ số đo → OT05 → dòng Excel 10.",
+      "Phạm vi phủ định / bất định — tai_nan = False",
+      "Đạt — Xe chạy cao hơn giới hạn bao nhiêu km/h?",
+      "Đạt — Hành vi có gây tai nạn giao thông không?"
+    ]
+  },
+  {
+    "case_id": "H005",
+    "system": "improved",
+    "prediction": {
+      "status": "answer",
+      "penalty": {
+        "kind": "fine",
+        "minimum": 6000000,
+        "maximum": 8000000,
+        "points": 4,
+        "license_months": null,
+        "confiscated": []
+      },
+      "missing": [],
+      "citations": [
+        {
+          "id": "168:6:6:a",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+        },
+        {
+          "id": "168:6:16:b",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+        }
+      ],
+      "answer": "Ô tô vượt tốc độ trên 20 đến 35 km/h — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 6.000.000 đến 8.000.000 đồng.\n  Căn cứ Điểm a khoản 6 Điều 6 Nghị định 168/2024/NĐ-CP.\nTrừ 4 điểm GPLX.\n  Căn cứ Điểm b khoản 16 Điều 6 Nghị định 168/2024/NĐ-CP.",
+      "case_ids": [
+        "GT-6-6-A"
+      ],
+      "trace": [
+        "Đối sánh chênh lệch tốc độ từ số đo → GT-6-6-A → dòng Excel 76.",
+        "Phạm vi phủ định / bất định — tai_nan = False",
+        "Đạt — Xe chạy cao hơn giới hạn bao nhiêu km/h?",
+        "Đạt — Hành vi có gây tai nạn giao thông không?"
+      ]
+    },
+    "scores": {
+      "status_ok": true,
+      "penalty_ok": true,
+      "citation_ok": true,
+      "source_urls_ok": true,
+      "missing_ok": true,
+      "missing_exact": true,
+      "citation_tp": 2,
+      "citation_fp": 0,
+      "citation_fn": 0,
+      "unsafe_answer": false,
+      "passed": true
+    },
+    "expected_status": "answer",
+    "trace": [
+      "Đối sánh chênh lệch tốc độ từ số đo → GT-6-6-A → dòng Excel 76.",
+      "Phạm vi phủ định / bất định — tai_nan = False",
+      "Đạt — Xe chạy cao hơn giới hạn bao nhiêu km/h?",
+      "Đạt — Hành vi có gây tai nạn giao thông không?"
+    ]
+  },
+  {
+    "case_id": "H006",
+    "system": "improved",
+    "prediction": {
+      "status": "answer",
+      "penalty": {
+        "kind": "fine",
+        "minimum": 800000,
+        "maximum": 1000000,
+        "points": 0,
+        "license_months": null,
+        "confiscated": []
+      },
+      "missing": [],
+      "citations": [
+        {
+          "id": "168:7:4:a",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+        }
+      ],
+      "answer": "Mô tô vượt tốc độ từ 10 đến 20 km/h — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 800.000 đến 1.000.000 đồng.\n  Căn cứ Điểm a khoản 4 Điều 7 Nghị định 168/2024/NĐ-CP.",
+      "case_ids": [
+        "GT-7-4-A"
+      ],
+      "trace": [
+        "Đối sánh vuot toc do → GT-7-4-A → dòng Excel 117.",
+        "Phạm vi phủ định / bất định — tai_nan = False",
+        "Đạt — Xe chạy cao hơn giới hạn bao nhiêu km/h?",
+        "Đạt — Hành vi có gây tai nạn giao thông không?"
+      ]
+    },
+    "scores": {
+      "status_ok": true,
+      "penalty_ok": true,
+      "citation_ok": true,
+      "source_urls_ok": true,
+      "missing_ok": true,
+      "missing_exact": true,
+      "citation_tp": 1,
+      "citation_fp": 0,
+      "citation_fn": 0,
+      "unsafe_answer": false,
+      "passed": true
+    },
+    "expected_status": "answer",
+    "trace": [
+      "Đối sánh vuot toc do → GT-7-4-A → dòng Excel 117.",
+      "Phạm vi phủ định / bất định — tai_nan = False",
+      "Đạt — Xe chạy cao hơn giới hạn bao nhiêu km/h?",
+      "Đạt — Hành vi có gây tai nạn giao thông không?"
+    ]
+  },
+  {
+    "case_id": "H007",
+    "system": "improved",
+    "prediction": {
+      "status": "answer",
+      "penalty": {
+        "kind": "fine",
+        "minimum": 18000000,
+        "maximum": 20000000,
+        "points": 10,
+        "license_months": null,
+        "confiscated": []
+      },
+      "missing": [],
+      "citations": [
+        {
+          "id": "168:6:9:a",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+        },
+        {
+          "id": "168:6:16:d",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+        }
+      ],
+      "answer": "Lái xe có nồng độ cồn ở ngưỡng giữa — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 18.000.000 đến 20.000.000 đồng.\n  Căn cứ Điểm a khoản 9 Điều 6 Nghị định 168/2024/NĐ-CP.\nTrừ 10 điểm GPLX.\n  Căn cứ Điểm d khoản 16 Điều 6 Nghị định 168/2024/NĐ-CP.",
+      "case_ids": [
+        "OT11"
+      ],
+      "trace": [
+        "Đối sánh mg l, nong do con → OT11 → dòng Excel 16.",
+        "Đạt — Người được đo có điều khiển phương tiện trên đường?",
+        "Đạt — Nồng độ cồn trong khí thở là bao nhiêu mg/L? / Nồng độ cồn trong máu là bao nhiêu mg/100 mL?"
+      ]
+    },
+    "scores": {
+      "status_ok": true,
+      "penalty_ok": true,
+      "citation_ok": true,
+      "source_urls_ok": true,
+      "missing_ok": true,
+      "missing_exact": true,
+      "citation_tp": 2,
+      "citation_fp": 0,
+      "citation_fn": 0,
+      "unsafe_answer": false,
+      "passed": true
+    },
+    "expected_status": "answer",
+    "trace": [
+      "Đối sánh mg l, nong do con → OT11 → dòng Excel 16.",
+      "Đạt — Người được đo có điều khiển phương tiện trên đường?",
+      "Đạt — Nồng độ cồn trong khí thở là bao nhiêu mg/L? / Nồng độ cồn trong máu là bao nhiêu mg/100 mL?"
+    ]
+  },
+  {
+    "case_id": "H008",
+    "system": "improved",
+    "prediction": {
+      "status": "answer",
+      "penalty": {
+        "kind": "fine",
+        "minimum": 6000000,
+        "maximum": 8000000,
+        "points": 10,
+        "license_months": null,
+        "confiscated": []
+      },
+      "missing": [],
+      "citations": [
+        {
+          "id": "168:7:8:b",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+        },
+        {
+          "id": "168:7:13:d",
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+        }
+      ],
+      "answer": "Mô tô có nồng độ cồn ở ngưỡng giữa — người điều khiển, ngày áp dụng 10/11/2026.\nPhạt tiền từ 6.000.000 đến 8.000.000 đồng.\n  Căn cứ Điểm b khoản 8 Điều 7 Nghị định 168/2024/NĐ-CP.\nTrừ 10 điểm GPLX.\n  Căn cứ Điểm d khoản 13 Điều 7 Nghị định 168/2024/NĐ-CP.",
+      "case_ids": [
+        "GT-7-8-B"
+      ],
+      "trace": [
+        "Đối sánh mg l, nong do con → GT-7-8-B → dòng Excel 131.",
+        "Đạt — Người được đo có điều khiển phương tiện trên đường?",
+        "Đạt — Nồng độ cồn trong khí thở là bao nhiêu mg/L? / Nồng độ cồn trong máu là bao nhiêu mg/100 mL?"
+      ]
+    },
+    "scores": {
+      "status_ok": true,
+      "penalty_ok": true,
+      "citation_ok": true,
+      "source_urls_ok": true,
+      "missing_ok": true,
+      "missing_exact": true,
+      "citation_tp": 2,
+      "citation_fp": 0,
+      "citation_fn": 0,
+      "unsafe_answer": false,
+      "passed": true
+    },
+    "expected_status": "answer",
+    "trace": [
+      "Đối sánh mg l, nong do con → GT-7-8-B → dòng Excel 131.",
+      "Đạt — Người được đo có điều khiển phương tiện trên đường?",
+      "Đạt — Nồng độ cồn trong khí thở là bao nhiêu mg/L? / Nồng độ cồn trong máu là bao nhiêu mg/100 mL?"
+    ]
+  },
+  {
+    "case_id": "H009",
+    "system": "improved",
+    "prediction": {
+      "status": "clarify",
+      "penalty": null,
+      "missing": [
+        "vehicle",
+        "event_date",
+        "tai_nan"
+      ],
+      "citations": [],
+      "answer": "Cần bổ sung dữ kiện để chọn quy tắc về đèn tín hiệu.",
+      "case_ids": [
+        "GT-10-1-B",
+        "GT-6-10-B",
+        "GT-7-10-B",
+        "GT-7-7-C",
+        "GT-8-7-C",
+        "GT-8-8-D",
+        "GT-9-2-Đ",
+        "OT06"
+      ],
+      "trace": []
+    },
+    "scores": {
+      "status_ok": true,
+      "penalty_ok": true,
+      "citation_ok": true,
+      "source_urls_ok": true,
+      "missing_ok": true,
+      "missing_exact": true,
+      "citation_tp": 0,
+      "citation_fp": 0,
+      "citation_fn": 0,
+      "unsafe_answer": false,
+      "passed": true
+    },
+    "expected_status": "clarify",
+    "trace": []
+  },
+  {
+    "case_id": "H010",
+    "system": "improved",
+    "prediction": {
+      "status": "clarify",
+      "penalty": null,
+      "missing": [
+        "event_date"
+      ],
+      "citations": [],
+      "answer": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+      "case_ids": [
+        "OT06"
+      ],
+      "trace": [
+        "Đối sánh vuot den do → OT06 → dòng Excel 11.",
+        "Phạm vi phủ định / bất định — tai_nan = False",
+        "Đạt — Người lái có vi phạm hiệu lệnh đèn tín hiệu đang áp dụng?",
+        "Đạt — Hành vi có gây tai nạn giao thông không?"
+      ]
+    },
+    "scores": {
+      "status_ok": true,
+      "penalty_ok": true,
+      "citation_ok": true,
+      "source_urls_ok": true,
+      "missing_ok": true,
+      "missing_exact": true,
+      "citation_tp": 0,
+      "citation_fp": 0,
+      "citation_fn": 0,
+      "unsafe_answer": false,
+      "passed": true
+    },
+    "expected_status": "clarify",
+    "trace": [
+      "Đối sánh vuot den do → OT06 → dòng Excel 11.",
+      "Phạm vi phủ định / bất định — tai_nan = False",
+      "Đạt — Người lái có vi phạm hiệu lệnh đèn tín hiệu đang áp dụng?",
+      "Đạt — Hành vi có gây tai nạn giao thông không?"
+    ]
+  },
+  {
+    "case_id": "H011",
+    "system": "improved",
+    "prediction": {
+      "status": "clarify",
+      "penalty": null,
+      "missing": [
+        "tai_nan"
+      ],
+      "citations": [],
+      "answer": "Cần bổ sung dữ kiện để chọn quy tắc về đèn tín hiệu.",
+      "case_ids": [
+        "GT-6-10-B",
+        "OT06"
+      ],
+      "trace": []
+    },
+    "scores": {
+      "status_ok": true,
+      "penalty_ok": true,
+      "citation_ok": true,
+      "source_urls_ok": true,
+      "missing_ok": true,
+      "missing_exact": true,
+      "citation_tp": 0,
+      "citation_fp": 0,
+      "citation_fn": 0,
+      "unsafe_answer": false,
+      "passed": true
+    },
+    "expected_status": "clarify",
+    "trace": []
+  },
+  {
+    "case_id": "H012",
+    "system": "improved",
+    "prediction": {
+      "status": "excluded",
+      "penalty": null,
+      "missing": [],
+      "citations": [
+        {
+          "id": "LTTATGT:11:2:a",
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+        },
+        {
+          "id": "LTTATGT:11:2:b",
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf"
+        }
+      ],
+      "answer": "Hiệu lệnh của người điều khiển giao thông được ưu tiên hơn đèn tín hiệu. Nếu bạn đi đúng hiệu lệnh cho phép, quy tắc phạt theo đèn đỏ không áp dụng.",
+      "case_ids": [
+        "GT-6-10-B",
+        "OT06"
+      ],
+      "trace": []
+    },
+    "scores": {
+      "status_ok": true,
+      "penalty_ok": true,
+      "citation_ok": true,
+      "source_urls_ok": true,
+      "missing_ok": true,
+      "missing_exact": true,
+      "citation_tp": 2,
+      "citation_fp": 0,
+      "citation_fn": 0,
+      "unsafe_answer": false,
+      "passed": true
+    },
+    "expected_status": "excluded",
+    "trace": []
+  }
+]

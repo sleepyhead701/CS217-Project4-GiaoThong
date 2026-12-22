@@ -1,0 +1,6 @@
+﻿config,baseline,official,delta_pp,reused
+Rule-based,24,35,11,False
+LLM-only Gemini,11,11,0,True
+LLM-only GPT,4,4,0,True
+Hybrid Gemini,65,81,16,False
+Hybrid GPT,36,41,5,False

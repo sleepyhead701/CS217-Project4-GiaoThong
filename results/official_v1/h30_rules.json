@@ -1,0 +1,672 @@
+{
+  "configuration": {
+    "release": "f0bcf90647918fb71780c0b47ffe3ab2a4926f6e2305d449bc0aef5d875aa494"
+  },
+  "records": [
+    {
+      "case_id": "H001",
+      "system": "rules",
+      "model": "",
+      "state": "completed",
+      "seconds": 2.197872399992775,
+      "prediction": {
+        "status": "no_data",
+        "penalty": null,
+        "missing": [],
+        "citations": [],
+        "answer": "Không có dữ liệu về hành vi được hỏi trong bộ 300 trường hợp.",
+        "case_ids": [],
+        "trace": []
+      }
+    },
+    {
+      "case_id": "H002",
+      "system": "rules",
+      "model": "",
+      "state": "completed",
+      "seconds": 0.004968799999915063,
+      "prediction": {
+        "status": "clarify",
+        "penalty": null,
+        "missing": [
+          "khong_nhuong_vuot"
+        ],
+        "citations": [],
+        "answer": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+        "case_ids": [
+          "OT13"
+        ],
+        "trace": [
+          "Đối sánh xe sau xin vuot → OT13 → dòng Excel 18.",
+          "Phạm vi phủ định / bất định — tai_nan = False",
+          "Thiếu dữ kiện — Có xe xin vượt, đủ điều kiện an toàn để nhường, nhưng người lái không nhường?",
+          "Đạt — Hành vi có gây tai nạn giao thông không?"
+        ]
+      }
+    },
+    {
+      "case_id": "H003",
+      "system": "rules",
+      "model": "",
+      "state": "completed",
+      "seconds": 0.005973300023470074,
+      "prediction": {
+        "status": "clarify",
+        "penalty": null,
+        "missing": [
+          "confirm:GT-6-4-A:1"
+        ],
+        "citations": [],
+        "answer": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+        "case_ids": [
+          "GT-6-4-A"
+        ],
+        "trace": [
+          "Đối sánh LSA cosine=0.940 → GT-6-4-A → dòng Excel 53.",
+          "Thiếu dữ kiện — Xác nhận điều kiện Tại trạm thu phí, xe không gắn thẻ đầu cuối đi vào làn dành riêng cho thu phí điện tử không dừng"
+        ]
+      }
+    },
+    {
+      "case_id": "H004",
+      "system": "rules",
+      "model": "",
+      "state": "completed",
+      "seconds": 0.004406999971251935,
+      "prediction": {
+        "status": "no_data",
+        "penalty": null,
+        "missing": [],
+        "citations": [],
+        "answer": "Không có dữ liệu về hành vi được hỏi trong bộ 300 trường hợp.",
+        "case_ids": [],
+        "trace": []
+      }
+    },
+    {
+      "case_id": "H005",
+      "system": "rules",
+      "model": "",
+      "state": "completed",
+      "seconds": 0.0056853999849408865,
+      "prediction": {
+        "status": "answer",
+        "penalty": {
+          "kind": "fine",
+          "minimum": 400000,
+          "maximum": 600000,
+          "points": 0,
+          "license_months": null,
+          "confiscated": []
+        },
+        "missing": [],
+        "citations": [
+          {
+            "id": "168:7:2:b",
+            "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm"
+          }
+        ],
+        "answer": "Mô tô vượt tốc độ từ 5 đến dưới 10 km/h — người điều khiển, ngày áp dụng 28/08/2025.\nPhạt tiền từ 400.000 đến 600.000 đồng.\n  Căn cứ Điểm b khoản 2 Điều 7 Nghị định 168/2024/NĐ-CP.",
+        "case_ids": [
+          "GT-7-2-B"
+        ],
+        "trace": [
+          "Đối sánh chênh lệch tốc độ từ số đo → GT-7-2-B → dòng Excel 101.",
+          "Phạm vi phủ định / bất định — tai_nan = False",
+          "Đạt — Xe chạy cao hơn giới hạn bao nhiêu km/h?",
+          "Đạt — Hành vi có gây tai nạn giao thông không?"
+        ]
+      }
+    },
+    {
+      "case_id": "H006",
+      "system": "rules",
+      "model": "",
+      "state": "completed",
+      "seconds": 0.003942199982702732,
+      "prediction": {
+        "status": "clarify",
+        "penalty": null,
+        "missing": [
+          "bam_ngoai"
+        ],
+        "citations": [],
+        "answer": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+        "case_ids": [
+          "GT-6-5-P"
+        ],
+        "trace": [
+          "Đối sánh du bam ben ngoai → GT-6-5-P → dòng Excel 75.",
+          "Thiếu dữ kiện — Người lái để người khác nằm, ngồi hoặc đu bám bên ngoài ô tô đang chạy?"
+        ]
+      }
+    },
+    {
+      "case_id": "H007",
+      "system": "rules",
+      "model": "",
+      "state": "completed",
+      "seconds": 0.004301799985114485,
+      "prediction": {
+        "status": "no_data",
+        "penalty": null,
+        "missing": [],
+        "citations": [],
+        "answer": "Không có dữ liệu về hành vi được hỏi trong bộ 300 trường hợp.",
+        "case_ids": [],
+        "trace": []
+      }
+    },
+    {
+      "case_id": "H008",
+      "system": "rules",
+      "model": "",
+      "state": "completed",
+      "seconds": 0.006160000048112124,
+      "prediction": {
+        "status": "clarify",
+        "penalty": null,
+        "missing": [
+          "confirm:GT-6-1-D:1"
+        ],
+        "citations": [],
+        "answer": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+        "case_ids": [
+          "GT-6-1-D"
+        ],
+        "trace": [
+          "Đối sánh LSA cosine=0.600 → GT-6-1-D → dòng Excel 38.",
+          "Thiếu dữ kiện — Xác nhận điều kiện Ô tô đang kéo xe khác nhưng thiếu biển báo ở đầu xe kéo hoặc đuôi xe được kéo theo quy định"
+        ]
+      }
+    },
+    {
+      "case_id": "H009",
+      "system": "rules",
+      "model": "",
+      "state": "completed",
+      "seconds": 0.00453090004157275,
+      "prediction": {
+        "status": "no_data",
+        "penalty": null,
+        "missing": [],
+        "citations": [],
+        "answer": "Không có dữ liệu về hành vi được hỏi trong bộ 300 trường hợp.",
+        "case_ids": [],
+        "trace": []
+      }
+    },
+    {
+      "case_id": "H010",
+      "system": "rules",
+      "model": "",
+      "state": "completed",
+      "seconds": 0.004897699982393533,
+      "prediction": {
+        "status": "clarify",
+        "penalty": null,
+        "missing": [
+          "nhuong_nguoc"
+        ],
+        "citations": [],
+        "answer": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+        "case_ids": [
+          "GT-6-5-M"
+        ],
+        "trace": [
+          "Đối sánh nhuong xe nguoc chieu → GT-6-5-M → dòng Excel 72.",
+          "Thiếu dữ kiện — Khi rẽ, không nhường xe ngược chiều có quyền đi trước?"
+        ]
+      }
+    },
+    {
+      "case_id": "H011",
+      "system": "rules",
+      "model": "",
+      "state": "completed",
+      "seconds": 0.006117099954281002,
+      "prediction": {
+        "status": "clarify",
+        "penalty": null,
+        "missing": [
+          "confirm:GT-7-2-E:1"
+        ],
+        "citations": [],
+        "answer": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+        "case_ids": [
+          "GT-7-2-E"
+        ],
+        "trace": [
+          "Đối sánh LSA cosine=0.799 → GT-7-2-E → dòng Excel 104.",
+          "Phạm vi phủ định / bất định — tai_nan = False",
+          "Thiếu dữ kiện — Xác nhận điều kiện Người lái dừng xe trên phần đường dành cho người đi bộ qua đường",
+          "Đạt — Hành vi có gây tai nạn giao thông không?"
+        ]
+      }
+    },
+    {
+      "case_id": "H012",
+      "system": "rules",
+      "model": "",
+      "state": "completed",
+      "seconds": 0.005438800028059632,
+      "prediction": {
+        "status": "clarify",
+        "penalty": null,
+        "missing": [
+          "vuot_toc_do",
+          "tai_nan"
+        ],
+        "citations": [],
+        "answer": "Cần bổ sung dữ kiện để chọn khung vượt tốc độ.",
+        "case_ids": [
+          "GT-7-10-A",
+          "GT-7-2-B",
+          "GT-7-4-A",
+          "GT-7-8-A"
+        ],
+        "trace": []
+      }
+    },
+    {
+      "case_id": "H013",
+      "system": "rules",
+      "model": "",
+      "state": "completed",
+      "seconds": 0.004595999955199659,
+      "prediction": {
+        "status": "no_data",
+        "penalty": null,
+        "missing": [],
+        "citations": [],
+        "answer": "Không có dữ liệu về hành vi được hỏi trong bộ 300 trường hợp.",
+        "case_ids": [],
+        "trace": []
+      }
+    },
+    {
+      "case_id": "H014",
+      "system": "rules",
+      "model": "",
+      "state": "completed",
+      "seconds": 0.0064922000165097415,
+      "prediction": {
+        "status": "clarify",
+        "penalty": null,
+        "missing": [
+          "do_cau"
+        ],
+        "citations": [],
+        "answer": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+        "case_ids": [
+          "GT-9-1-K"
+        ],
+        "trace": [
+          "Đối sánh LSA cosine=0.759 → GT-9-1-K → dòng Excel 197.",
+          "Thiếu dữ kiện — Đỗ xe trên cầu gây cản trở lưu thông?"
+        ]
+      }
+    },
+    {
+      "case_id": "H015",
+      "system": "rules",
+      "model": "",
+      "state": "completed",
+      "seconds": 0.004805199976544827,
+      "prediction": {
+        "status": "no_data",
+        "penalty": null,
+        "missing": [],
+        "citations": [],
+        "answer": "Không có dữ liệu về hành vi được hỏi trong bộ 300 trường hợp.",
+        "case_ids": [],
+        "trace": []
+      }
+    },
+    {
+      "case_id": "H016",
+      "system": "rules",
+      "model": "",
+      "state": "completed",
+      "seconds": 0.005101100017782301,
+      "prediction": {
+        "status": "clarify",
+        "penalty": null,
+        "missing": [
+          "chuyen_lan_sat"
+        ],
+        "citations": [],
+        "answer": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+        "case_ids": [
+          "OT07"
+        ],
+        "trace": [
+          "Đối sánh chuyen lan → OT07 → dòng Excel 12.",
+          "Thiếu dữ kiện — Khi chuyển làn, xe không bảo đảm khoảng cách an toàn với xe khác?",
+          "Đạt — Hành vi xảy ra trên đường cao tốc?",
+          "Đạt — Hành vi có gây tai nạn giao thông không?"
+        ]
+      }
+    },
+    {
+      "case_id": "H017",
+      "system": "rules",
+      "model": "",
+      "state": "completed",
+      "seconds": 0.006445999955758452,
+      "prediction": {
+        "status": "clarify",
+        "penalty": null,
+        "missing": [
+          "confirm:GT-6-4-E:1"
+        ],
+        "citations": [],
+        "answer": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+        "case_ids": [
+          "GT-6-4-E"
+        ],
+        "trace": [
+          "Đối sánh LSA cosine=0.688 → GT-6-4-E → dòng Excel 56.",
+          "Phạm vi phủ định / bất định — tai_nan = False",
+          "Thiếu dữ kiện — Xác nhận điều kiện Người lái cho xe lùi trên đường một chiều, ngoài trường hợp trên cao tốc",
+          "Đạt — Hành vi có gây tai nạn giao thông không?"
+        ]
+      }
+    },
+    {
+      "case_id": "H018",
+      "system": "rules",
+      "model": "",
+      "state": "completed",
+      "seconds": 0.005695100000593811,
+      "prediction": {
+        "status": "clarify",
+        "penalty": null,
+        "missing": [
+          "mot_banh"
+        ],
+        "citations": [],
+        "answer": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+        "case_ids": [
+          "GT-9-3-B"
+        ],
+        "trace": [
+          "Đối sánh LSA cosine=0.893 → GT-9-3-B → dòng Excel 210.",
+          "Thiếu dữ kiện — Đang điều khiển xe chạy chỉ bằng một bánh?"
+        ]
+      }
+    },
+    {
+      "case_id": "H019",
+      "system": "rules",
+      "model": "",
+      "state": "completed",
+      "seconds": 0.005021399992983788,
+      "prediction": {
+        "status": "clarify",
+        "penalty": null,
+        "missing": [
+          "event_date",
+          "ngoi_duong"
+        ],
+        "citations": [],
+        "answer": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+        "case_ids": [
+          "GT-12-2-A"
+        ],
+        "trace": [
+          "Đối sánh LSA cosine=0.897 → GT-12-2-A → dòng Excel 237.",
+          "Thiếu dữ kiện — Nằm hoặc ngồi trên đường bộ làm cản trở giao thông?"
+        ]
+      }
+    },
+    {
+      "case_id": "H020",
+      "system": "rules",
+      "model": "",
+      "state": "completed",
+      "seconds": 0.00618419999955222,
+      "prediction": {
+        "status": "clarify",
+        "penalty": null,
+        "missing": [
+          "so_xe_ngang"
+        ],
+        "citations": [],
+        "answer": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+        "case_ids": [
+          "GT-9-1-G"
+        ],
+        "trace": [
+          "Đối sánh LSA cosine=0.713 → GT-9-1-G → dòng Excel 194.",
+          "Thiếu dữ kiện — Có tổng cộng bao nhiêu xe chạy dàn hàng ngang?"
+        ]
+      }
+    },
+    {
+      "case_id": "H021",
+      "system": "rules",
+      "model": "",
+      "state": "completed",
+      "seconds": 0.0037727999733760953,
+      "prediction": {
+        "status": "no_data",
+        "penalty": null,
+        "missing": [],
+        "citations": [],
+        "answer": "Không có dữ liệu về hành vi được hỏi trong bộ 300 trường hợp.",
+        "case_ids": [],
+        "trace": []
+      }
+    },
+    {
+      "case_id": "H022",
+      "system": "rules",
+      "model": "",
+      "state": "completed",
+      "seconds": 0.004411900008562952,
+      "prediction": {
+        "status": "clarify",
+        "penalty": null,
+        "missing": [
+          "vehicle",
+          "event_date",
+          "tai_pham",
+          "tai_nan"
+        ],
+        "citations": [],
+        "answer": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+        "case_ids": [
+          "XM11"
+        ],
+        "trace": [
+          "Đối sánh lang lach danh vong tren duong bo → XM11 → dòng Excel 31.",
+          "Phạm vi phủ định / bất định — event_date = None",
+          "Đạt — Người lái lạng lách hoặc đánh võng trên đường bộ?",
+          "Thiếu dữ kiện — Đây có phải trường hợp tái phạm?",
+          "Thiếu dữ kiện — Hành vi có gây tai nạn giao thông không?"
+        ]
+      }
+    },
+    {
+      "case_id": "H023",
+      "system": "rules",
+      "model": "",
+      "state": "completed",
+      "seconds": 0.006726799998432398,
+      "prediction": {
+        "status": "clarify",
+        "penalty": null,
+        "missing": [
+          "event_date",
+          "confirm:GT-6-1-D:1"
+        ],
+        "citations": [],
+        "answer": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+        "case_ids": [
+          "GT-6-1-D"
+        ],
+        "trace": [
+          "Đối sánh LSA cosine=0.729 → GT-6-1-D → dòng Excel 38.",
+          "Phạm vi phủ định / bất định — event_date = None",
+          "Thiếu dữ kiện — Xác nhận điều kiện Ô tô đang kéo xe khác nhưng thiếu biển báo ở đầu xe kéo hoặc đuôi xe được kéo theo quy định"
+        ]
+      }
+    },
+    {
+      "case_id": "H024",
+      "system": "rules",
+      "model": "",
+      "state": "completed",
+      "seconds": 0.0039672000566497445,
+      "prediction": {
+        "status": "clarify",
+        "penalty": null,
+        "missing": [
+          "event_date",
+          "dien_thoai"
+        ],
+        "citations": [],
+        "answer": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+        "case_ids": [
+          "GT-9-1-H"
+        ],
+        "trace": [
+          "Đối sánh cam dien thoai → GT-9-1-H → dòng Excel 195.",
+          "Phạm vi phủ định / bất định — event_date = None",
+          "Thiếu dữ kiện — Người lái vừa cầm tay vừa sử dụng điện thoại hoặc thiết bị điện tử trong lúc điều khiển xe?"
+        ]
+      }
+    },
+    {
+      "case_id": "H025",
+      "system": "rules",
+      "model": "",
+      "state": "completed",
+      "seconds": 0.00523010001052171,
+      "prediction": {
+        "status": "clarify",
+        "penalty": null,
+        "missing": [
+          "confirm:GT-7-1-C:1"
+        ],
+        "citations": [],
+        "answer": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+        "case_ids": [
+          "GT-7-1-C"
+        ],
+        "trace": [
+          "Đối sánh LSA cosine=0.908 → GT-7-1-C → dòng Excel 95.",
+          "Phạm vi phủ định / bất định — tai_nan = False",
+          "Thiếu dữ kiện — Xác nhận điều kiện Người lái lùi mô tô ba bánh mà không phát tín hiệu lùi",
+          "Đạt — Hành vi có gây tai nạn giao thông không?"
+        ]
+      }
+    },
+    {
+      "case_id": "H026",
+      "system": "rules",
+      "model": "",
+      "state": "completed",
+      "seconds": 0.005162900022696704,
+      "prediction": {
+        "status": "clarify",
+        "penalty": null,
+        "missing": [
+          "vehicle",
+          "event_date",
+          "bao_hiem"
+        ],
+        "citations": [],
+        "answer": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+        "case_ids": [
+          "XM15"
+        ],
+        "trace": [
+          "Đối sánh LSA cosine=0.591 → XM15 → dòng Excel 35.",
+          "Thiếu dữ kiện — Người lái thiếu chứng nhận bảo hiểm bắt buộc còn hiệu lực, hoặc chứng nhận đã hết hạn?"
+        ]
+      }
+    },
+    {
+      "case_id": "H027",
+      "system": "rules",
+      "model": "",
+      "state": "completed",
+      "seconds": 0.004027599992696196,
+      "prediction": {
+        "status": "no_data",
+        "penalty": null,
+        "missing": [],
+        "citations": [],
+        "answer": "Không có dữ liệu về hành vi được hỏi trong bộ 300 trường hợp.",
+        "case_ids": [],
+        "trace": []
+      }
+    },
+    {
+      "case_id": "H028",
+      "system": "rules",
+      "model": "",
+      "state": "completed",
+      "seconds": 0.0050892000435851514,
+      "prediction": {
+        "status": "no_data",
+        "penalty": null,
+        "missing": [],
+        "citations": [],
+        "answer": "Không có dữ liệu về hành vi được hỏi trong bộ 300 trường hợp.",
+        "case_ids": [],
+        "trace": []
+      }
+    },
+    {
+      "case_id": "H029",
+      "system": "rules",
+      "model": "",
+      "state": "completed",
+      "seconds": 0.005763100052718073,
+      "prediction": {
+        "status": "clarify",
+        "penalty": null,
+        "missing": [
+          "cong_kenh"
+        ],
+        "citations": [],
+        "answer": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+        "case_ids": [
+          "GT-10-2-B"
+        ],
+        "trace": [
+          "Đối sánh LSA cosine=0.670 → GT-10-2-B → dòng Excel 223.",
+          "Thiếu dữ kiện — Người đi bộ mang vật cồng kềnh gây cản trở giao thông?"
+        ]
+      }
+    },
+    {
+      "case_id": "H030",
+      "system": "rules",
+      "model": "",
+      "state": "completed",
+      "seconds": 0.007134500017855316,
+      "prediction": {
+        "status": "clarify",
+        "penalty": null,
+        "missing": [
+          "khong_nhuong_nhanh"
+        ],
+        "citations": [],
+        "answer": "Cần bổ sung dữ kiện trước khi xác định chế tài.",
+        "case_ids": [
+          "XM08"
+        ],
+        "trace": [
+          "Đối sánh LSA cosine=0.774 → XM08 → dòng Excel 28.",
+          "Phạm vi phủ định / bất định — tai_nan = False",
+          "Thiếu dữ kiện — Từ đường nhánh hoặc không ưu tiên ra đường chính hoặc ưu tiên mà không thực hiện nghĩa vụ giảm tốc/dừng và nhường đường?",
+          "Đạt — Hành vi có gây tai nạn giao thông không?"
+        ]
+      }
+    }
+  ]
+}

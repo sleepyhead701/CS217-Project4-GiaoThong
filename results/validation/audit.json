@@ -1,0 +1,575 @@
+{
+  "checked_at_utc": "2026-12-22T17:24:07.356272+00:00",
+  "as_of": "2026-11-10",
+  "workbook_sha256": "9c4ef0d6d8430747f06f03a6da6d062f2145f3db2773e98082278db21d3dae12",
+  "current_cases": 300,
+  "graph_nodes": 2622,
+  "graph_edges": 4286,
+  "rule_versions": 306,
+  "rules_with_manual_confirmation": 121,
+  "TH3": {
+    "closure_analysis": {
+      "before": 527,
+      "after": 527
+    },
+    "same_premises": [],
+    "temporal_issues": [],
+    "interval_issues": {},
+    "structural_issues": [],
+    "possible_overlap": [
+      {
+        "versions": [
+          "rule:GT-6-13:2025-01-01",
+          "rule:GT-6-14:2025-01-01"
+        ],
+        "period": [
+          "2025-01-01",
+          "2026-11-10"
+        ],
+        "shared_facts": [
+          "lang_lach"
+        ],
+        "shared_alias": [
+          "lạng lách",
+          "đánh võng"
+        ],
+        "joint_constraints": {
+          "lang_lach": true,
+          "tai_nan": true,
+          "tai_pham": true
+        },
+        "kind": "shared_predicate"
+      }
+    ],
+    "candidate_overlap": [
+      {
+        "versions": [
+          "rule:OT11:2025-01-01",
+          "rule:GT-6-6-C:2025-01-01"
+        ],
+        "period": [
+          "2025-01-01",
+          "2026-11-10"
+        ],
+        "shared_facts": [],
+        "shared_alias": [
+          "mg/1 lít",
+          "mg/100 ml",
+          "mg/100ml",
+          "mg/l",
+          "mg/lít",
+          "nồng độ cồn",
+          "thổi cồn",
+          "đo cồn"
+        ],
+        "joint_constraints": {
+          "con_khi": [
+            "0.25",
+            "0.4",
+            "False",
+            "True"
+          ],
+          "con_mau": [
+            "0",
+            "50",
+            "False",
+            "True"
+          ],
+          "lai_xe_tren_duong": true
+        },
+        "kind": "alias_only"
+      },
+      {
+        "versions": [
+          "rule:OT11:2025-01-01",
+          "rule:GT-6-11-A:2025-01-01"
+        ],
+        "period": [
+          "2025-01-01",
+          "2026-11-10"
+        ],
+        "shared_facts": [],
+        "shared_alias": [
+          "mg/1 lít",
+          "mg/100 ml",
+          "mg/100ml",
+          "mg/l",
+          "mg/lít",
+          "nồng độ cồn",
+          "thổi cồn",
+          "đo cồn"
+        ],
+        "joint_constraints": {
+          "con_khi": [
+            "0.25",
+            "0.4",
+            "False",
+            "True"
+          ],
+          "con_mau": [
+            "80",
+            "inf",
+            "False",
+            "False"
+          ],
+          "lai_xe_tren_duong": true
+        },
+        "kind": "alias_only"
+      },
+      {
+        "versions": [
+          "rule:GT-6-6-C:2025-01-01",
+          "rule:GT-6-11-A:2025-01-01"
+        ],
+        "period": [
+          "2025-01-01",
+          "2026-11-10"
+        ],
+        "shared_facts": [],
+        "shared_alias": [
+          "mg/1 lít",
+          "mg/100 ml",
+          "mg/100ml",
+          "mg/l",
+          "mg/lít",
+          "nồng độ cồn",
+          "thổi cồn",
+          "đo cồn"
+        ],
+        "joint_constraints": {
+          "con_khi": [
+            "0",
+            "0.25",
+            "False",
+            "True"
+          ],
+          "con_mau": [
+            "80",
+            "inf",
+            "False",
+            "False"
+          ],
+          "lai_xe_tren_duong": true
+        },
+        "kind": "alias_only"
+      },
+      {
+        "versions": [
+          "rule:GT-7-6-A:2025-01-01",
+          "rule:GT-7-8-B:2025-01-01"
+        ],
+        "period": [
+          "2025-01-01",
+          "2026-11-10"
+        ],
+        "shared_facts": [],
+        "shared_alias": [
+          "mg/1 lít",
+          "mg/100 ml",
+          "mg/100ml",
+          "mg/l",
+          "mg/lít",
+          "nồng độ cồn",
+          "thổi cồn",
+          "đo cồn"
+        ],
+        "joint_constraints": {
+          "con_khi": [
+            "0",
+            "0.25",
+            "False",
+            "True"
+          ],
+          "con_mau": [
+            "50",
+            "80",
+            "False",
+            "True"
+          ],
+          "lai_xe_tren_duong": true
+        },
+        "kind": "alias_only"
+      },
+      {
+        "versions": [
+          "rule:GT-7-6-A:2025-01-01",
+          "rule:GT-7-9-D:2025-01-01"
+        ],
+        "period": [
+          "2025-01-01",
+          "2026-11-10"
+        ],
+        "shared_facts": [],
+        "shared_alias": [
+          "mg/1 lít",
+          "mg/100 ml",
+          "mg/100ml",
+          "mg/l",
+          "mg/lít",
+          "nồng độ cồn",
+          "thổi cồn",
+          "đo cồn"
+        ],
+        "joint_constraints": {
+          "con_khi": [
+            "0",
+            "0.25",
+            "False",
+            "True"
+          ],
+          "con_mau": [
+            "80",
+            "inf",
+            "False",
+            "False"
+          ],
+          "lai_xe_tren_duong": true
+        },
+        "kind": "alias_only"
+      },
+      {
+        "versions": [
+          "rule:GT-7-8-B:2025-01-01",
+          "rule:GT-7-9-D:2025-01-01"
+        ],
+        "period": [
+          "2025-01-01",
+          "2026-11-10"
+        ],
+        "shared_facts": [],
+        "shared_alias": [
+          "mg/1 lít",
+          "mg/100 ml",
+          "mg/100ml",
+          "mg/l",
+          "mg/lít",
+          "nồng độ cồn",
+          "thổi cồn",
+          "đo cồn"
+        ],
+        "joint_constraints": {
+          "con_khi": [
+            "0.25",
+            "0.4",
+            "False",
+            "True"
+          ],
+          "con_mau": [
+            "80",
+            "inf",
+            "False",
+            "False"
+          ],
+          "lai_xe_tren_duong": true
+        },
+        "kind": "alias_only"
+      },
+      {
+        "versions": [
+          "rule:GT-8-6-C:2025-01-01",
+          "rule:GT-8-7-A:2025-01-01"
+        ],
+        "period": [
+          "2025-01-01",
+          "2026-11-10"
+        ],
+        "shared_facts": [],
+        "shared_alias": [
+          "mg/1 lít",
+          "mg/100 ml",
+          "mg/100ml",
+          "mg/l",
+          "mg/lít",
+          "nồng độ cồn",
+          "thổi cồn",
+          "đo cồn"
+        ],
+        "joint_constraints": {
+          "con_khi": [
+            "0",
+            "0.25",
+            "False",
+            "True"
+          ],
+          "con_mau": [
+            "50",
+            "80",
+            "False",
+            "True"
+          ],
+          "lai_xe_tren_duong": true
+        },
+        "kind": "alias_only"
+      },
+      {
+        "versions": [
+          "rule:GT-8-6-C:2025-01-01",
+          "rule:GT-8-9-A:2025-01-01"
+        ],
+        "period": [
+          "2025-01-01",
+          "2026-11-10"
+        ],
+        "shared_facts": [],
+        "shared_alias": [
+          "mg/1 lít",
+          "mg/100 ml",
+          "mg/100ml",
+          "mg/l",
+          "mg/lít",
+          "nồng độ cồn",
+          "thổi cồn",
+          "đo cồn"
+        ],
+        "joint_constraints": {
+          "con_khi": [
+            "0",
+            "0.25",
+            "False",
+            "True"
+          ],
+          "con_mau": [
+            "80",
+            "inf",
+            "False",
+            "False"
+          ],
+          "lai_xe_tren_duong": true
+        },
+        "kind": "alias_only"
+      },
+      {
+        "versions": [
+          "rule:GT-8-7-A:2025-01-01",
+          "rule:GT-8-9-A:2025-01-01"
+        ],
+        "period": [
+          "2025-01-01",
+          "2026-11-10"
+        ],
+        "shared_facts": [],
+        "shared_alias": [
+          "mg/1 lít",
+          "mg/100 ml",
+          "mg/100ml",
+          "mg/l",
+          "mg/lít",
+          "nồng độ cồn",
+          "thổi cồn",
+          "đo cồn"
+        ],
+        "joint_constraints": {
+          "con_khi": [
+            "0.25",
+            "0.4",
+            "False",
+            "True"
+          ],
+          "con_mau": [
+            "80",
+            "inf",
+            "False",
+            "False"
+          ],
+          "lai_xe_tren_duong": true
+        },
+        "kind": "alias_only"
+      },
+      {
+        "versions": [
+          "rule:GT-9-1-P:2025-01-01",
+          "rule:GT-9-3-D:2025-01-01"
+        ],
+        "period": [
+          "2025-01-01",
+          "2026-11-10"
+        ],
+        "shared_facts": [],
+        "shared_alias": [
+          "mg/1 lít",
+          "mg/100 ml",
+          "mg/100ml",
+          "mg/l",
+          "mg/lít",
+          "nồng độ cồn",
+          "thổi cồn",
+          "đo cồn"
+        ],
+        "joint_constraints": {
+          "con_khi": [
+            "0",
+            "0.25",
+            "False",
+            "True"
+          ],
+          "con_mau": [
+            "50",
+            "80",
+            "False",
+            "True"
+          ],
+          "lai_xe_tren_duong": true
+        },
+        "kind": "alias_only"
+      },
+      {
+        "versions": [
+          "rule:GT-9-1-P:2025-01-01",
+          "rule:GT-9-4-B:2025-01-01"
+        ],
+        "period": [
+          "2025-01-01",
+          "2026-11-10"
+        ],
+        "shared_facts": [],
+        "shared_alias": [
+          "mg/1 lít",
+          "mg/100 ml",
+          "mg/100ml",
+          "mg/l",
+          "mg/lít",
+          "nồng độ cồn",
+          "thổi cồn",
+          "đo cồn"
+        ],
+        "joint_constraints": {
+          "con_khi": [
+            "0",
+            "0.25",
+            "False",
+            "True"
+          ],
+          "con_mau": [
+            "80",
+            "inf",
+            "False",
+            "False"
+          ],
+          "lai_xe_tren_duong": true
+        },
+        "kind": "alias_only"
+      },
+      {
+        "versions": [
+          "rule:GT-9-3-D:2025-01-01",
+          "rule:GT-9-4-B:2025-01-01"
+        ],
+        "period": [
+          "2025-01-01",
+          "2026-11-10"
+        ],
+        "shared_facts": [],
+        "shared_alias": [
+          "mg/1 lít",
+          "mg/100 ml",
+          "mg/100ml",
+          "mg/l",
+          "mg/lít",
+          "nồng độ cồn",
+          "thổi cồn",
+          "đo cồn"
+        ],
+        "joint_constraints": {
+          "con_khi": [
+            "0.25",
+            "0.4",
+            "False",
+            "True"
+          ],
+          "con_mau": [
+            "80",
+            "inf",
+            "False",
+            "False"
+          ],
+          "lai_xe_tren_duong": true
+        },
+        "kind": "alias_only"
+      }
+    ],
+    "comparable_pairs": 16144
+  },
+  "hyperlinks": 322,
+  "gold": {
+    "questions": 61,
+    "sanction_answers_checked": 43,
+    "checked_ids": [
+      "EV001",
+      "EV002",
+      "EV003",
+      "EV004",
+      "EV005",
+      "EV006",
+      "EV007",
+      "EV008",
+      "EV009",
+      "EV010",
+      "EV011",
+      "EV012",
+      "EV013",
+      "EV014",
+      "EV015",
+      "EV016",
+      "EV017",
+      "EV018",
+      "EV019",
+      "EV020",
+      "EV021",
+      "EV022",
+      "EV023",
+      "EV024",
+      "EV025",
+      "EV026",
+      "EV027",
+      "EV028",
+      "EV029",
+      "EV031",
+      "EV032",
+      "EV033",
+      "EV034",
+      "EV035",
+      "EV036",
+      "EV037",
+      "EV038",
+      "EV056",
+      "EV057",
+      "EV058",
+      "EV059",
+      "EV060",
+      "EV061"
+    ],
+    "categories": {
+      "moc_luat": 9,
+      "den_tin_hieu": 4,
+      "nguong_toc_do": 8,
+      "nguong_con": 8,
+      "ngoai_le": 4,
+      "hanh_vi_khac": 6,
+      "thieu_du_kien": 10,
+      "phu_dinh_ngoai_pham_vi": 5,
+      "thieu_phien_ban": 1,
+      "dien_dat_moi": 6
+    },
+    "splits": {
+      "regression": 55,
+      "challenge": 6
+    },
+    "review_status": "Đã đối chiếu kỹ thuật với dữ liệu nguồn. Chưa có người thẩm định pháp lý độc lập."
+  },
+  "official_source_check": {
+    "state": "not_run"
+  },
+  "tests": {
+    "run": 127,
+    "passed": 126,
+    "failures": 0,
+    "errors": 0,
+    "skipped": [
+      {
+        "test": "test_live_legal_answers_and_missing_facts (test_llm.LiveLLMTests.test_live_legal_answers_and_missing_facts)",
+        "reason": "Cần RUN_LLM_LIVE=1 và OPENAI_API_KEY để kiểm thử với OpenAI thật."
+      }
+    ],
+    "successful": true
+  }
+}

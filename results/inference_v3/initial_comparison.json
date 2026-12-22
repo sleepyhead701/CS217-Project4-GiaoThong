@@ -1,0 +1,277 @@
+{
+  "IT100": {
+    "baseline": {
+      "total": 100,
+      "passed": 24,
+      "unsafe": 1,
+      "concluded": 15,
+      "correct_answer": 13,
+      "status": 25,
+      "gained": 0,
+      "lost": 0
+    },
+    "no_embedding": {
+      "total": 100,
+      "passed": 33,
+      "unsafe": 0,
+      "concluded": 19,
+      "correct_answer": 19,
+      "status": 33,
+      "gained": 9,
+      "lost": 0
+    },
+    "improved": {
+      "total": 100,
+      "passed": 35,
+      "unsafe": 0,
+      "concluded": 20,
+      "correct_answer": 20,
+      "status": 35,
+      "gained": 11,
+      "lost": 0
+    }
+  },
+  "Development": {
+    "baseline": {
+      "total": 61,
+      "passed": 61,
+      "unsafe": 0,
+      "concluded": 43,
+      "correct_answer": 43,
+      "status": 61,
+      "gained": 0,
+      "lost": 0
+    },
+    "no_embedding": {
+      "total": 61,
+      "passed": 61,
+      "unsafe": 0,
+      "concluded": 43,
+      "correct_answer": 43,
+      "status": 61,
+      "gained": 0,
+      "lost": 0
+    },
+    "improved": {
+      "total": 61,
+      "passed": 61,
+      "unsafe": 0,
+      "concluded": 43,
+      "correct_answer": 43,
+      "status": 61,
+      "gained": 0,
+      "lost": 0
+    }
+  },
+  "Challenge": {
+    "baseline": {
+      "total": 12,
+      "passed": 12,
+      "unsafe": 0,
+      "concluded": 8,
+      "correct_answer": 8,
+      "status": 12,
+      "gained": 0,
+      "lost": 0
+    },
+    "no_embedding": {
+      "total": 12,
+      "passed": 12,
+      "unsafe": 0,
+      "concluded": 8,
+      "correct_answer": 8,
+      "status": 12,
+      "gained": 0,
+      "lost": 0
+    },
+    "improved": {
+      "total": 12,
+      "passed": 12,
+      "unsafe": 0,
+      "concluded": 8,
+      "correct_answer": 8,
+      "status": 12,
+      "gained": 0,
+      "lost": 0
+    }
+  },
+  "Holdout": {
+    "baseline": {
+      "total": 12,
+      "passed": 12,
+      "unsafe": 0,
+      "concluded": 9,
+      "correct_answer": 9,
+      "status": 12,
+      "gained": 0,
+      "lost": 0
+    },
+    "no_embedding": {
+      "total": 12,
+      "passed": 12,
+      "unsafe": 0,
+      "concluded": 9,
+      "correct_answer": 9,
+      "status": 12,
+      "gained": 0,
+      "lost": 0
+    },
+    "improved": {
+      "total": 12,
+      "passed": 12,
+      "unsafe": 0,
+      "concluded": 9,
+      "correct_answer": 9,
+      "status": 12,
+      "gained": 0,
+      "lost": 0
+    }
+  },
+  "RW50": {
+    "baseline": {
+      "total": 50,
+      "states": {
+        "completed": 50
+      },
+      "statuses": {
+        "no_data": 32,
+        "clarify": 18
+      },
+      "retrieval": {
+        "eligible": 33,
+        "logged": 33,
+        "hits": 12,
+        "hit_rate": 0.36363636363636365,
+        "macro_recall": 0.3434343434343434,
+        "full": 11,
+        "mean_candidates": 2.6363636363636362
+      },
+      "flags": {
+        "no_structured_slot": 2,
+        "check_version": 1,
+        "check_scope": 1
+      },
+      "review": {
+        "intent": {
+          "passed": 0,
+          "judged": 0,
+          "na": 0,
+          "pending": 50,
+          "rate": null
+        },
+        "handling": {
+          "passed": 0,
+          "judged": 0,
+          "na": 0,
+          "pending": 50,
+          "rate": null
+        },
+        "grounding": {
+          "passed": 0,
+          "judged": 0,
+          "na": 0,
+          "pending": 50,
+          "rate": null
+        }
+      }
+    },
+    "no_embedding": {
+      "total": 50,
+      "states": {
+        "completed": 50
+      },
+      "statuses": {
+        "no_data": 31,
+        "clarify": 19
+      },
+      "retrieval": {
+        "eligible": 33,
+        "logged": 33,
+        "hits": 14,
+        "hit_rate": 0.42424242424242425,
+        "macro_recall": 0.3888888888888889,
+        "full": 12,
+        "mean_candidates": 3.121212121212121
+      },
+      "flags": {
+        "check_version": 1,
+        "no_structured_slot": 1,
+        "check_scope": 1
+      },
+      "review": {
+        "intent": {
+          "passed": 0,
+          "judged": 0,
+          "na": 0,
+          "pending": 50,
+          "rate": null
+        },
+        "handling": {
+          "passed": 0,
+          "judged": 0,
+          "na": 0,
+          "pending": 50,
+          "rate": null
+        },
+        "grounding": {
+          "passed": 0,
+          "judged": 0,
+          "na": 0,
+          "pending": 50,
+          "rate": null
+        }
+      }
+    },
+    "improved": {
+      "total": 50,
+      "states": {
+        "completed": 50
+      },
+      "statuses": {
+        "clarify": 37,
+        "no_data": 13
+      },
+      "retrieval": {
+        "eligible": 33,
+        "logged": 33,
+        "hits": 24,
+        "hit_rate": 0.7272727272727273,
+        "macro_recall": 0.6767676767676768,
+        "full": 21,
+        "mean_candidates": 3.4242424242424243
+      },
+      "flags": {
+        "check_version": 1,
+        "no_structured_slot": 3,
+        "check_scope": 4
+      },
+      "review": {
+        "intent": {
+          "passed": 0,
+          "judged": 0,
+          "na": 0,
+          "pending": 50,
+          "rate": null
+        },
+        "handling": {
+          "passed": 0,
+          "judged": 0,
+          "na": 0,
+          "pending": 50,
+          "rate": null
+        },
+        "grounding": {
+          "passed": 0,
+          "judged": 0,
+          "na": 0,
+          "pending": 50,
+          "rate": null
+        }
+      }
+    }
+  },
+  "manual": {
+    "baseline": 234,
+    "improved": 121
+  }
+}
