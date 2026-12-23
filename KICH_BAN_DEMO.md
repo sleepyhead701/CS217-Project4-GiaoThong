@@ -74,14 +74,14 @@ python -m unittest -v test_llm.LLMTests.test_api_contract_and_semantic_route
 
 ## 9 Kết quả đánh giá
 
-Mở report/DE_CUONG_PROJECT4.pdf và results/official_v1/evaluation/Evaluation.html. Trình bày riêng tập phát triển IT100 v1.1 và Holdout-30. Hybrid Gemini đạt 81/100 và 20/30, trong đó trả lời đúng 13/22 câu cần kết luận ở Holdout-30. So sánh với Rule-based 35/100 và 7/30. Với RealWorld-50, giải thích ba tiêu chí và mẫu số khác nhau. Regression-61 là kiểm thử hồi quy cũ.
+Mở [báo cáo v2, trang 21–24](report/Bao_cao_Project4_v2.pdf#page=21) và [bảng điểm chính thức](results/official_v2/REPORT.md). Ở đợt chính, Hybrid Gemini đạt 78/100 trên IT100 v1.1 và 20/30 trên Holdout-30. Riêng 22 câu cần kết luận, 13 câu đạt. Rule-based đạt 36/100 và 7/30. IT100 đã dùng để cải tiến, Holdout-30 đã mở nhãn ở v1. Trên RealWorld-50, Handling đạt 15/50 với Hybrid Gemini và 8/50 với Hybrid GPT. Không có kết luận để chấm Grounding.
 
 ## Các điểm cần giải thích khi bảo vệ
 
 - Vì sao chọn đồ thị và luật. Đồ thị liên kết hành vi, quy tắc theo phiên bản, chế tài và văn bản. Luật kiểm tra điều kiện và cho phép giải thích các bước đi đến kết luận.
 - LLM làm gì. LLM trích xuất dữ kiện và đề xuất hành vi. Bộ suy diễn chọn chế tài từ tri thức có nguồn.
 - Vì sao còn câu hỏi bổ sung. Thiếu dữ kiện làm thay đổi khung phạt và nhiều dòng chứa điều kiện cần xác nhận.
-- So sánh như thế nào. Hai model trong benchmark chính thức được chạy độc lập và kết hợp CSTT trên cùng bộ câu hỏi, cùng bộ chấm. Mẫu câu là cấu hình cục bộ để đối chiếu.
+- So sánh ba phương pháp trên IT100 và Holdout-30 theo Strict Pass. Rule-based chạy lại offline. LLM-only dùng lại dự đoán v1. V2 chạy lại Hybrid với hai model trên ba tập, gồm cả RealWorld-50. Số dự đoán Hybrid hợp lệ là 353/360 ở đợt chính và 360/360 sau bổ sung. Điểm Hybrid GPT trên IT100 là 36/100 ở đợt chính và 39/100 sau bổ sung.
 - Độ chính xác được hiểu thế nào. Các tỷ lệ thuộc bộ đánh giá nội bộ, có công bố ca thất bại, chưa phải chứng nhận pháp lý độc lập.
 
 ## 10 Kiểm tra giới hạn
