@@ -1,6 +1,6 @@
 """Đối sánh câu hỏi, kiểm tra luật IF–THEN và lấy căn cứ từ đồ thị."""
 
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from datetime import date
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
@@ -12,7 +12,7 @@ from knowledge import (
 )
 from language_scope import DOUBT, scope
 from participants import ANIMAL, PASS_CODES, TOPICS, evidence, select_role
-from measures import expiry_months, normalize_units, speed_delta
+from measures import expiry_months, normalize_units, speed_delta, speed_readings
 from rules import AGE_RULES, ALCOHOL_CASES, ALCOHOL_REFUSAL_CASES, Check, FACTS, alcohol_checks
 
 NUMBER = r"(\d+(?:[.,]\d+)?)"
@@ -175,7 +175,7 @@ def extract(query: str) -> dict:
         "animalcart": r"xe vat nuoi keo|xe bo keo|xe ngua keo",
     }
     vehicles = {code for code, pattern in vehicle_patterns.items() if hits(pattern, text)}
-    if hits(r"xe may(?! chuyen dung)", text) and not vehicles.intersection({"moto", "ganmay"}):
+    if hits(r"xe (?:may(?! chuyen dung)|tay ga|so(?! (?:cho|luong)))", text) and not vehicles.intersection({"moto", "ganmay"}):
         vehicles.update({"moto", "ganmay"})
     if not vehicles and hits(ANIMAL, text):
         vehicles.add("animal")
@@ -470,6 +470,73 @@ class Engine:
         if not query.strip():
             return Answer("clarify", "Nhập câu hỏi về một tình huống giao thông đường bộ.")
         found = self.candidates(query)
+        raw = normalize_query(query)
+        supplied = supplied or {}
+        speed_codes = set(SPEED_CASES) | SPEED_CRASH_CASES
+        minimum_codes = {"GT-6-3-O", "GT-7-1-K", "GT-8-3-Đ"}
+        candidates = set(found) | set(candidate_ids)
+        signal = hits(r"vuot den do|khong chap hanh den tin hieu", words(raw))
+        if signal and "km" in raw and (local_delta := speed_delta(raw)) is not None and local_delta > 0:
+            return Answer("clarify", "Có cả tín hiệu đèn và tốc độ. Hãy tra từng hành vi riêng để đối chiếu đúng điều kiện.",
+                          trace=("Nhận diện hai nhóm hành vi. Chưa gộp chế tài.",))
+        if ("km" in raw or "ki lo met" in raw) and candidates <= speed_codes | minimum_codes:
+            actual, lower, upper, excess = speed_readings(raw)
+            local = extract(query)
+            if actual and re.search(r"\b(?:khong|chua|chang) (?:he |co )?(?:chay|di) (?:xe )?\d", raw):
+                return Answer("clarify", "Bạn đang phủ định số đo. Hãy nhập tốc độ thực tế của xe.")
+            if actual and not local["toc_do_phu_dinh"]:
+                for key, values in (("speed_min", lower), ("speed_max", upper)):
+                    if supplied.get(key) is not None:
+                        try:
+                            number = Decimal(str(supplied[key]).replace(",", "."))
+                            if number.is_finite() and number >= 0:
+                                values.add(number)
+                        except InvalidOperation:
+                            pass
+                if any(len(values) > 1 for values in (actual, lower, upper, excess)):
+                    return Answer("clarify", "Có nhiều số đo cho cùng một đại lượng. Hãy sửa câu hỏi để chỉ giữ một tình huống.")
+                speed = next(iter(actual))
+                low, high = next(iter(lower), None), next(iter(upper), None)
+                trace = [f"Tốc độ thực tế — {speed} km/h"]
+                if low is not None and high is not None and low > high:
+                    return Answer("clarify", "Tốc độ tối thiểu lớn hơn tốc độ tối đa. Hãy kiểm tra lại hai giới hạn.",
+                                  trace=tuple(trace))
+                if excess and high is not None and speed - high not in excess:
+                    return Answer("clarify", "Độ vượt đã nêu không khớp với tốc độ thực tế và giới hạn. Hãy kiểm tra lại.",
+                                  trace=tuple(trace))
+                if low is None and high is None and not excess:
+                    vehicle = supplied.get("vehicle") or local["vehicle"]
+                    missing = ([] if vehicle else ["vehicle"]) + ["speed_min", "speed_max"]
+                    choices = tuple(k for k in VEHICLE_NAMES if k in local["vehicle_options"]
+                                    and any(k in self.vehicle_codes(c) for c in speed_codes | minimum_codes))
+                    return Answer("clarify", f"Bạn chạy {speed} km/h. Hãy cho biết giới hạn trên đoạn đường hoặc làn xe này.",
+                                  missing=tuple(missing), vehicle_options=choices, trace=tuple(trace))
+                if low is not None:
+                    trace.append(f"So với mức tối thiểu — {speed} {'<' if speed < low else '≥'} {low} km/h")
+                if high is not None:
+                    trace.append(f"So với mức tối đa — {speed} − {high} = {speed-high} km/h")
+                if low is not None and speed < low:
+                    if excess:
+                        return Answer("clarify", "Số đo dưới mức tối thiểu nhưng câu hỏi cũng nêu vượt tốc độ. Hãy kiểm tra lại.")
+                    codes = minimum_codes
+                    updates = {"duoi_toi_thieu": True}
+                elif high is not None and speed > high:
+                    codes = speed_codes
+                    updates = {"vuot_toc_do": speed-high}
+                elif not excess:
+                    detail = ("Không thấp hơn mức tối thiểu." if high is None else
+                              "Không vượt mức tối đa." if low is None else
+                              "Tốc độ nằm trong khoảng đã cung cấp.")
+                    return Answer("excluded", detail + " Chỉ đối chiếu các giới hạn bạn đã nêu.", trace=tuple(trace))
+                else:
+                    codes = None
+                if codes:
+                    matches = {k: {"so sánh tốc độ"} for k in codes}
+                    result = self._evaluate(query, {**supplied, **updates}, interpreted, (), matches)
+                    return replace(result, trace=(*trace, *result.trace))
+        return self._evaluate(query, supplied, interpreted, candidate_ids, found)
+
+    def _evaluate(self, query, supplied, interpreted, candidate_ids, found):
         for code in candidate_ids:
             if code in self.cases:
                 found.setdefault(code, set()).add("phân tích ngữ nghĩa LLM")

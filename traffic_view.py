@@ -16,7 +16,7 @@ STATUS = {"answer": "Đã xác định chế tài", "no_data": "Không có dữ 
           "clarify": "Cần làm rõ tình huống"}
 
 LOGO = """<div class="logo"><svg viewBox="0 0 44 44" width="43" height="43" aria-hidden="true">
-<rect width="44" height="44" rx="13" fill="#0d3649"/><path d="M10 33 17 11h10l7 22" fill="#19bb9e"/>
+<rect width="44" height="44" rx="13" fill="#0d3649"/><path d="M10 33 17 11h10l7 22" fill="#377af2"/>
 <path d="M22 12v4m0 4v5m0 5v4" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
 </svg><div>Luật Giao thông<small>CS217 · PROJECT 04</small></div></div>"""
 
@@ -25,12 +25,12 @@ def hero(count):
     art = b64encode((HERE/"ui_assets"/"traffic.svg").read_bytes()).decode()
     return (f'<div class="hero"><img src="data:image/svg+xml;base64,{art}" alt="">'
             '<h1>Tra cứu vi phạm giao thông</h1>'
-            '<div class="intro">Đặt câu hỏi bằng tiếng Việt để xem mức phạt, căn cứ pháp lý <br>và cách hệ thống suy diễn.</div>'
+            '<div class="intro">Nêu loại xe, hành vi và ngày xảy ra để xem mức phạt và căn cứ pháp lý.</div>'
             '<div class="meta"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">'
             '<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/></svg>'
             f'{count} hành vi</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">'
             '<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 2v6M16 2v6"/></svg>'
-            f'Mốc đối chiếu {SNAPSHOT:%d/%m/%Y}</span></div></div>')
+            f'Dữ liệu đến {SNAPSHOT:%d/%m/%Y}</span></div></div>')
 
 
 def version_title(data):
@@ -77,7 +77,12 @@ def versions(graph, code):
                   key=lambda k: graph.nodes[k]["effective_from"], reverse=True)
 
 
+SPEED_FIELDS = {"speed_min": "Tốc độ tối thiểu (km/h)", "speed_max": "Tốc độ tối đa (km/h)"}
+
+
 def fact_label(engine, key):
+    if key in SPEED_FIELDS:
+        return SPEED_FIELDS[key]
     if key == "event_date":
         return "Ngày xảy ra hành vi"
     if key == "vehicle":
@@ -124,8 +129,8 @@ def timeline(engine, result, supplied, reference_note=''):
             steps.append(("info",prefix, fact_label(engine,key)+" · "+{"True":"Có","False":"Không","None":"Chưa rõ"}.get(val,val)))
         else:
             steps.append(("info", "Phân tích câu hỏi" if line.startswith("Phân tích") else "Đối chiếu dữ kiện", line))
-    if not result.trace:
-        steps.append(("info","Nhật ký suy diễn","Engine không trả về bước suy diễn chi tiết cho câu hỏi này."))
+    if not result.trace and result.case_ids:
+        steps.append(("info", "Quy tắc đang xem xét", " · ".join(result.case_ids)))
     if result.missing:
         steps.append(("wait","Thông tin cần làm rõ", " · ".join(fact_label(engine,k) for k in result.missing)))
     detail = result.text.splitlines()[0]
@@ -222,6 +227,7 @@ def graph_html(svg):
     [data-node]:is(:focus,:hover,.picked) rect{stroke:#078578;stroke-width:3;stroke-opacity:1}
     .dim{opacity:.24}path.active{stroke:#08786c;stroke-width:3}
     @media(max-width:620px){small{display:none}}</style>
+    <style>@media(max-width:650px){nav{gap:3px;flex-wrap:wrap}nav button{padding:5px}nav small{display:none}}</style>
     <nav><button aria-label="Thu nhỏ" id="minus">−</button><output></output><button aria-label="Phóng to" id="plus">+</button>
     <button id="fit">Vừa khung</button><button id="reset">Đặt lại</button><small>Chọn nút để xem liên kết trực tiếp</small></nav>
     <main>""" + svg + """</main><script>

@@ -42,9 +42,9 @@ def numbers(pattern, text):
     return {Decimal(n.replace(",", ".")) for n in re.findall(pattern, text)}
 
 
-def speed_delta(raw):
+def speed_readings(raw):
     if re.search(r"\b(?:khoang|tam|gan|uoc tinh|xap xi|hon kem) " + NUM + UNIT, raw):
-        return None
+        return set(), set(), set(), set()
     # Direct excess, measured speed and posted limit are different slots.
     excess = numbers(
         r"\b(?:(?:qua|vuot|cao hon|nhanh hon) (?:muc )?(?:toc do(?: (?:quy dinh|gioi han|cho phep|toi da))?|gioi han(?: toc do)?|muc cho phep)|lo|"
@@ -79,6 +79,16 @@ def speed_delta(raw):
             raw,
         ),
     )
+    actual |= numbers(r"\b(?:voi (?:toc do|van toc)|toc do hien tai|dang di|chay xe|"
+                      r"(?:tren (?:duong )?cao toc|xe chay) (?:voi )?(?:toc do|van toc)) "
+                      r"(?:la )?" + NUM + UNIT, raw)
+    lower = numbers(r"\b(?:toi thieu|thap nhat) (?:la )?" + NUM + UNIT, raw)
+    limits |= numbers(r"(?<!toc do )\btoi da (?:la )?" + NUM + UNIT, raw)
+    return actual, lower, limits, excess
+
+
+def speed_delta(raw):
+    actual, _, limits, excess = speed_readings(raw)
     if len(actual) > 1 or len(limits) > 1 or len(excess) > 1:
         return None
     if actual and limits:

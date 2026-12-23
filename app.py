@@ -18,7 +18,7 @@ st.set_page_config(page_title="Tra cứu vi phạm giao thông · CS217", page_i
                    layout="wide", initial_sidebar_state="collapsed")
 
 import streamlit.components.v1 as components
-from traffic_view import (HERE, LOGO, STATUS, graph_html, graph_svg, hero,
+from traffic_view import (HERE, LOGO, STATUS, SPEED_FIELDS, fact_label, graph_html, graph_svg, hero,
                           query_guidance, lookup_context, result_version, timeline, version_title, versions)
 
 
@@ -119,27 +119,23 @@ def show_answer(result, reference=False):
     else:
         value = escape(primary)
         label = "Hình thức xử phạt chính"
-    st.markdown(
-        '<div class="result-card"><div class="result-topline">'
-        f'<span class="result-status">{"Kết quả tham khảo" if reference else "Kết quả tra cứu"}</span>'
-        f'<span class="result-code">{escape(" · ".join(result.case_ids))}</span></div>'
-        f'<p class="result-context">{escape(lines[0] if lines else "")}</p>'
-        f'<div class="result-label">{label}</div><div class="result-amount">{value}</div>'
-        + (f'<p class="result-original">{escape(primary)}</p>' if amount else "") + '</div>',
-        unsafe_allow_html=True,
-    )
+    tiles = [f'<div class="main-penalty"><div class="result-label">{label}</div>'
+             f'<div class="result-amount">{value}</div></div>']
+    if amount:
+        tiles.append(f'<span class="result-original">{escape(primary)}</span>')
     # Preserve every sanction in the returned answer; do not infer missing penalties.
-    for offset in range(1, len(sanctions), 2):
-        for column, sanction in zip(st.columns(min(2, len(sanctions) - offset)), sanctions[offset:offset + 2]):
-            if sanction.startswith("Trừ "):
-                label = "Điểm giấy phép lái xe"
-            elif sanction.startswith(("Tước ", "Tịch thu", "Quy định về GPLX")):
-                label = "Xử phạt bổ sung / GPLX"
-            else:
-                label = "Biện pháp kèm theo"
-            with column:
-                st.markdown(f'<div class="detail-card"><div class="detail-label">{label}</div>'
-                            f'<div class="detail-value">{escape(sanction)}</div></div>', unsafe_allow_html=True)
+    for sanction in sanctions[1:]:
+        label = ("Điểm giấy phép lái xe" if sanction.startswith("Trừ ") else
+                 "Xử phạt bổ sung" if sanction.startswith(("Tước ", "Tịch thu", "Quy định về GPLX"))
+                 else "Biện pháp kèm theo")
+        tiles.append(f'<div><div class="detail-label">{label}</div>'
+                     f'<div class="detail-value">{escape(sanction)}</div></div>')
+    status = "Kết quả tham khảo" if reference else "Kết quả tra cứu"
+    html(f'<section class="result-card"><div class="result-topline">'
+         f'<span class="result-status">{status}</span>'
+         f'<span class="result-code">{escape(" · ".join(result.case_ids))}</span></div>'
+         f'<p class="result-context">{escape(lines[0] if lines else "")}</p>'
+         f'<div class="penalties">{"".join(tiles)}</div></section>')
 
 
 engine = load_engine()
@@ -178,10 +174,10 @@ with st.container(key="topbar"):
                 st.markdown("[Tạo Gemini API key](https://aistudio.google.com/api-keys) · "
                             "[Kiểm tra Free Tier](https://ai.google.dev/gemini-api/docs/pricing)")
         else:
-            st.caption("Rule-based + Knowledge Base · Chạy trực tiếp trên máy, không cần API key.")
+            st.caption("Tra cứu trên máy bằng mẫu câu và quy tắc có sẵn. Không cần khóa API.")
 active_config = (mode, provider, model) if mode.startswith("LLM") else (mode,)
-mode_label = "Hybrid · "+provider if mode.startswith("LLM") else "Rule-based · Offline"
-ask, graph_tab, rules_tab = st.tabs(["Hỏi đáp", "Knowledge Graph", "Luật IF–THEN"])
+mode_label = "Kết hợp · "+provider if mode.startswith("LLM") else "Ngoại tuyến"
+ask, graph_tab, rules_tab = st.tabs(["Hỏi đáp", "Đồ thị tri thức", "Luật IF–THEN"])
 
 with ask:
     current = (st.session_state.get("active_query") == st.session_state.query and
@@ -192,7 +188,7 @@ with ask:
     with st.container(key="question_card"):
         html(f'<div class="rowtitle"><strong>Câu hỏi của bạn</strong><span class="stage">{mode_label}</span></div>')
         question = st.text_area(
-            "Mô tả tình huống của bạn", key="query", height=113, max_chars=2000,
+            "Mô tả tình huống của bạn", key="query", height=90, max_chars=2000,
             placeholder="Ví dụ: Tôi lái ô tô vượt đèn đỏ, không gây tai nạn. Mức phạt thế nào?",
             label_visibility="collapsed",
         )
@@ -200,7 +196,7 @@ with ask:
         with tip:
             actions = st.empty()
             if not current:
-                actions.markdown(f'<div class="hint">Ngày vi phạm không bắt buộc. Nếu bỏ trống, hệ thống dùng mốc {SNAPSHOT:%d/%m/%Y} để tham khảo.</div>', unsafe_allow_html=True)
+                actions.markdown(f'<div class="hint">Nếu bạn chưa nêu ngày vi phạm, hệ thống dùng mốc {SNAPSHOT:%d/%m/%Y}.</div>', unsafe_allow_html=True)
         with action:
             submitted = st.button("Tra cứu", icon=":material/search:", type="primary", use_container_width=True)
         if submitted and not question.strip():
@@ -230,6 +226,18 @@ with ask:
                         st.session_state.analysis = client.analyze(question, engine)
             except LLMError as error:
                 st.session_state.analysis_error = str(error)
+
+    if st.session_state.get("active_query") == question and current and st.session_state.get("supplied"):
+        with st.expander("Thông tin đã bổ sung · Xem và chỉnh sửa"):
+            for key, val in st.session_state.supplied.items():
+                display = (VEHICLE_NAMES.get(val, val) if key == "vehicle" else
+                           ("Có" if val else "Không") if isinstance(val, bool) else
+                           val.strftime("%d/%m/%Y") if key == "event_date" else val)
+                st.write(f"{fact_label(engine,key)} · {display}")
+            if st.button("Nhập lại thông tin bổ sung"):
+                st.session_state.supplied = {}
+                st.session_state.attempt += 1
+                st.rerun()
 
     result = None
     reference_note = ""
@@ -269,16 +277,21 @@ with ask:
         if result.missing:
             with st.form(f"followup_{st.session_state.attempt}"):
                 st.markdown("#### Bổ sung thông tin")
-                st.caption("Điền thông tin bạn biết để tiếp tục xác định trường hợp áp dụng.")
+                st.caption("Điền những gì bạn biết. Bạn có thể để trống mục chưa rõ.")
                 if {"con_khi", "con_mau"}.issubset(result.missing):
                     st.caption("Với nồng độ cồn, chỉ cần điền một kết quả đo theo đúng đơn vị.")
+                if "vehicle" in result.missing and set(result.vehicle_options) == {"moto", "ganmay"}:
+                    st.info("Hãy phân biệt xe mô tô và xe gắn máy vì phần áp dụng về giấy phép lái xe có thể khác nhau.")
                 filled = {}
                 columns = st.columns(2)
                 for index, key in enumerate(result.missing):
                     with columns[index % 2]:
                         if key == "vehicle":
-                            filled[key] = st.selectbox("Loại phương tiện", result.vehicle_options, index=None,
+                            filled[key] = st.selectbox("Loại phương tiện", result.vehicle_options, index=None, placeholder="Chọn phương tiện",
                                                        format_func=VEHICLE_NAMES.get)
+                        elif key in SPEED_FIELDS:
+                            filled[key] = st.number_input(SPEED_FIELDS[key], min_value=0.0, value=None,
+                                                          placeholder="Để trống nếu chưa rõ", step=1.0)
                         elif key == "event_date":
                             filled[key] = st.date_input("Ngày xảy ra hành vi", value=None, format="DD/MM/YYYY")
                         elif engine.facts[key].unit:
@@ -289,11 +302,14 @@ with ask:
                                 filled[key] = st.number_input(engine.facts[key].label, min_value=0.0, value=None,
                                                                step=0.001 if key == "con_khi" else 0.01, format=precision)
                         else:
-                            filled[key] = st.selectbox(engine.facts[key].label, (True, False), index=None,
+                            filled[key] = st.selectbox(engine.facts[key].label, (True, False), index=None, placeholder="Chọn có hoặc không",
                                                        format_func=lambda choice: "Có" if choice else "Không")
                 if st.form_submit_button("Xem kết quả", type="primary", use_container_width=True):
                     updates = {key: value for key, value in filled.items() if value is not None}
-                    if updates:
+                    if ("speed_min" in updates and "speed_max" in updates
+                            and updates["speed_min"] > updates["speed_max"]):
+                        st.warning("Tốc độ tối thiểu không thể lớn hơn tốc độ tối đa.")
+                    elif updates:
                         st.session_state.supplied.update(updates)
                         st.session_state.attempt += 1
                         st.rerun()
@@ -307,16 +323,16 @@ with ask:
                     link = (f'<a href="{escape(url,quote=True)}" target="_blank" rel="noopener noreferrer">'
                             f'{escape(item.text)} ↗</a>' if url else escape(item.text))
                     html(f'<div class="source"><span class="codebadge">{i:02d}</span>{link}</div>')
-        with st.container(key="trace_card"):
-            html('<div class="rowtitle"><strong>Vết suy diễn · Inference Trace</strong>'
+        with st.expander("Vì sao hệ thống đưa ra kết quả này?", icon=":material/account_tree:"):
+            html('<div class="rowtitle"><strong>Các bước suy diễn</strong>'
                  f'<span class="codebadge">{escape(mode_label)}</span></div>')
             html(timeline(engine,result,st.session_state.supplied,reference_note))
             if result.case_ids:
-                st.caption("Mã liên quan · " + " · ".join(result.case_ids) + "  —  Mở thẻ Knowledge Graph để xem các quan hệ.")
+                st.caption("Mã liên quan · " + " · ".join(result.case_ids) + "  —  Chọn Đồ thị tri thức hoặc Luật IF–THEN để xem chi tiết.")
             if result.trace:
-                with st.expander("Nhật ký gốc của Inference Engine"):
+                if st.checkbox("Xem nhật ký suy diễn gốc", key=f"log_{st.session_state.attempt}"):
                     st.code("\n".join(result.trace),language=None,wrap_lines=True)
-            st.download_button("Tải kết quả và Inference Trace", question+"\n\n"+(reference_note+"\n\n" if reference_note else "")+result.text+"\n\n"+
+            st.download_button("Tải kết quả và vết suy diễn", question+"\n\n"+(reference_note+"\n\n" if reference_note else "")+result.text+"\n\n"+
                                "\n".join(e.text+" · "+e.url for e in result.evidence)+"\n\n"+
                                "\n".join(result.trace), "tra_cuu.txt", "text/plain",icon=":material/download:")
 
@@ -326,27 +342,28 @@ with ask:
             st.session_state.pop("active_query", None)
             st.session_state.query = examples[key][1]
 
-    with st.container(key="sample_head"):
-        heading, more = st.columns([4,1], vertical_alignment="center")
-        with heading:
-            html('<div class="rowtitle"><strong>Tình huống mẫu</strong></div>')
-        with more, st.container(key="query_list"):
-            with st.popover("Tất cả mẫu", icon=":material/list_alt:", use_container_width=True):
-                st.selectbox("Tình huống mẫu", (None, *examples), key="example",
-                             format_func=lambda key: "Chọn một tình huống" if key is None else f"{key} · {examples[key][0]}",
-                             on_change=pick_example)
-    with st.container(key="examples"):
-        quick_examples = (
-            ("Vượt đèn đỏ", "signal", examples["QA01"][1]),
-            ("Quá tốc độ", "speed", f"Tôi lái ô tô chạy 75 km/h ở đoạn đường giới hạn 60 km/h "
-             f"ngày {SNAPSHOT:%d/%m/%Y} và không gây tai nạn. Khung phạt thế nào?"),
-            ("Nồng độ cồn", "alcohol", f"Tôi lái mô tô trên đường ngày {SNAPSHOT:%d/%m/%Y}, "
-             "nồng độ cồn đo được là 0,3 mg/l khí thở. Khung phạt thế nào?"),
-        )
-        for column, (label, key, query) in zip(st.columns(3), quick_examples):
-            with column:
-                icon = {"signal":"traffic", "speed":"speed", "alcohol":"science"}[key]
-                st.button(label, icon=f":material/{icon}:", key=f"quick_{key}", use_container_width=True, on_click=set_question, args=(query,))
+    if not (current or submitted):
+        with st.container(key="sample_head"):
+            heading, more = st.columns([4,1], vertical_alignment="center")
+            with heading:
+                html('<div class="rowtitle"><strong>Thử một tình huống</strong></div>')
+            with more, st.container(key="query_list"):
+                with st.popover("Tất cả mẫu", icon=":material/list_alt:", use_container_width=True):
+                    st.selectbox("Tình huống mẫu", (None, *examples), key="example",
+                                 format_func=lambda key: "Chọn một tình huống" if key is None else f"{key} · {examples[key][0]}",
+                                 on_change=pick_example)
+        with st.container(key="examples"):
+            quick_examples = (
+                ("Vượt đèn đỏ", "signal", examples["QA01"][1]),
+                ("Quá tốc độ", "speed", f"Tôi lái ô tô chạy 75 km/h ở đoạn đường giới hạn 60 km/h "
+                 f"ngày {SNAPSHOT:%d/%m/%Y} và không gây tai nạn. Khung phạt thế nào?"),
+                ("Nồng độ cồn", "alcohol", f"Tôi lái mô tô trên đường ngày {SNAPSHOT:%d/%m/%Y}, "
+                 "nồng độ cồn đo được là 0,3 mg/l khí thở. Khung phạt thế nào?"),
+            )
+            for column, (label, key, query) in zip(st.columns(3), quick_examples):
+                with column:
+                    icon = {"signal":"traffic", "speed":"speed", "alcohol":"science"}[key]
+                    st.button(label, icon=f":material/{icon}:", key=f"quick_{key}", use_container_width=True, on_click=set_question, args=(query,))
 
 ids = tuple(engine.cases)
 related = tuple(k for k in result.case_ids if k in engine.cases) if result else ()
@@ -371,7 +388,7 @@ def case_name(code):
 
 with graph_tab:
     with st.container(key="graph_card"):
-        html('<div class="rowtitle"><strong>Đồ thị tri thức · Knowledge Graph</strong></div>')
+        html('<div class="rowtitle"><strong>Đồ thị tri thức</strong></div>')
         if related:
             st.caption("Mã từ tình huống hiện tại · "+" · ".join(related))
         else:
@@ -385,7 +402,7 @@ with graph_tab:
         if st.session_state.get("graph_version") not in options:
             st.session_state.graph_version = applied if applied in options else options[0]
         with right:
-            selected = st.selectbox("Phiên bản trong CSTT",options,key="graph_version",
+            selected = st.selectbox("Thời gian áp dụng",options,key="graph_version",
                               format_func=lambda node: version_title(engine.graph.nodes[node]))
         if selected == applied:
             if reference_note:
@@ -394,6 +411,8 @@ with graph_tab:
                 html('<div class="stage">Đúng phiên bản được dùng trong câu trả lời</div>')
         else:
             st.caption("Đang xem quy tắc tham khảo. Các chế tài trong sơ đồ chỉ áp dụng khi đủ điều kiện.")
+        html('<div class="legend"><span>Hành vi</span><span>Quy tắc</span><span>Điều kiện</span>'
+             '<span>Chế tài</span><span>Căn cứ</span></div>')
         svg, height = graph_svg(engine.graph,chosen,selected)
         components.html(graph_html(svg),height=min(height+59,610),scrolling=False)
         terms = [engine.graph.nodes[n]["label"] for n in engine.graph.predecessors("act:"+chosen)
@@ -408,26 +427,38 @@ with graph_tab:
         st.download_button("Tải toàn bộ GraphML", graphml(engine), "do_thi.graphml","application/graphml+xml")
 
 with rules_tab:
-    st.subheader("Bộ luật IF–THEN")
+    html('<div class="rowtitle"><strong>Luật IF–THEN</strong></div>')
     st.caption(f"{len(engine.rules)} quy tắc · Xem điều kiện và kết luận của từng trường hợp.")
     case_id = st.selectbox("Quy tắc", ids, key="rule_picker",
                            format_func=case_name, on_change=sync_case, args=("rule_picker","graph_picker"))
     case = engine.cases[case_id]
     if selected != versions(engine.graph,case_id)[0]:
-        st.info("Thẻ này trình bày phiên bản chính trong bảng dữ liệu. Xem phiên bản lịch sử ở Knowledge Graph.")
+        st.info("Thẻ này trình bày phiên bản chính trong bảng dữ liệu. Xem phiên bản lịch sử ở thẻ Đồ thị tri thức.")
     st.caption(f"{case.subject} · {case.vehicle} · Phiên bản từ {case.starts:%d/%m/%Y}")
     left, right = st.columns(2)
-    with left, st.container(border=True, key="rule_if"):
-        st.markdown('<div class="section-kicker">IF</div><h3 class="section-title">Điều kiện áp dụng</h3>',
+    with left, st.container(key="rule_if"):
+        st.markdown('<div class="section-kicker">NẾU · IF</div><h3 class="section-title">Điều kiện áp dụng</h3>',
                     unsafe_allow_html=True)
         st.write(case.condition)
         if case.scope:
             st.caption(case.scope)
-        for item in engine.rules[case_id].checks:
+        for number, item in enumerate(engine.rules[case_id].checks, 1):
             alternatives = item if isinstance(item, tuple) else (item,)
-            st.write(" HOẶC ".join(describe(check, engine.facts) for check in alternatives))
-    with right, st.container(border=True, key="rule_then"):
-        st.markdown('<div class="section-kicker">THEN</div><h3 class="section-title">Hình thức xử phạt</h3>',
+            condition = " HOẶC ".join(describe(check, engine.facts) for check in alternatives)
+            label = " / ".join(engine.facts[c.key].label for c in alternatives)
+            state = ""
+            if (result and result.case_ids == (case_id,) and
+                    selected == versions(engine.graph, case_id)[0] and
+                    (applied == selected or (result.status == "clarify" and fields.get("event_date")
+                     and engine.rule_at(case_id, fields["event_date"]) == selected))):
+                for tag in ("Đạt", "Không khớp", "Thiếu dữ kiện"):
+                    if f"{tag} — {label}" in result.trace:
+                        state = f'<strong class="codebadge">{tag}</strong>'
+                        break
+            html(f'<div class="source"><span class="codebadge">{number:02d}</span>'
+                 f'<span>{escape(condition)}</span>{state}</div>')
+    with right, st.container(key="rule_then"):
+        st.markdown('<div class="section-kicker">THÌ · THEN</div><h3 class="section-title">Hình thức xử phạt</h3>',
                     unsafe_allow_html=True)
         if case.minimum is None:
             st.write(case.primary)
@@ -446,4 +477,4 @@ with rules_tab:
     st.caption(f"Mã {case_id} · Dòng {case.row} trong bảng dữ liệu")
 
 st.markdown('<div class="page-note">CS217 · Project 04 &nbsp; / &nbsp; '
-            'Tra cứu theo phạm vi và mốc đối chiếu của bộ dữ liệu.</div>', unsafe_allow_html=True)
+            'Dữ liệu phục vụ học tập. Hãy kiểm tra văn bản gốc trước khi áp dụng.</div>', unsafe_allow_html=True)

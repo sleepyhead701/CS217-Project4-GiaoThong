@@ -90,3 +90,16 @@ Mở report/DE_CUONG_PROJECT4.pdf và results/official_v1/evaluation/Evaluation.
 - Hỏi học phí thi bằng lái. UI thông báo ngoài phạm vi trước khi gửi tới model.
 - Thử ngày 15/12/2026. UI không có phiên bản tương ứng. Nếu bật xem tham khảo, giải thích rõ mốc dữ liệu.
 - Hai hướng dẫn đầu là biện pháp ở giao diện sau khi khóa Benchmark. Các điểm đã công bố giữ nguyên.
+
+## 11 Tình huống phản biện về tốc độ trên cao tốc
+
+Chọn chế độ ngoại tuyến. Hỏi “Tôi chạy xe trên cao tốc với tốc độ 60km/h thì tôi có bị phạt không?”
+
+1. Chỉ ra rằng 60 km/h là tốc độ thực tế. Hệ thống chưa có giới hạn để tính độ vượt.
+2. Chọn ô tô và điền **tốc độ tối đa** 50 km/h. Đây là số giả định để thử phép tính. Để trống ô tối thiểu. Bấm Xem kết quả.
+3. Xác nhận không gây tai nạn. Mở phần giải thích để xem phép trừ 60 − 50 = 10 km/h. Chuyển sang Luật IF–THEN, đối chiếu hai điều kiện của OT05 và mở Đồ thị tri thức để xem căn cứ.
+4. Quay lại Hỏi đáp, mở Thông tin đã bổ sung và chọn Nhập lại. Với ô tô, thử khoảng 60–100 km/h. Giá trị bằng cận dưới nằm trong khoảng. Kết luận chỉ xét các giới hạn đã nhập.
+5. Thử câu mới “Tôi lái ô tô trên cao tốc chạy 60 km/h, biển tốc độ tối thiểu 80 km/h, không gây tai nạn.” Kiểm tra phép so sánh 60 < 80 và mã GT-6-3-O.
+6. Thử đảo hai cận, tối thiểu 100 và tối đa 60. Hệ thống yêu cầu sửa số liệu.
+
+**Khi giảng viên hỏi về ngữ nghĩa**, giải thích cách tách vai trò của số đo, so sánh các cận và chọn nhóm quy tắc trước khi kiểm tra điều kiện. Hệ thống chưa tự biết biển báo theo vị trí thực tế. Dữ kiện bổ sung được giữ trong phạm vi một câu hỏi qua biểu mẫu. Kết quả benchmark đã công bố thuộc phiên bản cũ.

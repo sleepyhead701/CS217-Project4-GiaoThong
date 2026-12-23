@@ -14,7 +14,18 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m streamlit run app.py
 ~~~
 
-Chọn **Mẫu câu + cơ sở tri thức**. Thử “Tôi lái ô tô vượt đèn đỏ ngày 10/11/2026 và không gây tai nạn”. Xem căn cứ, Inference Trace, Knowledge Graph và Luật IF–THEN. Nếu thiếu ngày, UI dùng ngày tham khảo và cho phép **Đổi ngày**. Khi ngày vượt mốc, cần chủ động chọn xem tham khảo.
+Chọn **Mẫu câu + cơ sở tri thức** trong **Cài đặt**. Thử “Tôi lái ô tô vượt đèn đỏ ngày 10/11/2026 và không gây tai nạn”. Mở **Vì sao hệ thống đưa ra kết quả này?** để xem các bước suy diễn. Hai thẻ **Đồ thị tri thức** và **Luật IF–THEN** cho phép kiểm tra quy tắc liên quan. Nếu thiếu ngày, ứng dụng dùng ngày tham khảo và cho phép **Đổi ngày**. Khi ngày vượt mốc dữ liệu, bạn cần chủ động chọn xem bản tham khảo.
+
+### Thử tra cứu qua nhiều lượt
+
+1. Nhập “Tôi chạy xe trên cao tốc với tốc độ 60 km/h thì tôi có bị phạt không?”.
+2. Chọn ô tô, nhập tốc độ tối đa giả định 50 km/h và để trống tốc độ tối thiểu. Bấm **Xem kết quả**.
+3. Chọn **Không** khi được hỏi về tai nạn. Kiểm tra phép tính 60 − 50 = 10 km/h và quy tắc OT05.
+4. Mở **Thông tin đã bổ sung** để nhập lại giới hạn hoặc chọn **Câu hỏi mới** để bắt đầu tình huống khác.
+
+Ứng dụng dùng giới hạn do người dùng cung cấp. Các số liệu đánh giá bên dưới thuộc bản đã chốt trước lần cập nhật giao diện và xử lý tốc độ này. Xem [kịch bản demo](KICH_BAN_DEMO.md) và chạy kiểm thử bằng `python -m unittest test_speed_dialog`.
+
+### Tra cứu với mô hình ngôn ngữ
 
 Chế độ **LLM + cơ sở tri thức** trong **Cài đặt** hỗ trợ Gemini, OpenAI hoặc Kaggle. Với Kaggle, cài thêm requirements-kaggle.txt. Dùng ô nhập key đã che và xóa sau khi demo. Khi bấm Tra cứu ở chế độ LLM, dữ liệu truy vấn có thể được gửi ra ngoài và tiêu hao quota. Không nhập dữ liệu cá nhân. LLM-only là phương pháp đối chứng trong Benchmark.
 
