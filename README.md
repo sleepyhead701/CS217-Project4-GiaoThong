@@ -2,6 +2,8 @@
 
 [Đề cương báo cáo](report/DE_CUONG_PROJECT4.md) · [Word](report/DE_CUONG_PROJECT4.docx) · [PDF](report/DE_CUONG_PROJECT4.pdf) · [Bản thảo kỹ thuật](report/bao_cao.md) · [Tiến độ](TIEN_DO_PROJECT4.md) · [Kịch bản demo](KICH_BAN_DEMO.md)
 
+> **CS217-Official-v2** · [Giao thức và lệnh tái lập](BENCHMARK_V2.md) · [Kết quả Hybrid v2](results/official_v2/REPORT.md). Các bảng và tài liệu v1 bên dưới được giữ để đối chiếu.
+
 **CS217-Official-v1** đã hoàn tất đợt đánh giá. Mốc CSTT là 10/11/2026. Các mức phạt và căn cứ là dữ liệu nghiên cứu của nhóm. Phạm vi lịch sử chỉ có 6 phiên bản bổ sung cho 4 mã. Cần kiểm tra nguồn và hiệu lực trước khi dùng cho tình huống thực tế.
 
 ## Chạy thử offline
@@ -29,7 +31,7 @@ Chọn **Mẫu câu + cơ sở tri thức** trong **Cài đặt**. Thử “Tôi
 
 Chế độ **LLM + cơ sở tri thức** trong **Cài đặt** hỗ trợ Gemini, OpenAI hoặc Kaggle. Với Kaggle, cài thêm requirements-kaggle.txt. Dùng ô nhập key đã che và xóa sau khi demo. Khi bấm Tra cứu ở chế độ LLM, dữ liệu truy vấn có thể được gửi ra ngoài và tiêu hao quota. Không nhập dữ liệu cá nhân. LLM-only là phương pháp đối chứng trong Benchmark.
 
-## Kết quả đã chốt
+## Kết quả đã chốt của CS217-Official-v1
 
 | Cấu hình | IT100 v1.1 | Holdout-30 | RealWorld-50 Handling |
 |---|---|---|---|
@@ -52,29 +54,60 @@ Hai model là google/gemini-3-flash-preview và openai/gpt-5.4-nano-2026-03-17. 
 - engine.py lọc ứng viên, kiểm tra phiên bản và điều kiện. semantic_search.py dùng LSA làm bước dự phòng. llm.py kiểm tra dữ kiện Hybrid. consistency.py thực hiện kiểm tra TH3.
 - app.py và traffic_view.py bổ sung hướng dẫn tách nhiều chủ thể và nhận biết câu hỏi chi phí học lái sau khi khóa thuật toán. Các số liệu ở trên đo giao thức Benchmark.
 
-## Kiểm tra và dựng tài liệu từ dữ liệu có sẵn
+## Tách phiên bản demo và thực nghiệm
 
-Các lệnh sau chạy tại gốc repo trong môi trường đã kích hoạt. Phần kiểm tra benchmark cần cả các dependency của Kaggle. Để trống RUN_LLM_LIVE hoặc đặt bằng 0.
+| Mục đích | Phiên bản | Cách sử dụng |
+|---|---|---|
+| Demo Streamlit và hội thoại tốc độ | Mốc mã nguồn `2294b72` trên nhánh demo | Chạy ở thư mục hiện tại. Rule-based kiểm tra lại đạt 36/100 trên IT100 v1.1 và 7/30 trên Holdout-30. |
+| Báo cáo CS217-Official-v1 | Commit `09a17bd98c525ef1792ecd8bcd6fdabe3fa1dc15` | Dùng số liệu chính thức ở bảng trên. Rule-based đạt 35/100 và 7/30. Điểm Hybrid thuộc phiên bản này. |
+
+Cả hai bản dùng cùng mốc tri thức. Demo đã đổi engine.py và measures.py, nên trình kiểm tra SHA-256 của v1 sẽ dừng nếu chạy trực tiếp trên demo. Giữ nguyên manifest và dữ liệu v1. Khi báo cáo thay đổi, ghi rõ đây là đối chiếu Rule-based offline. IT066 chuyển sang đạt, IT044 và IT055 vẫn cần làm rõ trong demo. Kết quả Hybrid đo lại được tách sang báo cáo v2.
+
+### Kiểm tra từ thư mục demo
+
+Dùng Python 3.12, Git có đủ lịch sử chứa commit nêu trên và môi trường đã cài dependency. Các lệnh kiểm thử và tái lập sử dụng dữ liệu đã lưu. Bước cài thư viện cần Internet nếu máy chưa có sẵn gói.
 
 ~~~powershell
 .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements-kaggle.txt -r requirements-report.txt
 $env:RUN_LLM_LIVE = "0"
-python -B official_benchmark.py
-python -B audit_project.py --tests
-python -B verify_holdout30.py
-python -B analyze_official_offline.py
-python -B build_evaluation_charts.py
-python -B build_report.py
+python -B -m unittest discover
+python -B reproduce_official.py
 ~~~
 
-Trên Windows có Microsoft Word, xuất PDF bằng hai lệnh sau.
+Lệnh cuối tạo bản sao Git tạm từ máy, chọn đúng commit v1, kiểm tra manifest, Holdout-30, dựng lại phân tích, biểu đồ và báo cáo. Lệnh so khớp bốn bảng CSV cùng hai tệp Markdown với bản v1 gốc rồi dọn bản sao. Không gọi API model hay ghi đè demo. Cần bản Git có lịch sử, bản ZIP chỉ chứa source sẽ thiếu commit.
+
+### Dựng và giữ tài liệu chính thức
+
+Từ thư mục demo đã kích hoạt môi trường, dùng worktree riêng. Trên máy nhóm đã tạo sẵn thư mục này. Khi chuyển máy, đoạn lệnh sau tạo nó nếu còn thiếu và kiểm tra đúng phiên bản trước khi chạy. Dành thư mục này cho việc tái lập vì các lệnh tạo lại tệp kết quả tại chỗ.
+
+~~~powershell
+$ref = "09a17bd98c525ef1792ecd8bcd6fdabe3fa1dc15"
+$dir = "../CS217-Official-v1-reproduce"
+if (-not (Test-Path -LiteralPath $dir)) {
+    git worktree add --detach $dir $ref
+    if ($LASTEXITCODE -ne 0) { throw "Không tạo được worktree." }
+}
+if ((git -C $dir rev-parse HEAD) -ne $ref) { throw "Sai phiên bản Benchmark." }
+Push-Location -LiteralPath $dir
+try {
+    $env:RUN_LLM_LIVE = "0"
+    foreach ($file in @("official_benchmark.py", "verify_holdout30.py", "analyze_official_offline.py", "build_evaluation_charts.py", "build_report.py")) {
+        python -B $file
+        if ($LASTEXITCODE -ne 0) { throw "Lỗi tại $file" }
+    }
+} finally {
+    Pop-Location
+}
+~~~
+
+Nếu cần PDF, trong thư mục `../CS217-Official-v1-reproduce` trên Windows có Microsoft Word, chạy hai lệnh sau.
 
 ~~~powershell
 .\export_report.ps1 -ReportPath report/DE_CUONG_PROJECT4.docx
 .\export_report.ps1
 ~~~
 
-Chỉnh nội dung gốc trong report/outline.md.in, report/draft.md.in và report/sections_v1.json. Bộ dựng kiểm tra các đầu vào trong report/inputs_v1.json, sources.json và manifest trước khi tạo Markdown và Word. Khi đổi dữ liệu hoặc thuật toán cần tạo phiên bản đánh giá mới.
+Bản Markdown và Word được dựng từ report/outline.md.in, report/draft.md.in và report/sections_v1.json. Giữ bản v1 để đối chiếu và thực hiện biên tập trên bản sao riêng.
 
 **Tài liệu lịch sử** BENCHMARK_OFFICIAL.md ghi trạng thái trước chạy và thuộc 56 tệp đã khóa. Các báo cáo trong report về Baseline, V2, V3 và review trước phát hành phản ánh từng mốc. results/audit.json và results/test_output.txt lưu Baseline cho compare_offline.py. Dùng results/validation cho kiểm thử mới và results/official_v1 cho số liệu cuối. Các bản ZIP local, tệp khóa tiến trình và tài liệu lớp ngoài repo được giữ tại máy.
