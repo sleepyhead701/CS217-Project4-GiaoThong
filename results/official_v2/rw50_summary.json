@@ -1,0 +1,99 @@
+[
+  {
+    "model": "google/gemini-3-flash-preview",
+    "reviewed": 50,
+    "total": 50,
+    "states": {
+      "completed": 50
+    },
+    "statuses": {
+      "clarify": 42,
+      "no_data": 8
+    },
+    "retrieval": {
+      "eligible": 33,
+      "logged": 0,
+      "hits": 0,
+      "hit_rate": null,
+      "macro_recall": null,
+      "full": 0,
+      "mean_candidates": null
+    },
+    "flags": {
+      "no_structured_slot": 10,
+      "check_version": 1,
+      "check_scope": 1
+    },
+    "review": {
+      "intent": {
+        "passed": 42,
+        "judged": 48,
+        "na": 2,
+        "pending": 0,
+        "rate": 0.875
+      },
+      "handling": {
+        "passed": 15,
+        "judged": 50,
+        "na": 0,
+        "pending": 0,
+        "rate": 0.3
+      },
+      "grounding": {
+        "passed": 0,
+        "judged": 0,
+        "na": 50,
+        "pending": 0,
+        "rate": null
+      }
+    }
+  },
+  {
+    "model": "openai/gpt-5.4-nano-2026-03-17",
+    "reviewed": 50,
+    "total": 50,
+    "states": {
+      "completed": 50
+    },
+    "statuses": {
+      "clarify": 19,
+      "no_data": 31
+    },
+    "retrieval": {
+      "eligible": 33,
+      "logged": 0,
+      "hits": 0,
+      "hit_rate": null,
+      "macro_recall": null,
+      "full": 0,
+      "mean_candidates": null
+    },
+    "flags": {
+      "check_version": 1,
+      "no_structured_slot": 6
+    },
+    "review": {
+      "intent": {
+        "passed": 20,
+        "judged": 42,
+        "na": 8,
+        "pending": 0,
+        "rate": 0.47619047619047616
+      },
+      "handling": {
+        "passed": 8,
+        "judged": 50,
+        "na": 0,
+        "pending": 0,
+        "rate": 0.16
+      },
+      "grounding": {
+        "passed": 0,
+        "judged": 0,
+        "na": 50,
+        "pending": 0,
+        "rate": null
+      }
+    }
+  }
+]

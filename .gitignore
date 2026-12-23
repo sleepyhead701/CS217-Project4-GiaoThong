@@ -18,3 +18,4 @@ data/30_loi_giao_thong.xlsx
 /results/official_v1/evaluation/*.zip
 /results/official_v2/*.lock
 /results/official_v2/quota.json
+/results/official_v2/private/

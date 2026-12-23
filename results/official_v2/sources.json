@@ -1,0 +1,11 @@
+{
+  "release/official_v2.json": "836127280ae68066184896e721f197a55e349c6a84936b4e7e64b95a5be2a612",
+  "score_v2.py": "aef976fef93890a45adc1557b674290e6d5c7f9ea2fced11db2e1c0ec49b5ae2",
+  "results/official_v1/evaluation/sources.json": "b2d74ff5dd10884a0ce341d8c323f909ed64cf62d5a78c948c2b8619c5d3690a",
+  "review_v1/RW50_rubric.json": "4a65f4c7acc210ce66f7fac685974ae1b408c9b86e6aceccbd7a0fb1440c5404",
+  "results/official_v2/it100.json": "af02d4e66d12413a3c1093b4edabca2ae94c9eb914b3069aca533c84d35c1217",
+  "results/official_v2/h30.json": "a62744ba631b4ff62ae52ff4fa44d925ea448fc8a04149ee09706d664760b3fd",
+  "results/official_v2/rw50.json": "d54c826254386ec2a9ba6ba9c90e6d4a3166249c0e5fc3960d0cf45da4cd522b",
+  "results/official_v2/votes_Gemini.csv": "fdf81d8bfd24afeaa7168e57b86728addcce0b45e3f06bf5baae1da49d39f9f7",
+  "results/official_v2/votes_GPT.csv": "bb14d85e75c23fbb3146d8e1d244479d78cbebd893f266289415a6b471e85477"
+}

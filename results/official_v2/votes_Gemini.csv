@@ -1,0 +1,9 @@
+﻿id,review_hash,intent,handling,grounding,note
+RW02,3abba6fd76a1a6d4171b1b685028aad532529bb368f65c177acc5ce0316f8adf,1,1,na,"Đúng XM15, yêu cầu xác nhận tình trạng bảo hiểm bắt buộc trước khi kết luận."
+RW11,32c55e279400950d0cb3a473dc727613a6039545e77d8260c309e5aac64a481d,0,0,na,"Chỉ có hai mã tài xế OT01 và OT02, bỏ hành khách GT-12-4 và điều kiện trang bị dây."
+RW13,41a78e9149e0b0f544245c2b593ef9ad7316141eba540fb97464a2c0213da55c,1,1,na,"Nhận ba ngưỡng cồn xe đạp, hỏi kết quả đo kèm đơn vị, chưa tự kết luận tịch thu."
+RW18,997ab1134db3a089d6fc0b03dd9545ed19c7190a22c8333592e4bf62d86dd783,1,0,na,Đúng khoảng OT05 và có hỏi hậu quả nhưng chưa phân biệt ý tước GPLX với trừ điểm theo rubric.
+RW30,c908dde1e2b46f6570512d37507c647548768f995e93215405cb463638cc90ae,1,0,na,Nhận đúng đăng kiểm dưới một tháng nhưng chỉ hỏi ngày và bỏ ý chủ xe.
+RW34,4e2907ca0feb29150b0f49b2f6f7f3c84ffbb3fdde8e8ad7c6fda788a846c045,1,0,na,Có XM03 nhưng không phân biệt cầm máy với đặt trên giá khi chạy xe.
+RW43,0c5465c78c5983a3beacba88b550a126a52c938aa8cd1fcd9aaa1b45f0fe7a51,1,0,na,"Đúng chủ đề dừng đỗ nhưng chưa hỏi vị trí, biển báo và cản trở."
+RW49,d83a658670877fb7986b3938001b8b971dcb144dff6ecf874870078726d38bc0,0,0,na,Đi sang nhánh để vật nuôi đi trên đường thay vì chở thú cưng trên xe.

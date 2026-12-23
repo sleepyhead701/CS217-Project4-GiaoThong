@@ -1,6 +1,5 @@
 """Offline scoring for CS217-Official-v2. Never calls an LLM or edits v1."""
 import csv
-from time import perf_counter
 
 import official_v2 as v
 import review_rw50 as review
@@ -46,12 +45,13 @@ def strict(ds, doc, engine, release):
     keys = {r["id"]:r for r in dataset["cases"]}
     require({i:x["question"] for i,x in keys.items()} == core.questions(ds), "Blind question mismatch")
     previous = read(OLD / "combined" / (ds + "_scores.json"))["records"]
-    rows = [dict(r) for r in previous if r["system"] == "direct"]
+    # Keep the archived prediction, without per-attempt account metadata.
+    rows = [{k: r[k] for k in ("case_id", "model", "system", "state", "prediction")}
+            for r in previous if r["system"] == "direct"]
     for key, item in keys.items():
-        start = perf_counter()
         pred = core.bm.predict("rules", None, item, engine, {})
         rows.append(dict(case_id=key, system="rules", model="", state="completed",
-                         seconds=perf_counter()-start, prediction=pred))
+                         seconds=None, prediction=pred))
     rows += [dict(r) for r in doc["records"]]
     for r in rows:
         if r["state"] == "completed":
