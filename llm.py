@@ -10,7 +10,7 @@ import unicodedata
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
-from engine import Answer, Engine, dates, extract
+from engine import Answer, Engine, dates, extract, measurement_clarification
 from knowledge import VEHICLE_NAMES, fold
 from rules import FACTS
 
@@ -345,6 +345,8 @@ class GeminiAnalyzer(OpenAIAnalyzer):
 
 
 def answer_from_analysis(engine: Engine, analysis: Analysis, supplied: dict | None = None) -> Answer:
+    if clarification := measurement_clarification(analysis.query):
+        return clarification
     if analysis.status == "multiple":
         return Answer("clarify", "Câu hỏi có nhiều hành vi. Hãy hỏi riêng từng hành vi để đối chiếu căn cứ.",
                       analysis.case_ids)

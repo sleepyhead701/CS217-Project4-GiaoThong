@@ -10,7 +10,7 @@ import networkx as nx
 from openpyxl import load_workbook
 import streamlit as st
 
-from engine import Engine
+from engine import Engine, measurement_clarification
 from knowledge import SNAPSHOT, VEHICLE_NAMES, WORKBOOK, clause_label, describe
 from llm import GEMINI_MODEL, GeminiAnalyzer, DEFAULT_MODEL, EXTRA_FIELDS, LLMError, OpenAIAnalyzer, answer_from_analysis
 
@@ -215,7 +215,7 @@ with ask:
         st.session_state.analysis_error = None
         st.session_state.attempt += 1
         st.session_state.lookup_id = st.session_state.attempt
-        if not guidance and mode.startswith("LLM"):
+        if not guidance and mode.startswith("LLM") and not measurement_clarification(question):
             try:
                 with st.spinner("Đang phân tích tình huống…"):
                     if provider == "Kaggle":

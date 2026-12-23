@@ -3,6 +3,9 @@
 from decimal import Decimal
 import re
 
+from knowledge import words
+from language_scope import UNIT_DOUBT
+
 NUM = r"(?<![\d.,-])(\d+(?:[.,]\d+)?)"
 UNIT = r"\s*(?:km\s*/\s*h|km\s*gio|ki lo met (?:tren|moi) gio)\b"
 
@@ -38,6 +41,53 @@ def normalize_units(text):
     return text
 
 
+# Require a reading cue. A bare number may be a date, plate, article or amount.
+READING = re.compile(
+    r"\b(?:duoc do|bi do|do duoc|do ra|ket qua do|chi so|so do|may (?:do )?(?:bao|hien thi|hien|chi)(?: so)?"
+    r"|may do|csgt do|canh sat do|do (?:toc do|van toc))"
+    r"(?: cua (?:toi|xe))?(?: cho)?(?: ket qua)?(?: la| len| bang)?\s*[:=]?\s*" + NUM
+)
+ALCOHOL = re.compile(r"\b(?:nong do con|thoi con|do con|khi tho|con trong mau)\b")
+ALCOHOL_UNIT = re.compile(r"\d\s*mg\s*/\s*(?:(?:1\s*)?(?:lit|l)|100\s*(?:ml|mililit))\b")
+SPEED = re.compile(r"\b(?:toc do|van toc)\b")
+ALTERNATIVE_UNITS = re.compile(
+    r"\bmg (?:l|lit|100 ml)(?: khi tho| mau)? (?:hay|hoac) (?:\d+ )*mg (?:l|lit|100 ml)\b"
+)
+
+
+def measurement_prompt(raw):
+    """Check the measurement itself before inferring an offence from text similarity."""
+    if not any(c.isdigit() for c in raw):
+        return None
+    reading = READING.search(raw)
+    text = words(raw)
+    uncertain = UNIT_DOUBT.search(text) or ALTERNATIVE_UNITS.search(text)
+    if not reading and not uncertain:
+        return None
+    has_alcohol_unit = ALCOHOL_UNIT.search(raw)
+    alcohol = ALCOHOL.search(raw) or has_alcohol_unit
+    speed = SPEED.search(raw) or re.search(NUM + UNIT, raw)
+    if alcohol and not speed:
+        # Existing alcohol follow-up accepts either breath or blood, never infer
+        # which one from a bare value. A disputed written unit must be re-entered.
+        if uncertain and has_alcohol_unit:
+            return ("Bạn chưa chắc đơn vị đo nồng độ cồn. Hãy kiểm tra lại kết quả "
+                    "và ghi rõ mg/L khí thở hoặc mg/100 mL máu trong câu hỏi.")
+        return None
+    if speed and not alcohol:
+        if uncertain or (reading and not re.match(UNIT, raw[reading.end():])):
+            return "Hãy xác nhận đơn vị tốc độ và ghi rõ vận tốc kèm đơn vị trong câu hỏi."
+        return None
+    if reading and not uncertain and re.match(
+        r"\s*(?:cm|m|kg|tan|mm|giay|phut|thang|nam|tuoi)\b", raw[reading.end():]
+    ):
+        if re.search(r"\b(?:chieu cao|tai trong|khoi luong|qua tai|dang kiem|gplx|tre em)\b", raw):
+            return None
+        return "Số đo này áp dụng cho đối tượng và hành vi nào? Hãy nêu rõ bối cảnh đo."
+    return ("Bạn đang hỏi về đại lượng nào? Hãy bổ sung tên đại lượng, "
+            "giá trị và đơn vị đo vào câu hỏi để tra cứu.")
+
+
 def numbers(pattern, text):
     return {Decimal(n.replace(",", ".")) for n in re.findall(pattern, text)}
 
@@ -62,7 +112,8 @@ def speed_readings(raw):
     )
     actual = numbers(
         r"(?<!cho )(?<!phep )\b(?:chay(?: (?:xe )?(?:o to|oto|xe hoi|xe tai|mo to|xe may|xe gan may))?|"
-        r"(?:van toc|toc do) (?:xe|thuc te|do duoc|ghi nhan|thuc te do duoc)|(?:kim )?dong ho chi|(?:may|camera) (?:do|ghi) duoc)"
+        r"(?:van toc|toc do) (?:xe|thuc te|do duoc|ghi nhan|thuc te do duoc)|(?:kim )?dong ho chi|"
+        r"(?:may|camera) (?:do|ghi) duoc|(?:duoc|bi) do|do duoc|may do bao)"
         r" (?:(?:voi |o )?(?:van toc |toc do ))?(?:la |muc )?" + NUM + UNIT,
         raw,
     )

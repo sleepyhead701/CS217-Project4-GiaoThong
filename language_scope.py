@@ -7,6 +7,12 @@ DOUBT = re.compile(
     r"\b(?:(?:khong|chua|chang) (?:he )?(?:ro|nho|biet|chac(?: chan)?|xac dinh)"
     r"|co le|hinh nhu|co the la|(?<!du )(?<!tai )(?<!vat )(?<!nhien )lieu co|khong biet lieu)\b"
 )
+# “Chưa rõ đơn vị ngày …” qualifies the unit, not every fact to its right.
+UNIT_DOUBT = re.compile(
+    rf"\b(?:{DOUBT.pattern}|khong ghi|thieu|quen|khong co) (?:ve |do la |la )?"
+    r"(?:don vi|mg (?:l|lit|100 ml) (?:hay|hoac))\b"
+    r"|\bdon vi(?: do)? (?:thi )?(?:khong|chua) (?:ro|biet|nho|xac dinh)\b"
+)
 TOPICS = {
     "qua_kiem_thang": r"dang kiem|kiem dinh",
     "dang_van_hanh": r"lai xe|dieu khien|luu thong",
@@ -82,7 +88,7 @@ def scope(raw):
     for clause in re.split(
         r"[,.;!?](?!\d)|\b(?:nhung|tuy nhien|con viec|trong khi)\b", raw
     ):
-        phrase = words(clause)
+        phrase = UNIT_DOUBT.sub(" ", words(clause)).strip()
         for cue in DOUBT.finditer(phrase):
             tail = phrase[cue.end() :].strip()
             topics = [

@@ -12,7 +12,7 @@ from knowledge import (
 )
 from language_scope import DOUBT, scope
 from participants import ANIMAL, PASS_CODES, TOPICS, evidence, select_role
-from measures import expiry_months, normalize_units, speed_delta, speed_readings
+from measures import expiry_months, measurement_prompt, normalize_units, speed_delta, speed_readings
 from rules import AGE_RULES, ALCOHOL_CASES, ALCOHOL_REFUSAL_CASES, Check, FACTS, alcohol_checks
 
 NUMBER = r"(\d+(?:[.,]\d+)?)"
@@ -121,6 +121,16 @@ class Answer:
     evidence: tuple[Evidence, ...] = ()
     trace: tuple[str, ...] = ()
     vehicle_options: tuple[str, ...] = ()
+
+
+def measurement_clarification(query: str) -> Answer | None:
+    if not any(c.isdigit() for c in query):
+        return None
+    raw = re.sub(rf"\b{DATE_TOKEN}\b", " ", normalize_query(query))
+    prompt = measurement_prompt(raw)
+    if prompt:
+        return Answer("clarify", prompt, trace=("Chưa đủ căn cứ để gắn số đo với hành vi.",))
+    return None
 
 
 def hits(pattern: str, text: str) -> bool:
@@ -345,6 +355,8 @@ class Engine:
         code = query.strip().upper()
         if code in self.cases:
             return {code: {code}}
+        if measurement_clarification(query):
+            return {}
         text = words(normalize_query(query))
         matches = [
             (match.start(), match.end(), node, term)
@@ -470,6 +482,9 @@ class Engine:
         if not query.strip():
             return Answer("clarify", "Nhập câu hỏi về một tình huống giao thông đường bộ.")
         found = self.candidates(query)
+        # No retrieval (including LLM proposals) may turn an untyped reading into an offence.
+        if not found and (clarification := measurement_clarification(query)):
+            return clarification
         raw = normalize_query(query)
         supplied = supplied or {}
         speed_codes = set(SPEED_CASES) | SPEED_CRASH_CASES
@@ -543,12 +558,6 @@ class Engine:
         if candidate_ids:
             found = self.expand_candidates(found)
         if not found:
-            text = normalize_query(query)
-            if re.search(r"\b(?:duoc do|do duoc|ket qua do) " + NUMBER, text) and hits(
-                r"(?:chua|khong) ro don vi", words(text),
-            ):
-                return Answer("clarify", "Bạn đang hỏi đại lượng đo nào? Hãy cho biết chỉ số được đo "
-                              "và đơn vị để xác định quy định phù hợp.")
             return Answer("no_data", "Không có dữ liệu về hành vi được hỏi trong bộ 300 trường hợp.")
 
         facts = extract(query)
@@ -558,6 +567,10 @@ class Engine:
                 interpreted = {k:v for k,v in interpreted.items() if facts.get(k) is not None}
             role_values = evidence(words(normalize_query(query)))
             extract_before = {k:facts[k] for k in role_values}
+            # Never let the model supply a unit for a bare alcohol reading.
+            if set(interpreted) & {"con_mau", "con_khi"}:
+                interpreted = {k: v for k, v in interpreted.items()
+                               if k not in {"con_mau", "con_khi"} or facts[k] is not None}
             facts.update(interpreted)
             # Scope and conflicts resolved from local evidence take precedence over guesses.
             facts.update(extract_before)

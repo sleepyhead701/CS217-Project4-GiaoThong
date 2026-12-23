@@ -1,5 +1,7 @@
 # CS217 · Project 4 · Hệ thống hỏi đáp Luật Giao thông theo ngữ nghĩa
 
+> **Nhánh phát triển sau v2.** [Bản sửa xử lý số đo chưa rõ đại lượng hoặc đơn vị](report/Ra_soat_so_do.md) có kiểm thử riêng. Các kết quả đã công bố dưới đây thuộc phiên bản đã khóa.
+
 [Báo cáo Word](report/Bao_cao_Project4_v2.docx) · [Báo cáo PDF](report/Bao_cao_Project4_v2.pdf) · [Bảng điểm v2](results/official_v2/REPORT.md) · [Bàn giao nội dung slide](report/bangiao_noidung_cs217.md) · [Kịch bản demo](KICH_BAN_DEMO.md) · [Tiến độ](TIEN_DO_PROJECT4.md)
 
 **CS217-Official-v2** dùng bộ suy diễn tại `2294b72`, mốc CSTT 10/11/2026 và kết quả Hybrid ngày 23/12/2026. [Giao thức và lệnh tái lập](BENCHMARK_V2.md) · [Manifest](release/official_v2.json).
@@ -46,6 +48,8 @@ Chọn **Mẫu câu + cơ sở tri thức** trong **Cài đặt**. Thử “Tôi
 Chế độ **LLM + cơ sở tri thức** trong **Cài đặt** hỗ trợ Gemini, OpenAI hoặc Kaggle. Với Kaggle, cài thêm requirements-kaggle.txt. Dùng ô nhập key đã che và xóa sau khi demo. Khi bấm Tra cứu ở chế độ LLM, dữ liệu truy vấn có thể được gửi ra ngoài và tiêu hao quota. Không nhập dữ liệu cá nhân. LLM-only là phương pháp đối chứng trong Benchmark.
 
 ## Tái lập v2 từ checkpoint
+
+Chỉ chạy các lệnh của mục này ở bản gốc `c61c4da` hoặc `fef0ca5`. Có thể tạo thư mục riêng bằng `git worktree add --detach ../CS217-v2-replay c61c4da`. Nhánh sửa lỗi có mã SHA-256 khác với manifest chính thức.
 
 Trong môi trường Python 3.12 đã kích hoạt, chạy các lệnh sau từ thư mục gốc. Tệp constraints cố định phiên bản các thư viện mà manifest kiểm tra. Bước cài đặt có thể cần Internet. Các lệnh kiểm tra và chấm điểm dùng dữ liệu đã lưu, không gọi API model.
 

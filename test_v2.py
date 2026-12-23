@@ -3,11 +3,26 @@ from unittest.mock import patch
 from tempfile import TemporaryDirectory
 from pathlib import Path
 import official_v2 as v
+from frozen_fixture import original_source
 
 
 class BenchmarkV2Tests(unittest.TestCase):
+    def test_development_engine_cannot_run_frozen_benchmark(self):
+        with self.assertRaisesRegex(ValueError, "Release mismatch"):
+            v.verify()
+
     def test_hybrid_plan(self):
-        release = v.verify()
+        # Verify the actual release, including the previous version of this test.
+        # All data and unchanged files must still match the checkout on disk.
+        changed = {"app.py", "engine.py", "language_scope.py", "llm.py", "measures.py", "test_v2.py"}
+        with TemporaryDirectory() as folder:
+            root = Path(folder)
+            for name in v.core.read(v.LOCK)["files"]:
+                dest = root / name
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                dest.write_bytes(original_source(name) if name in changed else (v.ROOT / name).read_bytes())
+            with patch.object(v, "ROOT", root):
+                release = v.verify()
         with TemporaryDirectory() as tmp, patch.object(v, "OUT", Path(tmp)):
             rows = [r for ds in v.DATASETS for r in v.setup(ds, release)["records"]]
             self.assertEqual(len(rows), 360)
