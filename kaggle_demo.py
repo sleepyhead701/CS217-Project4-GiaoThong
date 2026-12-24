@@ -4,6 +4,24 @@ from types import SimpleNamespace
 from llm import LLMError
 
 
+# Budget policy used by the interactive demo, independent of batch runners.
+CAP = 8.0
+RESERVE = 0.05
+
+
+def check_room(balance, count, calls):
+    day, month = balance["DAILY"], balance["MONTHLY"]
+    need = count * RESERVE
+    if (
+        count < 1
+        or day["used"] + need > CAP
+        or day["remaining"] < 2 + need
+        or month["remaining"] < 2 + need
+        or calls + count > 600
+    ):
+        raise RuntimeError("Quota guard")
+
+
 def analyze_kaggle(question, engine, token, model):
     # Keep credentials request-local. Importing kaggle.api would authenticate a
     # global client using the local user's saved configuration.
@@ -17,7 +35,6 @@ def analyze_kaggle(question, engine, token, model):
             ApiCreateDefaultModelProxyTokenRequest, ApiGetModelProxyQuotasRequest,
         )
         from kaggle_it_adapter import Adapter, MODELS, proxy_url, quota
-        from run_kaggle_it100 import check_room
     except ImportError:
         raise LLMError("Chưa đủ thư viện Kaggle. Cài requirements-kaggle.txt để dùng Model Proxy.") from None
     if model not in MODELS:

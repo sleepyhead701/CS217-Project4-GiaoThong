@@ -1,7 +1,0 @@
-﻿dataset,model,planned,primary,completed,calls,retries,prompt_tokens,completion_tokens
-it100,google/gemini-3-flash-preview,100,100,100,103,3,1778760,128838
-it100,openai/gpt-5.4-nano-2026-03-17,100,94,100,154,54,3220001,25351
-h30,google/gemini-3-flash-preview,30,30,30,33,3,570275,36595
-h30,openai/gpt-5.4-nano-2026-03-17,30,29,30,41,11,857039,6532
-rw50,google/gemini-3-flash-preview,50,50,50,50,0,862711,92136
-rw50,openai/gpt-5.4-nano-2026-03-17,50,50,50,79,29,1652260,8572

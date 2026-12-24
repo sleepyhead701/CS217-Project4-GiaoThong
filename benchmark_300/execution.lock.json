@@ -1,0 +1,31 @@
+{
+  "release": "traffic300-offline-rc2",
+  "python": "3.12.10",
+  "packages": {
+    "jsonschema": "4.26.0",
+    "requests": "2.34.2",
+    "kaggle": "2.2.5",
+    "openpyxl": "3.1.5",
+    "networkx": "3.4.2",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.2.6",
+    "scipy": "1.18.1",
+    "truststore": "0.10.5"
+  },
+  "sha256": {
+    "dataset/manifest.json": "efd512704739778e2173d9e855f94e08648bcd3a7f8150de70c99bc4c0c6abab",
+    "contract.py": "5f2ec759bcab4b3536c66846332ec80dbbe6abac0be1b7e1ded17b4e536bfed9",
+    "journal.py": "d2ad1c5d0ec7b4395f7d566c8a4daa560f01fc71a3aac994011688c16785ff5c",
+    "release_lock.py": "62bced81f15114f67bbfc5f50618bc92983cc15f9aeb076650ce4a72d68594f1",
+    "pipeline.py": "7c2f204e68f424e5000278db876f481297f4b22460e51e1f2d9c462faadd92e4",
+    "policy.json": "9ecb1bd678b72745ee9fdd9d9315db237afad2ac11e69372917203512b700a68",
+    "replay_summary.json": "3b7cef04792cb01d4cb7ba3ec310145ec0468eb0aad1f9f361578159ac93dae1",
+    "test_pipeline.py": "4f9d89fd739e0206b0e8c3084b4a2f200e3ffc84b4165af9774c57650f92ffc2",
+    "replay.py": "a627d72cc01533e8b6629faecf2adeb9f3c9ac06bdd491e3477b2ecf6d3ec416",
+    "requirements-rc2.txt": "75a9171ef4dab9c2a96a71c76fff3f6b52de844432761681210817d45d21c640",
+    "EXECUTION.md": "c5abc40ab4ad7333f1c9179f3decef6f3686594525b7b1d38275034dd5d0f89d",
+    "../kaggle_it_adapter.py": "ee03602ef55757c7127d361f4b14836a507afa16d0606aa9ec9161b3fc85ee8b",
+    "../benchmark.py": "5c0b384123bef30c05f6dc7423d4cdadb32c98bb6ce612342391dc2207f1e127",
+    "../requirements-kaggle.txt": "1f09c33c224b5620dba3ec002704363b121e2c3d4df8ff45c6bd17c495a15d5c"
+  }
+}

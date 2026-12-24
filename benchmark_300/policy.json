@@ -1,0 +1,10 @@
+{
+  "release": "traffic300-offline-rc2",
+  "live_authorized": false,
+  "cap_usd": 10,
+  "keep_usd": 2,
+  "max_calls": 1650,
+  "attempts_per_turn": 2,
+  "backoff_s": 2,
+  "parallelism": 1
+}

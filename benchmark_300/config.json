@@ -1,0 +1,28 @@
+{
+  "version": "CS217-Traffic-300-rc1",
+  "status": "pending_review",
+  "api_enabled": false,
+  "as_of": "2026-11-10",
+  "configs": {
+    "rules": null,
+    "gemini": "google/gemini-3-flash-preview",
+    "gpt": "openai/gpt-5.4-nano-2026-03-17",
+    "hybrid_gemini": "google/gemini-3-flash-preview",
+    "hybrid_gpt": "openai/gpt-5.4-nano-2026-03-17"
+  },
+  "groups": {
+    "Tra cứu": 120,
+    "Đời thường": 45,
+    "Định lượng": 45,
+    "Hỏi lại": 30,
+    "Phủ định và ngoại lệ": 24,
+    "Thời điểm": 15,
+    "Ngoài phạm vi": 12,
+    "Nhiều hành vi hoặc chủ thể": 9
+  },
+  "sources": {
+    "168": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm",
+    "100": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-100-2019-nd-cp-30341/29262.htm",
+    "123": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/01/nd-123_2021-12-28-1-.signed.pdf"
+  }
+}

@@ -10,11 +10,11 @@ import networkx as nx
 from openpyxl import load_workbook
 import streamlit as st
 
-from engine import Engine
+from traffic_engine_v3 import EvidenceEngine, reviewed_analysis
 from knowledge import SNAPSHOT, VEHICLE_NAMES, WORKBOOK, clause_label, describe
-from llm import GEMINI_MODEL, GeminiAnalyzer, DEFAULT_MODEL, EXTRA_FIELDS, LLMError, OpenAIAnalyzer, answer_from_analysis
+from llm import GEMINI_MODEL, GeminiAnalyzer, DEFAULT_MODEL, EXTRA_FIELDS, LLMError, OpenAIAnalyzer
 
-st.set_page_config(page_title="Tra cứu vi phạm giao thông · CS217", page_icon="🚦",
+st.set_page_config(page_title="Tra cứu vi phạm giao thông · CS217 V3", page_icon="🚦",
                    layout="wide", initial_sidebar_state="collapsed")
 
 import streamlit.components.v1 as components
@@ -36,7 +36,8 @@ def graphml(_engine):
 
 @st.cache_resource
 def load_engine():
-    return Engine()
+    # Keep evaluation-only defaults out of the user-facing app.
+    return EvidenceEngine(benchmark_defaults=False)
 
 
 @st.cache_data
@@ -50,7 +51,7 @@ def load_examples():
         workbook.close()
 
 
-def draw_case(engine: Engine, case_id: str) -> graphviz.Digraph:
+def draw_case(engine: EvidenceEngine, case_id: str) -> graphviz.Digraph:
     graph = engine.graph
     act = "act:" + case_id
     nodes = nx.descendants(graph, act) | set(graph.predecessors(act)) | {act}
@@ -250,7 +251,7 @@ with ask:
         else:
             fields, reference_note = lookup_inputs(question, st.session_state.supplied, analysis)
             if fields is not None:
-                result = (answer_from_analysis(engine, analysis, fields) if analysis is not None
+                result = (reviewed_analysis(engine, analysis, fields) if analysis is not None
                           else engine.answer(question, fields))
         if analysis is not None:
             with st.expander(f"Dữ kiện từ câu hỏi · {analysis.model}"):

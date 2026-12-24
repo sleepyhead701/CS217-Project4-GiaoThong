@@ -1,0 +1,2 @@
+-r ../requirements-kaggle.txt
+jsonschema==4.26.0

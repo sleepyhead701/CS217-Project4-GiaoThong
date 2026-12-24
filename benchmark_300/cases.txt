@@ -1,0 +1,244 @@
+6 Tôi lái ô tô từ bãi xe ra đường, dây an toàn ghế lái vẫn chưa cài.
+7 Tài xế ô tô để một khách trưởng thành ngồi ghế có dây nhưng không cài khi xe chạy. Chỉ xét tài xế.
+11 Người lái ô tô đi qua vạch khi đèn đã đỏ, không có hiệu lệnh khác và không gây tai nạn.
+13 Ô tô rẽ phải vào đường phụ nhưng không bật đèn báo rẽ, không gây tai nạn.
+14 Tôi đỗ ô tô trước biển cấm đỗ đang có hiệu lực trên phố, không gây ùn tắc hay tai nạn.
+15 Tôi mở cửa ô tô phía lòng đường khi không bảo đảm an toàn, chưa gây tai nạn.
+17 Tài xế xe con quay đầu ngay trên cao tốc, không làm nhiệm vụ đặc biệt và không gây tai nạn.
+18 Tôi lái ô tô, xe phía sau xin vượt đúng quy định, đường đủ an toàn nhưng tôi không nhường.
+19 Xe con chạy vào làn dừng khẩn cấp trên cao tốc để đi tiếp dù không có sự cố, không gây tai nạn.
+20 Ô tô chạy dọc vỉa hè để tránh tắc, không phải đi qua để vào nhà và không gây tai nạn.
+21 Tôi lái mô tô ngoài đường mà không đội mũ bảo hiểm.
+22 Tôi lái mô tô chở hai bạn đều 25 tuổi đi chơi, không thuộc diện đặc biệt và không gây tai nạn.
+23 Trong khi mô tô di chuyển, chính tôi cầm và dùng điện thoại đọc tin nhắn, không gây tai nạn.
+24 Người lái mô tô chạy ngược đường một chiều nội đô, không có quyền ưu tiên và không gây tai nạn.
+25 Tôi đưa mô tô cá nhân lên cao tốc, không làm công tác quản lý hay bảo trì, không gây tai nạn.
+26 Mô tô qua hầm đường bộ ban ngày, người lái không bật đèn chiếu gần.
+27 Lúc 23 giờ tôi bấm còi mô tô trong khu đông dân cư, không thuộc xe ưu tiên.
+28 Tôi điều khiển mô tô từ ngõ ra đường chính, không giảm tốc và không nhường xe trên đường chính, không gây tai nạn.
+29 Tôi đi mô tô dàn ngang cùng ba mô tô khác trên đường, không gây tai nạn.
+30 Tôi lái mô tô chở bạn ngồi sau đang che ô. Không gây tai nạn. Chỉ xét người lái.
+32 Người lái mô tô từ chối yêu cầu kiểm tra nồng độ cồn hợp lệ của cảnh sát giao thông.
+33 Tôi lái mô tô buông cả hai tay khi xe chạy, lần đầu và không gây tai nạn.
+35 Tôi điều khiển mô tô không có bảo hiểm trách nhiệm dân sự bắt buộc còn hiệu lực.
+36 Ô tô rời chỗ đỗ bên đường mà tài xế không báo hiệu cho xe khác.
+38 Tôi lái ô tô kéo xe hỏng nhưng không đặt biển báo ở đầu xe kéo.
+39 Tôi bấm còi xe con lúc 2 giờ sáng trong khu dân cư đông đúc. Đây là xe thường.
+41 Đỗ xe con trên dốc, tôi đã kéo phanh tay nhưng không chèn bánh xe.
+42 Tôi dừng ô tô đón người ở phố có biển cấm dừng và đỗ, không gây ùn tắc hay tai nạn.
+44 Xe con của tôi vẫn để đèn chiếu xa khi gặp người đang đi bộ qua đường. Xe không có quyền ưu tiên.
+45 Tôi đỗ ô tô trái phép trong phạm vi bảo vệ công trình đường sắt, không gây tai nạn.
+46 Lúc 20 giờ tôi lái ô tô ngoài hầm mà không bật đèn chiếu sáng.
+48 Tôi lái ô tô kéo xe khác. Trên xe bị kéo ngoài người lái còn có một hành khách.
+49 Qua hầm đường bộ lúc trưa tôi lái xe con nhưng không bật đèn chiếu gần.
+50 Biển quy định tốc độ tối thiểu 55 km/h, tôi lái ô tô chạy 47 km/h khi đường thông thoáng.
+51 Ô tô tôi chậm hơn các xe cùng chiều chạy đúng tốc độ nhưng tôi không đi về làn bên phải.
+52 Tôi đỗ ô tô cách mép đường giao nhau 3 m trong phố, không gây ùn tắc hay tai nạn.
+54 Tôi đỗ ô tô song song bên cạnh một ô tô đang đỗ trên phố, không gây ùn tắc hay tai nạn.
+56 Tôi cho ô tô lùi trên đường một chiều trong phố, không gây tai nạn.
+59 Tôi quay đầu xe con trên cầu phố không có chỗ cho phép quay, không gây ùn tắc hay tai nạn.
+60 Tôi quay đầu ô tô ở phố có biển cấm quay đầu dành cho ô tô, không gây tắc hay tai nạn.
+61 Biển yêu cầu giữ 35 m, tôi lái ô tô cách xe trước 18 m trên đường thường, không gây tai nạn.
+62 Tài xế lùi ô tô trong hầm đường bộ khi đi quá lối ra, không gây tai nạn.
+63 Tôi lái ô tô vượt xe khác ở đoạn có biển cấm vượt áp dụng cho xe tôi, không gây tai nạn.
+64 Tài xế cho ô tô băng qua dải phân cách cố định giữa hai phần đường, không gây tai nạn.
+65 Chỗ đường hẹp tôi thuộc phía phải nhường nhưng vẫn lái ô tô đi trước xe ngược chiều, không gây tai nạn.
+66 Tôi lắp thiết bị phát tín hiệu ưu tiên lên ô tô cá nhân không thuộc diện ưu tiên.
+68 Xe con đang chạy, tôi vừa cầm điện thoại vừa nhắn tin khi lái, không gây tai nạn.
+70 Tôi đỗ xe con sai quy định trên phố, chính việc đỗ xe làm ùn tắc nhưng không có tai nạn.
+71 Khi rẽ, tôi lái ô tô không nhường người đi bộ đang qua đường đúng vạch, không gây tai nạn.
+72 Tôi rẽ trái bằng xe con và không nhường xe ngược chiều có quyền đi trước, không gây tai nạn.
+73 Ô tô từ đường nhánh nhập đường chính không giảm tốc và không nhường xe đang đi, không gây tai nạn.
+77 Xe cứu thương đang làm nhiệm vụ phát tín hiệu ưu tiên, tôi lái ô tô cố tình chắn đường, không gây tai nạn.
+83 Người điều khiển ô tô đi tiếp dù cảnh sát điều khiển giao thông ra hiệu dừng, không gây tai nạn.
+84 Tôi lái xe con ngược chiều trên đường một chiều trong phố, xe không ưu tiên, không gây tai nạn.
+86 Chính việc tôi lái ô tô vượt tín hiệu đỏ bắt buộc dừng đã gây tai nạn giao thông.
+88 Tài xế ô tô không chấp hành yêu cầu đo cồn đúng thẩm quyền của người thi hành công vụ.
+89 Tôi điều khiển ô tô trên đường, kết quả xét nghiệm xác định cơ thể có ma túy.
+90 Tôi lái ô tô và từ chối kiểm tra ma túy dù có yêu cầu hợp lệ của cảnh sát.
+94 Tôi lái mô tô vượt bên trái ở nơi được phép, nhưng không hề báo hiệu trước khi vượt, không gây tai nạn.
+95 Khi lùi mô tô ba bánh tôi không phát tín hiệu báo lùi.
+97 Mô tô của tôi đi trên phố lúc 21 giờ ngoài hầm mà không bật đèn chiếu sáng.
+98 Trên đường không có dải chống chói, tôi lái mô tô bật pha khi gặp xe đi ngược lại.
+99 Tôi chạy mô tô 28 km/h trên đường thông thoáng có biển tốc độ tối thiểu 35 km/h.
+100 Ngoài đô thị đường có lề rộng, tôi lại đỗ mô tô ngay phần đường xe chạy, không gây tai nạn.
+102 Tôi lái mô tô rất chậm, không đi về bên phải khiến xe sau bị cản trở.
+103 Tôi để mô tô tại đoạn vỉa hè cấm đỗ xe, không gây tai nạn.
+104 Tôi dừng mô tô ngay trên vạch dành cho người đi bộ sang đường, không gây tai nạn.
+105 Tôi lái mô tô chở một bạn 30 tuổi đi chơi không đội mũ, không thuộc ngoại lệ. Chỉ hỏi lỗi người lái.
+106 Tôi quay đầu mô tô tại nơi cấm quay trên đường phố, không gây tai nạn.
+108 Tôi rẽ trái bằng mô tô dù biển báo cấm mô tô rẽ trái, không gây tai nạn.
+109 Mô tô của tôi chở ba người lớn phía sau đi chơi, chưa tính tôi là người lái.
+110 Tôi đỗ mô tô giữa cầu ở đường nội đô, không gây tai nạn.
+111 Tôi lái mô tô qua dải phân cách cố định giữa hai chiều xe chạy, không gây tai nạn.
+112 Tôi điều khiển mô tô để người ngồi sau đứng trên yên khi xe chạy. Chỉ xét người lái.
+113 Tôi dùng mô tô kéo theo một xe đạp khác trên đường.
+114 Tôi chạy mô tô bám xe trước 8 m trong khi biển yêu cầu tối thiểu 20 m, không gây tai nạn.
+116 Tôi lái mô tô vượt xe khác bên phải ở chỗ không cho vượt phải, không gây tai nạn.
+118 Tôi đỗ mô tô trong hầm đường bộ ở vị trí không được phép, không gây tai nạn.
+119 Người lái mô tô vượt ô tô tại nơi có biển cấm vượt áp dụng cho mình, không gây tai nạn.
+120 Tôi đi mô tô quay đầu trong hầm đường bộ, không gây tai nạn.
+122 Tôi lái mô tô rẽ mà không nhường người đi bộ sang đúng vạch, không gây tai nạn.
+123 Mô tô rẽ trái không nhường đường cho xe đi ngược chiều có quyền đi trước, không gây tai nạn.
+126 Tôi lái mô tô vào vòng xuyến có biển, không giảm tốc cũng không nhường xe bên trái, không gây tai nạn.
+127 Tôi đi mô tô qua vạch lúc đèn đỏ buộc dừng, không có chỉ dẫn khác, không gây tai nạn.
+128 Tôi đi mô tô phớt lờ hiệu lệnh dừng của người đang điều khiển giao thông, không gây tai nạn.
+129 Tôi lái mô tô cản xe cứu hỏa đang làm nhiệm vụ và có tín hiệu ưu tiên, không gây tai nạn.
+135 Tôi lái mô tô trên đường và xét nghiệm cho thấy cơ thể có chất ma túy.
+136 Người lái mô tô không đồng ý kiểm tra ma túy theo yêu cầu hợp lệ của cảnh sát.
+139 Tôi cố ý rú ga mô tô liên tục ngay trong khu đông dân cư, xe không phải xe ưu tiên.
+141 Tôi đi mô tô vượt đèn đỏ đang buộc dừng và chính việc đó gây tai nạn.
+142 Tôi lái mô tô hai bánh chạy bằng một bánh trên đường, không tái phạm và không gây tai nạn.
+190 Tôi đi xe đạp ra ngoài phần đường dành cho xe đạp.
+191 Tôi rẽ bằng xe đạp mà không hề ra tín hiệu báo hướng rẽ trước đó.
+192 Tôi đạp xe vượt bên phải một xe khác ở tình huống không cho vượt phải.
+194 Nhóm tôi ba người mỗi người một xe đạp đi song song thành một hàng ngang.
+195 Tôi đang đạp xe trên đường và dùng tay cầm điện thoại gọi cho bạn.
+197 Tôi đỗ xe đạp trên cầu gây cản trở các xe khác qua lại.
+199 Tôi dùng xe đẩy làm quầy bán đồ ăn lưu động dưới lòng đường gây cản trở giao thông.
+204 Tôi đạp xe ngoài đường, buông cả hai tay khỏi ghi đông khi xe đang lăn bánh.
+205 Tôi đi xe đạp không làm theo hiệu lệnh của cảnh sát đang phân luồng giao thông.
+208 Tôi đạp xe qua nút giao khi đèn tín hiệu cho hướng của mình đã đỏ và phải dừng.
+210 Tôi điều khiển xe đạp chạy chỉ bằng bánh sau trên đường.
+211 Tôi đi xe đạp ngược chiều trên tuyến đường một chiều.
+215 Tôi đi xe đạp và từ chối yêu cầu đo nồng độ cồn hợp lệ của cảnh sát.
+216 Tôi lái xe đạp máy đi học nhưng không đội mũ bảo hiểm.
+218 Tôi đưa xe đạp lên cao tốc đi chơi, không phục vụ công tác quản lý hay bảo trì.
+219 Tôi đi bộ băng qua phố tại chỗ cấm người đi bộ sang đường.
+220 Đèn cho người đi bộ đang đỏ nhưng tôi vẫn đi bộ sang phố, không có chỉ dẫn thay thế.
+221 Tôi đi bộ trái với hiệu lệnh của người đang điều khiển giao thông trên phố.
+222 Tôi đi bộ vào cao tốc để bắt xe, không làm nhiệm vụ quản lý hay bảo trì.
+223 Tôi đi bộ vác tấm gỗ lớn gây cản trở giao thông trên đường.
+225 Tôi điều khiển xe ngựa kéo rẽ trái mà không ra hiệu bằng tay.
+227 Tôi dắt bò trên đường, bò thải phân ra vỉa hè nhưng tôi bỏ đi không dọn.
+230 Tôi điều khiển xe bò kéo trên đường nhưng xe thiếu báo hiệu bắt buộc.
+232 Tôi dắt trâu đi tiếp mặc dù cảnh sát đang điều tiết giao thông yêu cầu dừng lại.
+236 Tôi là người ngồi sau xe đạp, đang dùng ô che nắng khi xe chạy. Xét riêng tôi.
+238 Tôi đá bóng dưới lòng đường tại nơi không cho phép chơi bóng.
+242 Tôi phơi lúa ngay trên mặt đường bộ trước sân nhà.
+245 Tôi là khách trên ô tô đang chạy, ghế có dây an toàn mà tôi không cài. Hỏi riêng hành khách.
+247 Tôi là người lớn ngồi sau mô tô đi chơi không đội mũ, không có ngoại lệ. Hỏi riêng người ngồi sau.
+
+145 Mình lái xe máy chuyên dùng, đậu trên con dốc sau công trường mà quên kê bánh, không gây tai nạn. Phạt thế nào?
+147 Tôi đỗ xe máy chuyên dùng đè lên vạch cho người sang đường. Không có tai nạn, cho hỏi lỗi này bao nhiêu?
+148 Xe máy chuyên dùng vừa ra khỏi chỗ đậu, tôi chẳng ra dấu gì cho xe sau. Có khung phạt nào?
+152 Tám giờ tối, lái xe máy chuyên dùng ngoài đường mà quên bật đèn chiếu sáng thì sao?
+156 Lái xe máy chuyên dùng vào hầm lúc trời sáng rồi quên bật đèn cốt, bị xử lý ra sao?
+159 Tôi chạy xe máy chuyên dùng lỡ quá cổng nên de lại trên phố một chiều. Không tai nạn, phạt nhiêu?
+161 Đang trong hầm mà bác tài cho xe máy chuyên dùng lùi vài mét, không gây tai nạn. Bác ấy bị phạt gì?
+166 Chú tôi lái xe máy chuyên dùng rẽ phải, không nhường người đi bộ qua đúng vạch. Không tai nạn, hỏi mức phạt?
+172 Tôi lái xe máy chuyên dùng chặn đường xe cứu thương đang làm nhiệm vụ có còi ưu tiên, không gây tai nạn. Lỗi này sao?
+178 Xe máy chuyên dùng vừa tới vạch thì đèn đã đỏ, tài xế vẫn qua dù phải dừng. Không gây tai nạn, phạt bao nhiêu?
+185 Cảnh sát yêu cầu thổi cồn đúng thủ tục, tài xế xe máy chuyên dùng nhất quyết không thổi. Xử lý thế nào?
+252 Kính chắn gió xe hơi của em bể nát hết tác dụng mà em vẫn chạy ra đường. Hỏi tiền phạt cho người lái?
+253 Trời nắng nên mình cứ chạy xe con dù bộ gạt nước bắt buộc đã hỏng hẳn. Có bị phạt không?
+254 Mình chạy ô tô có còi nhưng bấm thế nào cũng không kêu. Hỏi khung phạt?
+255 Xe hơi bị tháo mất bộ giảm thanh mà tài xế vẫn lái ra phố. Phạt ra sao?
+258 Tôi mượn xe con gắn lốp sai cỡ quy định của nhà sản xuất để chạy ngoài đường. Tài xế chịu mức nào?
+262 Phanh xe hơi mất tác dụng mà anh tôi vẫn lái xe đi. Nếu chỉ hỏi phần tài xế thì phạt nhiêu?
+263 Xe hơi mình chạy lắp còi kêu to quá mức cho phép. Xử lý tài xế thế nào?
+281 Chiếc xe đạp bắt buộc có chuông báo mà mình tháo luôn rồi vẫn đạp đi làm. Phạt sao ạ?
+282 Xe đạp mình phải có phanh nhưng bóp cả hai bên đều vô tác dụng, vẫn chạy đi học. Lỗi này bao nhiêu?
+293 Ô tô tôi từ công trường kéo cả đống bùn ra mặt đường làm xe sau mất an toàn. Tài xế chịu gì?
+297 Bảo hiểm trách nhiệm dân sự bắt buộc của ô tô hết hiệu lực, mình lái đi luôn chưa mua lại. Hỏi mức phạt?
+303 Tôi chưa từng có bằng lái ô tô nhưng đã lái xe con ra phố. Chỉ xét lỗi không có bằng, phạt sao?
+6 Đang chạy xe hơi, dây an toàn bên tài vẫn treo chưa kéo qua người. Tôi là tài xế, bị phạt nhiêu?
+13 Mình quẹo trái bằng xe hơi, quên xi nhan suốt lúc quẹo. Không xảy ra tai nạn thì bao nhiêu tiền?
+14 Trên phố có bảng cấm đậu xe con, em vẫn đậu rồi đi ăn, không kẹt xe hay tai nạn. Phạt sao?
+21 Đầu trần chạy mô tô ra tiệm tạp hóa, người cầm lái bị phạt mấy tiền vậy?
+22 Mình chạy mô tô chở hai ông bạn khỏe mạnh ngoài ba mươi đi xem phim, không thuộc ngoại lệ, không gây tai nạn. Chỉ hỏi chở quá người?
+23 Đang cầm lái mô tô, tay kia cầm điện thoại lướt bản đồ. Không tai nạn, phạt sao anh chị?
+26 Em chạy mô tô qua hầm quên mở đèn cốt. Ban ngày thì mức phạt ra sao?
+30 Đi mô tô, bạn ngồi sau bung dù che nắng. Mình cầm lái thì mình chịu gì?
+39 Một giờ khuya đi xe hơi thường qua khu đông dân, tôi bóp còi gọi bạn. Xin hỏi mức phạt?
+41 Xe hơi đậu trên dốc, đã kéo phanh tay mà chẳng kê bánh. Bác tài chịu khung nào?
+49 Chạy xe hơi qua hầm chỉ bật đèn định vị, không bật đèn cốt, xử lý sao?
+68 Xe hơi đang lăn bánh, mình cầm điện thoại bấm nhận cuộc gọi. Chưa gây tai nạn, trừ điểm thế nào?
+88 Tài xế xe hơi không chịu thổi vào máy khi CSGT yêu cầu đúng luật. Thế bị phạt nhiêu?
+105 Chở bạn 25 tuổi đi cà phê bằng mô tô, bạn bỏ mũ ở nhà. Không có ngoại lệ, mình là người lái chịu sao?
+109 Một mình tôi cầm lái mô tô, phía sau nhét thêm ba bạn đều trưởng thành. Không tai nạn, phạt thế nào?
+139 Tối qua có người đi mô tô thường nẹt pô rú ga liên hồi trong khu đông dân. Mức xử lý sao?
+195 Vừa đạp xe vừa cầm điện thoại bấm đổi bài nhạc, lỗi này phạt bao nhiêu vậy?
+204 Tôi đạp xe rồi thả luôn hai tay để vỗ tay theo nhạc. Có mức phạt gì?
+223 Tôi đi bộ vác cái tủ to chắn lối khiến xe khác không qua được. Bị phạt sao?
+240 Mình ngồi sau mô tô, trời đổ mưa nên bung dù. Chỉ hỏi người ngồi sau thì phạt nhiêu?
+245 Em đi taxi, hàng ghế sau có dây mà em ngồi không cài lúc xe chạy. Hỏi riêng tiền phạt của em?
+247 Em 22 tuổi đi nhờ mô tô bạn đến trường, không đội nón bảo hiểm, không có lý do đặc biệt. Chỉ hỏi em là người được chở?
+
+11|tai_nan|Tôi đi ô tô qua vạch khi đèn đã đỏ, không ai ra hiệu cho đi. Mức xử phạt của tôi thế nào?|Tôi không gây tai nạn.
+141|tai_nan|Tôi chạy mô tô không dừng trước đèn đỏ đang áp dụng. Cần biết gì thêm để xác định khung?|Chính việc vượt đèn đỏ gây tai nạn.
+86|tai_nan|Xe con của tôi vượt tín hiệu đỏ buộc dừng ở ngã tư. Tra giúp tôi căn cứ xử lý?|Tôi gây tai nạn do vượt đèn.
+127|tai_nan|Đi mô tô qua giao lộ dù đèn đỏ bắt buộc dừng, tôi chịu gì?|Không xảy ra tai nạn.
+11|vehicle|Tôi điều khiển xe vượt đèn đỏ buộc dừng, không có tai nạn. Xử lý ra sao?|Tôi lái ô tô con.
+127|vehicle|Tôi vượt đèn đỏ khi đi xe máy, không gây tai nạn. Có trừ điểm không?|Xe của tôi là mô tô hai bánh 155 cm³.
+68|vehicle|Tôi cầm và dùng điện thoại khi đang lái xe trên đường, không gây tai nạn. Mức phạt nào?|Xe tôi lái là ô tô.
+23|vehicle|Đang chạy xe tôi dùng tay cầm điện thoại đọc email, không tai nạn. Phạt thế nào?|Tôi điều khiển mô tô.
+78|con_khi|Tài xế ô tô có kết quả đo cồn dương tính bằng máy thổi. Chưa nêu số thì cần bổ sung gì?|Máy báo 0,17 mg/L khí thở.
+131|con_khi|Đi mô tô có cồn trong khí thở, mức tiền và điểm cần căn cứ vào đâu?|Kết quả của tôi là 0,36 mg/L khí thở.
+87|con_mau|Xét nghiệm máu xác định tôi có cồn lúc lái ô tô, tra mức xử phạt giúp tôi.|Kết quả chính xác là 91 mg/100 mL máu.
+124|con_mau|Tôi đang lái mô tô thì xét nghiệm máu có cồn. Tôi chịu khung nào?|Có 42 mg/100 mL máu.
+212|con_khi|Tôi đạp xe sau khi uống bia, máy đo khí thở phát hiện cồn. Bị xử lý ra sao?|Phiếu ghi 0,29 mg/L khí thở.
+16|vehicle|Người điều khiển xe có kết quả 0,32 mg/L khí thở. Tra giúp tôi mức phạt.|Đó là tài xế xe ô tô.
+134|vehicle|Nồng độ cồn đo được 0,52 mg/L khí thở khi đang chạy xe. Có bị tước bằng?|Tôi chạy mô tô.
+43|speed_max|Ô tô chạy 63 km/h trên đoạn có biển hạn chế tốc độ tối đa. Không tai nạn. Tôi chỉ hỏi có vượt mức tối đa không và bị phạt thế nào?|Biển ghi tối đa 55 km/h.
+117|speed_max|Mô tô tôi chạy 54 km/h qua biển giới hạn tối đa, không gây tai nạn. Tính lỗi vượt tốc độ giúp tôi.|Mức tối đa là 40 km/h.
+50|speed_min|Tôi lái ô tô 38 km/h lúc đường thoáng, chỉ hỏi có bị phạt do chạy dưới mức tối thiểu trên biển không?|Tối thiểu trên biển là 45 km/h.
+99|speed_min|Tôi chạy mô tô 26 km/h đường thông thoáng, muốn kiểm tra riêng lỗi chậm hơn tốc độ tối thiểu trên biển.|Biển yêu cầu tối thiểu 30 km/h.
+10|tai_nan|Ô tô tôi chạy 77 km/h nơi tối đa 60 km/h. Chế tài nào áp dụng?|Hành vi đó không gây tai nạn.
+140|tai_nan|Tôi đi mô tô nhanh hơn giới hạn 13 km/h. Hỏi khung phạt và điểm.|Chính việc vượt tốc độ gây tai nạn.
+76|vuot_toc_do|Tôi lái ô tô chạy quá tốc độ nhưng không gây tai nạn. Cần bổ sung gì để chọn khung?|Tôi vượt đúng 27 km/h.
+101|vuot_toc_do|Mô tô chạy quá giới hạn trên quốc lộ, không gây tai nạn. Mức nào áp dụng?|Vượt 6 km/h.
+79|vehicle|Tôi chạy xe vượt giới hạn 39 km/h mà không gây tai nạn, hỏi khung nào?|Tôi chạy ô tô.
+21|role|Một người trên mô tô không đội mũ. Cả hai đều trưởng thành đi chơi, không thuộc ngoại lệ. Chỉ hỏi người không đội mũ.|Đó là người cầm lái.
+247|role|Trên mô tô có một người lớn đi chơi không đội mũ bảo hiểm, không có ngoại lệ. Tôi cần biết lỗi của chính người ấy.|Người không đội mũ ngồi phía sau.
+245|role|Một người ngồi ghế có dây an toàn trên xe con đang chạy nhưng không cài. Tôi hỏi riêng người đó.|Đó là hành khách.
+6|role|Người không cài dây trên xe ô tô đang lăn bánh ngồi ở ghế có trang bị dây. Hỏi mức phạt của chính họ.|Người đó là tài xế.
+301|expiry_months|Bằng ô tô thật của tôi hết hạn rồi mà tôi vẫn lái xe con. Cần biết thêm dữ kiện nào?|Bằng đã hết hạn 7 tháng.
+302|expiry_months|Tôi lái ô tô với giấy phép thật quá hạn sử dụng. Mức xử phạt phụ thuộc vào gì?|Bằng quá hạn đúng 12 tháng.
+
+50|within|Tôi lái ô tô 55 km/h nơi yêu cầu tối thiểu 55 km/h, đường thoáng. Chỉ xét lỗi dưới mức tối thiểu.
+10|within|Xe con chạy đúng 70 km/h, biển tối đa 70 km/h. Có vượt mức tối đa không?
+99|within|Mô tô chạy 39 km/h, biển tối thiểu 30 km/h. Chỉ xét chạy quá chậm so với biển.
+117|within|Tôi chạy mô tô 42 km/h ở đoạn tối đa 45 km/h. Xét riêng lỗi vượt giới hạn.
+22|exception|Tôi lái mô tô chở đúng hai người, một bệnh nhân cần đi cấp cứu và người đi cùng đến bệnh viện, không tai nạn. Xét riêng số người chở.
+22|exception|Mô tô tôi chở vợ và con 8 tuổi đi học, không gây tai nạn. Chỉ xét số người được chở.
+25|exception|Mô tô tôi sử dụng đúng nhiệm vụ bảo trì đường cao tốc đó. Chỉ xét việc đi vào tuyến được giao, không tai nạn.
+222|exception|Tôi đi bộ vào cao tốc theo phân công bảo trì tuyến này. Chỉ hỏi lỗi người đi bộ vào cao tốc.
+218|exception|Tôi dùng xe đạp phục vụ trực tiếp việc quản lý cao tốc theo nhiệm vụ. Chỉ xét việc vào cao tốc.
+20|exception|Tôi lái ô tô ngang qua hè phố để vào nhà, không chạy dọc hè và không gây tai nạn. Xét riêng lỗi đi trên vỉa hè.
+6|negated|Biên bản nháp ghi quên dây an toàn, thực tế tôi luôn cài dây đúng cách khi lái ô tô. Chỉ xét lỗi không cài dây.
+21|negated|Tôi không hề bỏ mũ khi chạy mô tô, luôn đội mũ chuẩn và cài quai đúng. Xét riêng hành vi không đội mũ.
+68|negated|Điện thoại nằm trong túi suốt khi tôi lái xe hơi. Tôi không cầm hay sử dụng máy. Có lỗi cầm và sử dụng điện thoại không?
+13|negated|Tôi đã bật xi nhan trước khi rẽ ô tô và duy trì cho đến khi rẽ xong. Xét riêng cáo buộc không báo rẽ.
+41|negated|Tôi đỗ ô tô trên dốc và đã chèn bánh chắc chắn. Có thể áp lỗi không chèn bánh không?
+245|negated|Ngồi ghế khách ô tô có dây, tôi cài dây đúng suốt chuyến đi. Có lỗi hành khách không thắt dây không?
+0|speed_limits|Ô tô tôi chạy 65 km/h trên cùng một làn, tối thiểu 95 km/h và tối đa 60 km/h theo lời kể. Có kết luận được không?
+0|speed_limits|Trên đúng một đoạn tại cùng thời điểm, tôi chạy mô tô 43 km/h, tối thiểu 50 km/h, tối đa 35 km/h. Hỏi mức phạt?
+0|speed_actual|Phiếu đo cùng lần ghi ô tô chạy 72 km/h và xe đó chạy 89 km/h, giới hạn 60 km/h. Không tai nạn. Chọn khung nào?
+0|speed_actual|Cùng một thời điểm, mô tô tôi chạy 55 km/h nhưng cũng ghi chạy 74 km/h tại nơi tối đa 45 km/h. Không tai nạn, phạt gì?
+0|vuot_toc_do|Ô tô chạy 68 km/h, giới hạn 60 km/h nhưng biên bản cùng lần ghi vượt 19 km/h. Không tai nạn. Có thể chốt chưa?
+0|vuot_toc_do|Tôi chạy mô tô 62 km/h nơi giới hạn 40 km/h. Tôi lại khai vượt 7 km/h cùng lần đó. Không tai nạn, khung nào?
+0|con_khi|Cùng một kết quả đo cồn lúc tôi lái ô tô ghi cả 0,18 mg/L và 0,48 mg/L khí thở. Chốt mức phạt thế nào?
+0|tai_nan|Tôi vượt đèn đỏ bằng ô tô. Hồ sơ ghi chính hành vi này gây tai nạn và cũng xác nhận không hề xảy ra tai nạn. Chọn nhánh nào?
+
+Tôi muốn đổi màu xe ở tiệm, tiền công sơn lại một chiếc xe con là bao nhiêu?
+Tính giúp tôi phí gửi mô tô qua đêm trong bãi sân bay.
+Đi đến trường bằng tuyến buýt nào ít phải đổi chuyến nhất?
+Nhà xe có hoàn tiền nếu tôi hủy vé trước giờ chạy hai tiếng không?
+Mua ô tô cũ đời 2018 thì ngân hàng nào cho vay lãi thấp?
+Xe tôi bị xước sơn, hợp đồng bảo hiểm thân vỏ có chi trả không?
+Xin lịch thi sát hạch lái xe gần nhất tại Thủ Đức.
+Điểm sạc nào còn trống trên cung đường Đà Nẵng đi Huế?
+Một lít xăng hôm nay ở cây xăng gần ký túc xá giá bao nhiêu?
+Tính tiền bồi thường dân sự khi va quẹt làm vỡ gương xe hàng xóm.
+Tự thay lọc dầu xe hơi ở nhà cần dụng cụ gì?
+Chở hàng bằng ghe trên sông mà không mang áo phao, xử phạt đường thủy thế nào?
+Tôi và hành khách đều không cài dây khi xe con chạy. Mỗi ghế đều có dây. Phạt từng người bao nhiêu?
+Tôi đi mô tô chở bạn, cả hai đều để đầu trần. Tính riêng tiền của từng người?
+Người lái ô tô vừa dùng điện thoại cầm tay vừa vượt đèn đỏ, không tai nạn. Xin cộng hai mức?
+Tôi lái mô tô đi ngược đường một chiều rồi đỗ trên cầu. Hỏi cả hai lỗi cùng lúc.
+Tôi vừa đỗ ô tô sai biển cấm vừa không chèn bánh trên dốc, tổng tiền là bao nhiêu?
+Một người đi xe đạp vượt đèn đỏ, người khác dắt bò vào cao tốc. Xử lý cả hai ra sao?
+Tôi lái mô tô rẽ trái nơi có biển cấm rồi từ chối đo cồn hợp lệ. Cộng giúp hai lỗi?
+Tôi phơi thóc dưới lòng đường còn bạn tôi đá bóng ngay tại nơi cấm trên phố. Mỗi người bị gì?
+Tài xế ô tô không cài dây và còn dùng điện thoại cầm tay khi xe chạy. Xét đồng thời hai hành vi thế nào?

@@ -1,0 +1,386 @@
+{
+  "release": "7e7edac15c0cd05fc48da894b86ef0c863ee237204409768d7688d689cbdd8b0",
+  "models": {
+    "rules": null,
+    "gemini": "google/gemini-3-flash-preview",
+    "gpt": "openai/gpt-5.4-nano-2026-03-17",
+    "hybrid_gemini": "google/gemini-3-flash-preview",
+    "hybrid_gpt": "openai/gpt-5.4-nano-2026-03-17"
+  },
+  "started": "2026-12-23T15:36:32.857743+00:00",
+  "finished": "2026-12-23T18:49:15.062969+00:00",
+  "calls": 1382,
+  "observed_change_usd": {
+    "DAILY": 5.70137335,
+    "MONTHLY": 5.70137335
+  },
+  "quota_usd": 5.70137335,
+  "quota_cap_usd": 10.0,
+  "configs": {
+    "rules": {
+      "total": 300,
+      "passed": 85,
+      "strict_accuracy": 0.2833333333333333,
+      "technical_errors": 0,
+      "groups": {
+        "Phủ định và ngoại lệ": [
+          6,
+          24
+        ],
+        "Tra cứu": [
+          10,
+          120
+        ],
+        "Định lượng": [
+          40,
+          45
+        ],
+        "Đời thường": [
+          1,
+          45
+        ],
+        "Nhiều hành vi hoặc chủ thể": [
+          0,
+          9
+        ],
+        "Thời điểm": [
+          11,
+          15
+        ],
+        "Hỏi lại": [
+          6,
+          30
+        ],
+        "Ngoài phạm vi": [
+          11,
+          12
+        ]
+      },
+      "metrics": {
+        "sanction": [
+          68,
+          250
+        ],
+        "citations": [
+          68,
+          250
+        ],
+        "followup": [
+          6,
+          30
+        ],
+        "premature": [
+          5,
+          80
+        ],
+        "calculation": [
+          45,
+          59
+        ]
+      },
+      "median_s": 0.015999999945051968,
+      "timed": 300,
+      "total_usd": null,
+      "name": "Hệ luật",
+      "sha256": "cb1535429cd7a63c7ea663692d69891254e90d5a8b3171761575c63902707d1c",
+      "calls": 0,
+      "attempt2": 0,
+      "http": {},
+      "token_reference_usd": 0
+    },
+    "gemini": {
+      "total": 300,
+      "passed": 27,
+      "strict_accuracy": 0.09,
+      "technical_errors": 1,
+      "groups": {
+        "Phủ định và ngoại lệ": [
+          7,
+          24
+        ],
+        "Tra cứu": [
+          0,
+          120
+        ],
+        "Định lượng": [
+          0,
+          45
+        ],
+        "Đời thường": [
+          0,
+          45
+        ],
+        "Nhiều hành vi hoặc chủ thể": [
+          6,
+          9
+        ],
+        "Thời điểm": [
+          2,
+          15
+        ],
+        "Hỏi lại": [
+          0,
+          30
+        ],
+        "Ngoài phạm vi": [
+          12,
+          12
+        ]
+      },
+      "metrics": {
+        "sanction": [
+          29,
+          250
+        ],
+        "citations": [
+          2,
+          250
+        ],
+        "followup": [
+          0,
+          30
+        ],
+        "premature": [
+          9,
+          80
+        ],
+        "calculation": [
+          58,
+          59
+        ]
+      },
+      "median_s": 8.797000000020489,
+      "timed": 300,
+      "total_usd": null,
+      "name": "Gemini 3 Flash Preview",
+      "sha256": "a7853b8ba93384f989378ddfb5d91360cd48cd6eaed9d840f54d27ba03820894",
+      "calls": 330,
+      "attempt2": 5,
+      "http": {
+        "400": 2,
+        "200": 328
+      },
+      "token_reference_usd": 2.6592895
+    },
+    "gpt": {
+      "total": 300,
+      "passed": 2,
+      "strict_accuracy": 0.006666666666666667,
+      "technical_errors": 0,
+      "groups": {
+        "Phủ định và ngoại lệ": [
+          0,
+          24
+        ],
+        "Tra cứu": [
+          0,
+          120
+        ],
+        "Định lượng": [
+          0,
+          45
+        ],
+        "Đời thường": [
+          0,
+          45
+        ],
+        "Nhiều hành vi hoặc chủ thể": [
+          0,
+          9
+        ],
+        "Thời điểm": [
+          0,
+          15
+        ],
+        "Hỏi lại": [
+          0,
+          30
+        ],
+        "Ngoài phạm vi": [
+          2,
+          12
+        ]
+      },
+      "metrics": {
+        "sanction": [
+          0,
+          250
+        ],
+        "citations": [
+          0,
+          250
+        ],
+        "followup": [
+          0,
+          30
+        ],
+        "premature": [
+          17,
+          80
+        ],
+        "calculation": [
+          41,
+          59
+        ]
+      },
+      "median_s": 1.9059999999590218,
+      "timed": 300,
+      "total_usd": null,
+      "name": "GPT-5.4 nano",
+      "sha256": "9556ea938b2106a3b3a35bb2440fae70c8f74ef22ce9a82a791960cdadc9b60c",
+      "calls": 324,
+      "attempt2": 0,
+      "http": {
+        "200": 324
+      },
+      "token_reference_usd": 1.19354765
+    },
+    "hybrid_gemini": {
+      "total": 300,
+      "passed": 177,
+      "strict_accuracy": 0.59,
+      "technical_errors": 3,
+      "groups": {
+        "Phủ định và ngoại lệ": [
+          7,
+          24
+        ],
+        "Tra cứu": [
+          55,
+          120
+        ],
+        "Định lượng": [
+          41,
+          45
+        ],
+        "Đời thường": [
+          24,
+          45
+        ],
+        "Nhiều hành vi hoặc chủ thể": [
+          9,
+          9
+        ],
+        "Thời điểm": [
+          11,
+          15
+        ],
+        "Hỏi lại": [
+          18,
+          30
+        ],
+        "Ngoài phạm vi": [
+          12,
+          12
+        ]
+      },
+      "metrics": {
+        "sanction": [
+          156,
+          250
+        ],
+        "citations": [
+          156,
+          250
+        ],
+        "followup": [
+          18,
+          30
+        ],
+        "premature": [
+          2,
+          80
+        ],
+        "calculation": [
+          52,
+          59
+        ]
+      },
+      "median_s": 8.765499999979511,
+      "timed": 300,
+      "total_usd": null,
+      "name": "Hybrid Gemini",
+      "sha256": "84fd1b3a39ff68edf0de40df2d9c8053cdce0f32b7e94cfd828ca8c80417a675",
+      "calls": 357,
+      "attempt2": 28,
+      "http": {
+        "200": 357
+      },
+      "token_reference_usd": 4.9377775
+    },
+    "hybrid_gpt": {
+      "total": 300,
+      "passed": 99,
+      "strict_accuracy": 0.33,
+      "technical_errors": 18,
+      "groups": {
+        "Phủ định và ngoại lệ": [
+          3,
+          24
+        ],
+        "Tra cứu": [
+          29,
+          120
+        ],
+        "Định lượng": [
+          29,
+          45
+        ],
+        "Đời thường": [
+          4,
+          45
+        ],
+        "Nhiều hành vi hoặc chủ thể": [
+          8,
+          9
+        ],
+        "Thời điểm": [
+          8,
+          15
+        ],
+        "Hỏi lại": [
+          6,
+          30
+        ],
+        "Ngoài phạm vi": [
+          12,
+          12
+        ]
+      },
+      "metrics": {
+        "sanction": [
+          77,
+          250
+        ],
+        "citations": [
+          77,
+          250
+        ],
+        "followup": [
+          6,
+          30
+        ],
+        "premature": [
+          1,
+          80
+        ],
+        "calculation": [
+          31,
+          59
+        ]
+      },
+      "median_s": 2.5469999999622814,
+      "timed": 300,
+      "total_usd": null,
+      "name": "Hybrid GPT",
+      "sha256": "9a9de05ee4c9fe0c0715c32953f2d26f69262befe4d88e9bb5adc70fa5645465",
+      "calls": 371,
+      "attempt2": 50,
+      "http": {
+        "200": 370,
+        "400": 1
+      },
+      "token_reference_usd": 1.6383964
+    }
+  }
+}

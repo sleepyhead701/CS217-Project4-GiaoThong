@@ -1,0 +1,120 @@
+{
+  "rows": 300,
+  "turns": 330,
+  "old_unique": 286,
+  "exact": 0,
+  "similar": [
+    [
+      "internal",
+      "VN112",
+      "VN078",
+      0.667
+    ],
+    [
+      "internal",
+      "VN117",
+      "VN067",
+      0.667
+    ],
+    [
+      "internal",
+      "VN123",
+      "VN046",
+      0.793
+    ],
+    [
+      "internal",
+      "VN137",
+      "VN019",
+      0.667
+    ],
+    [
+      "internal",
+      "VN181",
+      "VN033",
+      0.657
+    ],
+    [
+      "internal",
+      "VN199",
+      "VN119",
+      0.812
+    ],
+    [
+      "internal",
+      "VN201",
+      "VN044",
+      0.769
+    ],
+    [
+      "internal",
+      "VN216",
+      "VN028",
+      0.793
+    ],
+    [
+      "internal",
+      "VN220",
+      "VN003",
+      0.812
+    ],
+    [
+      "internal",
+      "VN233",
+      "VN044",
+      0.769
+    ],
+    [
+      "internal",
+      "VN233",
+      "VN201",
+      0.769
+    ],
+    [
+      "internal",
+      "VN234",
+      "VN046",
+      0.793
+    ],
+    [
+      "internal",
+      "VN234",
+      "VN123",
+      0.793
+    ],
+    [
+      "internal",
+      "VN247",
+      "VN178",
+      0.739
+    ],
+    [
+      "internal",
+      "VN258",
+      "VN040",
+      0.806
+    ],
+    [
+      "internal",
+      "VN262",
+      "VN014",
+      0.769
+    ],
+    [
+      "internal",
+      "VN291",
+      "VN163",
+      0.786
+    ]
+  ],
+  "distinct_cases": 173,
+  "statuses": {
+    "conflict": 8,
+    "answer": 220,
+    "multiple": 9,
+    "excluded": 16,
+    "clarify": 30,
+    "no_data": 12,
+    "version_gap": 5
+  }
+}
